@@ -1,0 +1,31 @@
+Outcome,Model,Predictor,Contrast,Response,Difference_pp,CI_Lower,CI_Upper,CI_Excludes_Zero,Bootstrap_N
+Elections,Model 4 (published sample),PersonalBenefitHarm,Harm more likely minus Benefit more likely,Negative,20.89546238594683,14.073928572955799,27.384434987084834,True,1000
+Elections,Model 4 (published sample),ConcernExcitement,More concerned than excited minus More excited than concerned,Negative,33.907534846914714,25.572212739199923,41.643422403718944,True,1000
+Elections,Model 4 (published sample),Party,Republican or lean Republican minus Democrat or lean Democratic,Negative,3.674762891811778,-2.1923851614991574,9.57125005952742,False,1000
+Elections,Model 4 (published sample),TrustAI,"No, it will not minus Yes, it will",Negative,5.571812943755883,-1.1250459419509802,12.723866758818087,False,1000
+Elections,Model 4 (published sample),AIFamiliarity,A lot minus Nothing at all,Negative,25.63262066482082,12.84275392515518,38.454775100881186,True,1000
+Elections,Model 5 (+ general AI impact),PersonalBenefitHarm,Harm more likely minus Benefit more likely,Negative,9.921893447745656,3.6137893580579075,16.711663850267218,True,999
+Elections,Model 5 (+ general AI impact),ConcernExcitement,More concerned than excited minus More excited than concerned,Negative,22.596574228289214,13.000601206905202,31.219595234778524,True,999
+Elections,Model 5 (+ general AI impact),Party,Republican or lean Republican minus Democrat or lean Democratic,Negative,2.232825109518466,-2.803166366505379,7.734550425112366,False,999
+Elections,Model 5 (+ general AI impact),TrustAI,"No, it will not minus Yes, it will",Negative,2.3059942013710644,-3.747906626592147,9.131351542639397,False,999
+Elections,Model 5 (+ general AI impact),AIFamiliarity,A lot minus Nothing at all,Negative,26.907687611123055,13.133972328290863,39.172770752923164,True,999
+Economy,Model 4 (published sample),PersonalBenefitHarm,Harm more likely minus Benefit more likely,Negative,28.103196742437248,21.570219533630247,34.811456646765826,True,1000
+Economy,Model 4 (published sample),ConcernExcitement,More concerned than excited minus More excited than concerned,Negative,19.208110594875148,11.0843765143196,28.65822249277949,True,1000
+Economy,Model 4 (published sample),Party,Republican or lean Republican minus Democrat or lean Democratic,Negative,6.249563582498302,0.715364356918815,11.555433474573716,True,1000
+Economy,Model 4 (published sample),TrustAI,"No, it will not minus Yes, it will",Negative,5.8602580578811185,-0.8652605620978266,12.554587844318545,False,1000
+Economy,Model 4 (published sample),AIFamiliarity,A lot minus Nothing at all,Negative,8.810015575229038,-2.2299648403249503,19.557362707322483,False,1000
+Economy,Model 5 (+ general AI impact),PersonalBenefitHarm,Harm more likely minus Benefit more likely,Negative,16.249113634218734,9.320548534451657,22.74982219881396,True,1000
+Economy,Model 5 (+ general AI impact),ConcernExcitement,More concerned than excited minus More excited than concerned,Negative,7.397638334248125,-0.5245093973909022,17.046894404254324,False,1000
+Economy,Model 5 (+ general AI impact),Party,Republican or lean Republican minus Democrat or lean Democratic,Negative,3.8031947123810914,-1.335377360531373,8.864947226801965,False,1000
+Economy,Model 5 (+ general AI impact),TrustAI,"No, it will not minus Yes, it will",Negative,2.038871018015681,-4.471496093592777,9.278362365651196,False,1000
+Economy,Model 5 (+ general AI impact),AIFamiliarity,A lot minus Nothing at all,Negative,9.1872466028304,-2.637554283428123,19.689626570366563,False,1000
+Criminal justice,Model 4 (published sample),PersonalBenefitHarm,Harm more likely minus Benefit more likely,Negative,23.757728363829123,17.44873404406081,29.995378094560397,True,1000
+Criminal justice,Model 4 (published sample),ConcernExcitement,More concerned than excited minus More excited than concerned,Negative,19.049411893961178,10.35197026885073,27.166239961878247,True,1000
+Criminal justice,Model 4 (published sample),Party,Republican or lean Republican minus Democrat or lean Democratic,Negative,6.474744010301814,1.0145166010777666,12.212210393642353,True,1000
+Criminal justice,Model 4 (published sample),TrustAI,"No, it will not minus Yes, it will",Negative,7.5104723644806635,0.8784098399270782,14.72151602257198,True,1000
+Criminal justice,Model 4 (published sample),AIFamiliarity,A lot minus Nothing at all,Negative,11.357040930477933,-1.0904127636517442,23.668529964170006,False,1000
+Criminal justice,Model 5 (+ general AI impact),PersonalBenefitHarm,Harm more likely minus Benefit more likely,Negative,13.959616958643672,7.553255840267405,20.698902971916997,True,1000
+Criminal justice,Model 5 (+ general AI impact),ConcernExcitement,More concerned than excited minus More excited than concerned,Negative,9.895043078600446,1.3301994614000274,18.524363426728762,True,1000
+Criminal justice,Model 5 (+ general AI impact),Party,Republican or lean Republican minus Democrat or lean Democratic,Negative,4.604460058523046,-0.47687346634166466,9.928388890667831,False,1000
+Criminal justice,Model 5 (+ general AI impact),TrustAI,"No, it will not minus Yes, it will",Negative,4.244919213730358,-2.3077658074715868,11.1903805243324,False,1000
+Criminal justice,Model 5 (+ general AI impact),AIFamiliarity,A lot minus Nothing at all,Negative,11.015178463764466,-1.411319731182123,23.291356158265312,False,1000

@@ -1,0 +1,577 @@
+Outcome,Model,Predictor,Category,Response,Adjusted_Percent,CI_Lower,CI_Upper,Bootstrap_N
+Elections,Model 4 (published sample),PersonalBenefitHarm,Benefit more likely,Mixed,24.170295518052697,19.321756854389907,28.758581966134944,1000
+Elections,Model 4 (published sample),PersonalBenefitHarm,Benefit more likely,Positive,14.025879942866041,10.94099277323155,17.654039814705207,1000
+Elections,Model 4 (published sample),PersonalBenefitHarm,Benefit more likely,Negative,43.18847187065107,38.400830748703584,47.899489248596666,1000
+Elections,Model 4 (published sample),PersonalBenefitHarm,Benefit more likely,Not sure,18.615352668430248,14.974897041891413,22.436232118863053,1000
+Elections,Model 4 (published sample),PersonalBenefitHarm,Not sure,Mixed,17.430213629752867,14.45745424815668,20.887529872132845,1000
+Elections,Model 4 (published sample),PersonalBenefitHarm,Not sure,Positive,6.654083318090039,4.399153112392203,8.967537849295928,1000
+Elections,Model 4 (published sample),PersonalBenefitHarm,Not sure,Negative,45.71272520432792,41.635068268134226,49.84329289078079,1000
+Elections,Model 4 (published sample),PersonalBenefitHarm,Not sure,Not sure,30.20297784782909,26.119463863021643,34.1362443509374,1000
+Elections,Model 4 (published sample),PersonalBenefitHarm,Harm more likely,Mixed,14.252485308487739,11.152140516392398,17.693696801982025,1000
+Elections,Model 4 (published sample),PersonalBenefitHarm,Harm more likely,Positive,6.592622110103699,4.194910903764797,9.035782546346132,1000
+Elections,Model 4 (published sample),PersonalBenefitHarm,Harm more likely,Negative,64.0839342565979,59.91847149418915,68.1273915244732,1000
+Elections,Model 4 (published sample),PersonalBenefitHarm,Harm more likely,Not sure,15.070958324810531,12.29132409592908,18.066952111920468,1000
+Elections,Model 4 (published sample),ConcernExcitement,Equally concerned and excited,Mixed,19.90580857129212,16.771868505809735,22.920230184518825,1000
+Elections,Model 4 (published sample),ConcernExcitement,Equally concerned and excited,Positive,8.336835109134727,6.307448693074312,10.507282628802136,1000
+Elections,Model 4 (published sample),ConcernExcitement,Equally concerned and excited,Negative,50.35146717288951,46.34829120214113,54.358501186840634,1000
+Elections,Model 4 (published sample),ConcernExcitement,Equally concerned and excited,Not sure,21.405889146683478,18.44904947252571,24.269506075513263,1000
+Elections,Model 4 (published sample),ConcernExcitement,More excited than concerned,Mixed,23.843500552674385,17.37094518822314,30.975223219639613,1000
+Elections,Model 4 (published sample),ConcernExcitement,More excited than concerned,Positive,20.558556894805356,15.03714700796534,26.499651021808194,1000
+Elections,Model 4 (published sample),ConcernExcitement,More excited than concerned,Negative,26.643426527215674,20.2470662993644,33.97621460374583,1000
+Elections,Model 4 (published sample),ConcernExcitement,More excited than concerned,Not sure,28.954516025304596,21.37652782123986,36.913599519510946,1000
+Elections,Model 4 (published sample),ConcernExcitement,More concerned than excited,Mixed,14.533911566102454,11.65881096641951,17.660562771238713,1000
+Elections,Model 4 (published sample),ConcernExcitement,More concerned than excited,Positive,5.528652085048661,3.833090621028492,7.583127694677659,1000
+Elections,Model 4 (published sample),ConcernExcitement,More concerned than excited,Negative,60.55096137413039,57.17986625770484,63.975407268821606,1000
+Elections,Model 4 (published sample),ConcernExcitement,More concerned than excited,Not sure,19.38647497471848,16.31979888668347,22.323499908187415,1000
+Elections,Model 4 (published sample),TrustAI,"Yes, it will",Mixed,18.379770133844428,14.005855234782985,22.932522977834306,1000
+Elections,Model 4 (published sample),TrustAI,"Yes, it will",Positive,9.84653533777058,7.019183127872769,13.459831323676571,1000
+Elections,Model 4 (published sample),TrustAI,"Yes, it will",Negative,51.87012443112757,45.33658302575058,57.69424149734028,1000
+Elections,Model 4 (published sample),TrustAI,"Yes, it will",Not sure,19.903570097257315,14.691112497859551,25.52462360766365,1000
+Elections,Model 4 (published sample),TrustAI,Not sure,Mixed,21.13486841992504,17.05487800500656,25.034799460098895,1000
+Elections,Model 4 (published sample),TrustAI,Not sure,Positive,9.664311804983074,7.004676498878822,12.170315537584727,1000
+Elections,Model 4 (published sample),TrustAI,Not sure,Negative,39.39943770030476,35.17983931525123,43.55632750545165,1000
+Elections,Model 4 (published sample),TrustAI,Not sure,Not sure,29.801382074787107,25.99808432659702,34.111235371705476,1000
+Elections,Model 4 (published sample),TrustAI,"No, it will not",Mixed,16.534781558559658,14.029909983404679,19.04967833147931,1000
+Elections,Model 4 (published sample),TrustAI,"No, it will not",Positive,8.339992353038173,6.477254615998827,10.281802355788294,1000
+Elections,Model 4 (published sample),TrustAI,"No, it will not",Negative,57.44193737488346,54.542767297196114,60.3996062417707,1000
+Elections,Model 4 (published sample),TrustAI,"No, it will not",Not sure,17.683288713518465,15.328959188118294,20.17651503661117,1000
+Elections,Model 4 (published sample),AIFamiliarity,Nothing at all,Mixed,20.04364568851155,10.048223293483751,31.376338812802633,1000
+Elections,Model 4 (published sample),AIFamiliarity,Nothing at all,Positive,11.741956494828413,4.125120831299502,20.54825394504811,1000
+Elections,Model 4 (published sample),AIFamiliarity,Nothing at all,Negative,31.669120980583283,19.26086018828039,43.08011261737129,1000
+Elections,Model 4 (published sample),AIFamiliarity,Nothing at all,Not sure,36.54527683607663,24.711479377941238,48.89280550051982,1000
+Elections,Model 4 (published sample),AIFamiliarity,A little,Mixed,18.746013196351345,15.81526648463785,21.698375661030607,1000
+Elections,Model 4 (published sample),AIFamiliarity,A little,Positive,9.416197579780325,7.465885876502212,11.44261184595621,1000
+Elections,Model 4 (published sample),AIFamiliarity,A little,Negative,50.5499571846733,47.535992034599396,53.828827145021094,1000
+Elections,Model 4 (published sample),AIFamiliarity,A little,Not sure,21.28783203919499,18.730497339515374,23.738301694892492,1000
+Elections,Model 4 (published sample),AIFamiliarity,A lot,Mixed,16.396162411479533,13.831297834833723,19.18576476790883,1000
+Elections,Model 4 (published sample),AIFamiliarity,A lot,Positive,8.111085293790854,6.21421677242939,10.157472459206723,1000
+Elections,Model 4 (published sample),AIFamiliarity,A lot,Negative,57.3017416454041,53.77825068602985,60.958324560234686,1000
+Elections,Model 4 (published sample),AIFamiliarity,A lot,Not sure,18.19101064932535,15.296016422988812,21.2565247011916,1000
+Elections,Model 4 (published sample),AIUse,Less often,Mixed,17.04181554811041,13.836325293818746,20.194125422383706,1000
+Elections,Model 4 (published sample),AIUse,Less often,Positive,8.084797215004079,6.0709785104064,10.375112970576705,1000
+Elections,Model 4 (published sample),AIUse,Less often,Negative,52.04805866652373,48.53618780541865,55.83325551004313,1000
+Elections,Model 4 (published sample),AIUse,Less often,Not sure,22.825328570361634,19.71060325509371,26.056850952314786,1000
+Elections,Model 4 (published sample),AIUse,Several times a week,Mixed,17.542005217597335,13.409617182968853,22.100885987168198,1000
+Elections,Model 4 (published sample),AIUse,Several times a week,Positive,9.346287471454751,6.588393840982924,12.560292593458675,1000
+Elections,Model 4 (published sample),AIUse,Several times a week,Negative,55.15520306162659,50.327457410371366,60.06104401376194,1000
+Elections,Model 4 (published sample),AIUse,Several times a week,Not sure,17.956504249321416,13.795108765625464,22.01358982376651,1000
+Elections,Model 4 (published sample),AIUse,About once a day,Mixed,20.69881823522341,15.877290877368363,25.933026859895588,1000
+Elections,Model 4 (published sample),AIUse,About once a day,Positive,9.69965570592949,6.44080754392678,13.614721602647093,1000
+Elections,Model 4 (published sample),AIUse,About once a day,Negative,53.56839162296008,48.30598819601086,58.831592107015815,1000
+Elections,Model 4 (published sample),AIUse,About once a day,Not sure,16.033134435886875,12.33409829979952,20.46044309255345,1000
+Elections,Model 4 (published sample),AIUse,Several times a day,Mixed,15.948143487675818,12.590261007377066,19.44401729642209,1000
+Elections,Model 4 (published sample),AIUse,Several times a day,Positive,8.898573402016792,5.995992928665134,12.051763727366856,1000
+Elections,Model 4 (published sample),AIUse,Several times a day,Negative,52.1672761789471,47.78113836543479,56.69894514952614,1000
+Elections,Model 4 (published sample),AIUse,Several times a day,Not sure,22.98600693136023,18.470032956895274,27.424080585272893,1000
+Elections,Model 4 (published sample),AIUse,Almost constantly,Mixed,24.458606104209636,15.096221604820931,34.872866197309165,1000
+Elections,Model 4 (published sample),AIUse,Almost constantly,Positive,11.514357522986257,6.262205546452739,18.295644348143718,1000
+Elections,Model 4 (published sample),AIUse,Almost constantly,Negative,47.35948350699762,36.35548561678685,58.9476597527406,1000
+Elections,Model 4 (published sample),AIUse,Almost constantly,Not sure,16.66755286580643,8.389009468852269,25.333524154013627,1000
+Elections,Model 4 (published sample),Party,Republican or lean Republican,Mixed,16.98636469806334,13.923087430490968,20.169442011656052,1000
+Elections,Model 4 (published sample),Party,Republican or lean Republican,Positive,8.235828828205815,5.997408638198922,10.69938091482953,1000
+Elections,Model 4 (published sample),Party,Republican or lean Republican,Negative,54.39015241897371,50.76957172828567,58.14121095874015,1000
+Elections,Model 4 (published sample),Party,Republican or lean Republican,Not sure,20.387654054757082,17.088785854381563,23.503501175080842,1000
+Elections,Model 4 (published sample),Party,Democrat or lean Democratic,Mixed,18.47424579458634,15.35311429279546,21.4881204930683,1000
+Elections,Model 4 (published sample),Party,Democrat or lean Democratic,Positive,9.505126418981892,7.385407388641697,11.733114862430826,1000
+Elections,Model 4 (published sample),Party,Democrat or lean Democratic,Negative,50.71538952716194,46.91956808025041,54.42271425645215,1000
+Elections,Model 4 (published sample),Party,Democrat or lean Democratic,Not sure,21.305238259269643,18.361132797827768,24.310225578779697,1000
+Elections,Model 4 (published sample),Ideology,Moderate,Mixed,17.415286709951644,15.010167171192585,20.109360387718382,1000
+Elections,Model 4 (published sample),Ideology,Moderate,Positive,9.810264693440748,7.781649456646169,12.006786961120758,1000
+Elections,Model 4 (published sample),Ideology,Moderate,Negative,50.739585440080205,47.03217080446089,54.16477091831954,1000
+Elections,Model 4 (published sample),Ideology,Moderate,Not sure,22.03486315652735,18.83388357497152,25.035467923447978,1000
+Elections,Model 4 (published sample),Ideology,Very conservative,Mixed,16.09776516554115,9.886219238543282,22.920842464665604,1000
+Elections,Model 4 (published sample),Ideology,Very conservative,Positive,11.164785844922225,5.794830434902656,17.12770319250292,1000
+Elections,Model 4 (published sample),Ideology,Very conservative,Negative,55.10134297985759,48.293165419753564,62.462505817923386,1000
+Elections,Model 4 (published sample),Ideology,Very conservative,Not sure,17.63610600967887,11.437422967059556,23.74867194966066,1000
+Elections,Model 4 (published sample),Ideology,Conservative,Mixed,19.30353381608794,15.176855679828366,23.586100457975316,1000
+Elections,Model 4 (published sample),Ideology,Conservative,Positive,5.830436432320218,3.4242085381488048,8.60723562919735,1000
+Elections,Model 4 (published sample),Ideology,Conservative,Negative,55.04232538281478,50.506530105245375,60.10290243445963,1000
+Elections,Model 4 (published sample),Ideology,Conservative,Not sure,19.823704368777108,16.005830307488683,23.744428899785188,1000
+Elections,Model 4 (published sample),Ideology,Liberal,Mixed,20.764940666831738,15.544879429495506,25.721876676903616,1000
+Elections,Model 4 (published sample),Ideology,Liberal,Positive,8.335055530340926,5.427371316615351,12.189235955862337,1000
+Elections,Model 4 (published sample),Ideology,Liberal,Negative,50.39908471232756,45.255805712547605,55.8919389657445,1000
+Elections,Model 4 (published sample),Ideology,Liberal,Not sure,20.50091909049976,16.510020050251715,24.863505096057146,1000
+Elections,Model 4 (published sample),Ideology,Very liberal,Mixed,9.035921503306596,4.476489134170449,14.489821227532182,1000
+Elections,Model 4 (published sample),Ideology,Very liberal,Positive,12.105679634186146,6.800889158508331,18.09340550231808,1000
+Elections,Model 4 (published sample),Ideology,Very liberal,Negative,56.77208651284076,49.4644900763698,63.65548550185388,1000
+Elections,Model 4 (published sample),Ideology,Very liberal,Not sure,22.08631234966632,15.644822307911296,29.334320878492644,1000
+Elections,Model 5 (+ general AI impact),PersonalBenefitHarm,Benefit more likely,Mixed,21.442356392098493,17.322859135605626,25.65482403332373,999
+Elections,Model 5 (+ general AI impact),PersonalBenefitHarm,Benefit more likely,Positive,11.543155097315504,8.869153408252076,14.695892753065696,999
+Elections,Model 5 (+ general AI impact),PersonalBenefitHarm,Benefit more likely,Negative,48.954744556509326,44.11260786970733,53.585316278319894,999
+Elections,Model 5 (+ general AI impact),PersonalBenefitHarm,Benefit more likely,Not sure,18.05974395407655,14.844365917238056,21.820837879393537,999
+Elections,Model 5 (+ general AI impact),PersonalBenefitHarm,Not sure,Mixed,16.609780218262248,13.647752965678862,19.81670278883411,999
+Elections,Model 5 (+ general AI impact),PersonalBenefitHarm,Not sure,Positive,6.989184099896768,4.751967976076785,9.47231366501911,999
+Elections,Model 5 (+ general AI impact),PersonalBenefitHarm,Not sure,Negative,48.49185440724246,44.55709547045756,52.50782314516302,999
+Elections,Model 5 (+ general AI impact),PersonalBenefitHarm,Not sure,Not sure,27.909181274598467,24.03213059478693,31.82093581173101,999
+Elections,Model 5 (+ general AI impact),PersonalBenefitHarm,Harm more likely,Mixed,16.4377789976361,13.027635848809057,20.218879662957608,999
+Elections,Model 5 (+ general AI impact),PersonalBenefitHarm,Harm more likely,Positive,8.028514594424097,5.5249697130371995,11.039981076147967,999
+Elections,Model 5 (+ general AI impact),PersonalBenefitHarm,Harm more likely,Negative,58.87663800425498,54.64268754229936,62.836796799385844,999
+Elections,Model 5 (+ general AI impact),PersonalBenefitHarm,Harm more likely,Not sure,16.657068403684693,13.351836900938668,19.818465609167692,999
+Elections,Model 5 (+ general AI impact),ConcernExcitement,Equally concerned and excited,Mixed,18.25487360425894,15.573144496273244,21.05959769256937,999
+Elections,Model 5 (+ general AI impact),ConcernExcitement,Equally concerned and excited,Positive,8.480840492921367,6.381624242332785,10.875644690027507,999
+Elections,Model 5 (+ general AI impact),ConcernExcitement,Equally concerned and excited,Negative,52.349582223042745,48.84351639365851,55.69603698933222,999
+Elections,Model 5 (+ general AI impact),ConcernExcitement,Equally concerned and excited,Not sure,20.9147036797769,18.33422619686487,23.51464279158266,999
+Elections,Model 5 (+ general AI impact),ConcernExcitement,More excited than concerned,Mixed,22.681154653233477,17.23688478749876,29.187689864257226,999
+Elections,Model 5 (+ general AI impact),ConcernExcitement,More excited than concerned,Positive,15.168202686762882,10.2750652260335,21.13209054471976,999
+Elections,Model 5 (+ general AI impact),ConcernExcitement,More excited than concerned,Negative,34.50405492448312,27.676070064174397,42.09759393198777,999
+Elections,Model 5 (+ general AI impact),ConcernExcitement,More excited than concerned,Not sure,27.646587735520562,20.375249839141254,34.70387818236584,999
+Elections,Model 5 (+ general AI impact),ConcernExcitement,More concerned than excited,Mixed,16.378133621124597,13.291982552431234,19.723856125793983,999
+Elections,Model 5 (+ general AI impact),ConcernExcitement,More concerned than excited,Positive,6.479317779466895,4.372347132345356,9.100964735781215,999
+Elections,Model 5 (+ general AI impact),ConcernExcitement,More concerned than excited,Negative,57.10062915277233,53.31353442517973,60.558165614806,999
+Elections,Model 5 (+ general AI impact),ConcernExcitement,More concerned than excited,Not sure,20.041919446636236,16.96246746172635,22.86497515580138,999
+Elections,Model 5 (+ general AI impact),TrustAI,"Yes, it will",Mixed,17.313504395067326,13.191040159899202,21.95133192910872,999
+Elections,Model 5 (+ general AI impact),TrustAI,"Yes, it will",Positive,9.23616584850813,6.347828263902622,12.308654169781537,999
+Elections,Model 5 (+ general AI impact),TrustAI,"Yes, it will",Negative,54.107148975855345,48.19392576260425,59.80998852920454,999
+Elections,Model 5 (+ general AI impact),TrustAI,"Yes, it will",Not sure,19.34318078056911,14.522688417749427,24.509363342577686,999
+Elections,Model 5 (+ general AI impact),TrustAI,Not sure,Mixed,21.239243662200625,17.32537385833449,25.093713701678315,999
+Elections,Model 5 (+ general AI impact),TrustAI,Not sure,Positive,9.716977820854977,7.278041590601157,12.431261629000407,999
+Elections,Model 5 (+ general AI impact),TrustAI,Not sure,Negative,40.98670910927791,36.56470866149055,45.47951423923079,999
+Elections,Model 5 (+ general AI impact),TrustAI,Not sure,Not sure,28.05706940766649,23.90898279837449,32.264293712134105,999
+Elections,Model 5 (+ general AI impact),TrustAI,"No, it will not",Mixed,16.743991551936375,14.39751083827557,19.08370208868969,999
+Elections,Model 5 (+ general AI impact),TrustAI,"No, it will not",Positive,8.543160674982326,6.855797558593274,10.451242698767118,999
+Elections,Model 5 (+ general AI impact),TrustAI,"No, it will not",Negative,56.41314317722641,53.48136372277356,59.263465135040015,999
+Elections,Model 5 (+ general AI impact),TrustAI,"No, it will not",Not sure,18.299704595854823,15.954254904755622,20.78370927879173,999
+Elections,Model 5 (+ general AI impact),AIFamiliarity,Nothing at all,Mixed,26.666140357378527,14.484718850522771,40.45457549714506,999
+Elections,Model 5 (+ general AI impact),AIFamiliarity,Nothing at all,Positive,12.504814032464697,4.50756155959457,22.308543983986798,999
+Elections,Model 5 (+ general AI impact),AIFamiliarity,Nothing at all,Negative,30.10330466271246,17.725350600738345,43.390196674078155,999
+Elections,Model 5 (+ general AI impact),AIFamiliarity,Nothing at all,Not sure,30.72574094744417,20.528708495964704,42.027950364873234,999
+Elections,Model 5 (+ general AI impact),AIFamiliarity,A little,Mixed,18.499305855198624,15.919077788016999,21.303336680600747,999
+Elections,Model 5 (+ general AI impact),AIFamiliarity,A little,Positive,9.429441860339335,7.477811936122193,11.503576807973909,999
+Elections,Model 5 (+ general AI impact),AIFamiliarity,A little,Negative,50.725422063064606,47.78577438144846,53.61998145515191,999
+Elections,Model 5 (+ general AI impact),AIFamiliarity,A little,Not sure,21.34583022139744,18.92662768111029,23.913129867765075,999
+Elections,Model 5 (+ general AI impact),AIFamiliarity,A lot,Mixed,16.212237491826983,13.661919688106435,18.925381316612125,999
+Elections,Model 5 (+ general AI impact),AIFamiliarity,A lot,Positive,8.015446107990854,6.221051794656464,10.012148669571165,999
+Elections,Model 5 (+ general AI impact),AIFamiliarity,A lot,Negative,57.01099227383551,53.48888449707814,60.2442394829141,999
+Elections,Model 5 (+ general AI impact),AIFamiliarity,A lot,Not sure,18.761324126346707,15.946079345759568,21.603730469780377,999
+Elections,Model 5 (+ general AI impact),AIUse,Less often,Mixed,17.66412304129591,14.481477197111767,20.547309230577333,999
+Elections,Model 5 (+ general AI impact),AIUse,Less often,Positive,8.540479612239302,6.528671435691486,10.892369879290994,999
+Elections,Model 5 (+ general AI impact),AIUse,Less often,Negative,51.743906667869574,48.18259363345373,55.01015838413744,999
+Elections,Model 5 (+ general AI impact),AIUse,Less often,Not sure,22.0514906785952,19.01727872083083,25.287551072962174,999
+Elections,Model 5 (+ general AI impact),AIUse,Several times a week,Mixed,17.23280629404785,13.460327766225127,21.43941467371981,999
+Elections,Model 5 (+ general AI impact),AIUse,Several times a week,Positive,9.30980200398077,6.646074562196683,12.372455230309436,999
+Elections,Model 5 (+ general AI impact),AIUse,Several times a week,Negative,54.89448113611945,50.26364992863578,59.55343704283291,999
+Elections,Model 5 (+ general AI impact),AIUse,Several times a week,Not sure,18.562910565851755,14.571623964491382,22.545604192776253,999
+Elections,Model 5 (+ general AI impact),AIUse,About once a day,Mixed,20.07728090306892,15.574932015792498,24.514998179794226,999
+Elections,Model 5 (+ general AI impact),AIUse,About once a day,Positive,9.05878564343586,5.941660295552001,12.694460061843898,999
+Elections,Model 5 (+ general AI impact),AIUse,About once a day,Negative,54.81277507329689,49.17251407602409,60.03499095256948,999
+Elections,Model 5 (+ general AI impact),AIUse,About once a day,Not sure,16.05115838019832,12.173683800491423,20.182584050083445,999
+Elections,Model 5 (+ general AI impact),AIUse,Several times a day,Mixed,15.562499389003943,12.251514085037037,19.37920175163055,999
+Elections,Model 5 (+ general AI impact),AIUse,Several times a day,Positive,8.872527986084474,6.017369301172579,11.669619498549242,999
+Elections,Model 5 (+ general AI impact),AIUse,Several times a day,Negative,51.918549109670586,47.684915607750106,56.26127653839217,999
+Elections,Model 5 (+ general AI impact),AIUse,Several times a day,Not sure,23.646423515241004,19.378447682622934,27.8582205744015,999
+Elections,Model 5 (+ general AI impact),AIUse,Almost constantly,Mixed,23.913400754741716,15.101017722439247,33.49949622056081,999
+Elections,Model 5 (+ general AI impact),AIUse,Almost constantly,Positive,10.283820224185149,5.947883931957513,16.1082262807478,999
+Elections,Model 5 (+ general AI impact),AIUse,Almost constantly,Negative,48.140879291799564,36.83953785679073,58.40841311793825,999
+Elections,Model 5 (+ general AI impact),AIUse,Almost constantly,Not sure,17.661899729273546,9.89569223429911,25.549855861162634,999
+Elections,Model 5 (+ general AI impact),Party,Republican or lean Republican,Mixed,17.51001844824847,14.374756375640963,20.695129475523302,999
+Elections,Model 5 (+ general AI impact),Party,Republican or lean Republican,Positive,8.535173031136575,6.372765549203904,11.018675051806694,999
+Elections,Model 5 (+ general AI impact),Party,Republican or lean Republican,Negative,53.67672331370841,50.15725018052447,57.216248750796225,999
+Elections,Model 5 (+ general AI impact),Party,Republican or lean Republican,Not sure,20.27808520690654,17.224513674856944,23.289605301744327,999
+Elections,Model 5 (+ general AI impact),Party,Democrat or lean Democratic,Mixed,17.975949311151382,15.353433508000178,20.557565572550622,999
+Elections,Model 5 (+ general AI impact),Party,Democrat or lean Democratic,Positive,9.249234234691944,7.364808398642916,11.482059018186092,999
+Elections,Model 5 (+ general AI impact),Party,Democrat or lean Democratic,Negative,51.44389820418994,47.70845525188075,54.553372664205355,999
+Elections,Model 5 (+ general AI impact),Party,Democrat or lean Democratic,Not sure,21.330918249966658,18.601557181445045,24.052847529500067,999
+Elections,Model 5 (+ general AI impact),Ideology,Moderate,Mixed,17.45945043741006,14.981280592136015,20.167127766774428,999
+Elections,Model 5 (+ general AI impact),Ideology,Moderate,Positive,9.823458318704445,7.815327723839093,11.882953001614684,999
+Elections,Model 5 (+ general AI impact),Ideology,Moderate,Negative,50.71047363804574,47.41027158488376,54.12479345677258,999
+Elections,Model 5 (+ general AI impact),Ideology,Moderate,Not sure,22.00661760583978,19.132151226855886,24.93230350381113,999
+Elections,Model 5 (+ general AI impact),Ideology,Very conservative,Mixed,15.900502847824436,10.129121876071402,22.289038935421175,999
+Elections,Model 5 (+ general AI impact),Ideology,Very conservative,Positive,11.125632994031932,6.306431638591968,17.053195237579395,999
+Elections,Model 5 (+ general AI impact),Ideology,Very conservative,Negative,55.26631901075857,48.41016845611688,61.777959192410336,999
+Elections,Model 5 (+ general AI impact),Ideology,Very conservative,Not sure,17.707545147385012,11.344384135258945,23.644133937387835,999
+Elections,Model 5 (+ general AI impact),Ideology,Conservative,Mixed,19.09992991479478,15.223903892763149,23.619580502888336,999
+Elections,Model 5 (+ general AI impact),Ideology,Conservative,Positive,5.742828731395874,3.6382778050357563,8.268574704236359,999
+Elections,Model 5 (+ general AI impact),Ideology,Conservative,Negative,55.27526245112712,50.38202428732311,59.637409955910094,999
+Elections,Model 5 (+ general AI impact),Ideology,Conservative,Not sure,19.881978902682192,15.937207281774219,23.730287203007155,999
+Elections,Model 5 (+ general AI impact),Ideology,Liberal,Mixed,20.705289388049987,15.966824073892932,25.53343128651505,999
+Elections,Model 5 (+ general AI impact),Ideology,Liberal,Positive,8.396340761875445,5.597302481067425,12.206680180037873,999
+Elections,Model 5 (+ general AI impact),Ideology,Liberal,Negative,50.92506241577676,45.60719609873299,55.96086526549973,999
+Elections,Model 5 (+ general AI impact),Ideology,Liberal,Not sure,19.97330743429769,16.12819691601583,24.369460640193097,999
+Elections,Model 5 (+ general AI impact),Ideology,Very liberal,Mixed,9.464700635820885,4.763098517567622,14.713843036819766,999
+Elections,Model 5 (+ general AI impact),Ideology,Very liberal,Positive,12.516447601889258,7.165499707008093,18.444349555854824,999
+Elections,Model 5 (+ general AI impact),Ideology,Very liberal,Negative,54.98143181970351,48.076494748566596,62.225441716275235,999
+Elections,Model 5 (+ general AI impact),Ideology,Very liberal,Not sure,23.037419942586475,16.633860508806496,29.736405467667172,999
+Economy,Model 4 (published sample),PersonalBenefitHarm,Benefit more likely,Mixed,27.187417337549984,22.580514788252497,31.64347468904818,1000
+Economy,Model 4 (published sample),PersonalBenefitHarm,Benefit more likely,Positive,40.28368932457431,35.47943933108973,45.5634823086318,1000
+Economy,Model 4 (published sample),PersonalBenefitHarm,Benefit more likely,Negative,17.233601802081555,12.843494777360458,21.756960490253576,1000
+Economy,Model 4 (published sample),PersonalBenefitHarm,Benefit more likely,Not sure,15.295291535794187,11.366978941765154,19.398023062221522,1000
+Economy,Model 4 (published sample),PersonalBenefitHarm,Not sure,Mixed,33.14001313887805,29.15748933560855,37.19565562376464,1000
+Economy,Model 4 (published sample),PersonalBenefitHarm,Not sure,Positive,16.253548101774975,13.448359896273493,19.322142407920005,1000
+Economy,Model 4 (published sample),PersonalBenefitHarm,Not sure,Negative,20.461579452171147,16.934219494094986,24.123411487171964,1000
+Economy,Model 4 (published sample),PersonalBenefitHarm,Not sure,Not sure,30.144859307175793,26.556988146330134,33.83248463022544,1000
+Economy,Model 4 (published sample),PersonalBenefitHarm,Harm more likely,Mixed,25.58614658675909,21.800820693507593,29.251336844606662,1000
+Economy,Model 4 (published sample),PersonalBenefitHarm,Harm more likely,Positive,13.253971216454548,10.543456492580354,16.529269074703933,1000
+Economy,Model 4 (published sample),PersonalBenefitHarm,Harm more likely,Negative,45.3367985445188,41.320694728949576,49.261085695254316,1000
+Economy,Model 4 (published sample),PersonalBenefitHarm,Harm more likely,Not sure,15.823083652267522,13.148100538485949,18.94005014933973,1000
+Economy,Model 4 (published sample),ConcernExcitement,Equally concerned and excited,Mixed,34.07552310870029,30.325764169071324,37.83050926683656,1000
+Economy,Model 4 (published sample),ConcernExcitement,Equally concerned and excited,Positive,23.272632315146762,20.272035967927014,26.229928477903915,1000
+Economy,Model 4 (published sample),ConcernExcitement,Equally concerned and excited,Negative,23.1143478663646,19.780936900622123,26.73985651647432,1000
+Economy,Model 4 (published sample),ConcernExcitement,Equally concerned and excited,Not sure,19.537496709788403,16.674490535211024,22.280560391410944,1000
+Economy,Model 4 (published sample),ConcernExcitement,More excited than concerned,Mixed,26.331052866500315,19.606578812258533,34.10927649129764,1000
+Economy,Model 4 (published sample),ConcernExcitement,More excited than concerned,Positive,36.696474071627286,30.718473774397935,43.51735066751699,1000
+Economy,Model 4 (published sample),ConcernExcitement,More excited than concerned,Negative,19.321262045400104,10.9430721166258,26.89654858963931,1000
+Economy,Model 4 (published sample),ConcernExcitement,More excited than concerned,Not sure,17.651211016472324,10.86510883187505,25.15500385518689,1000
+Economy,Model 4 (published sample),ConcernExcitement,More concerned than excited,Mixed,23.099893192915054,19.721576421669027,26.410399308732735,1000
+Economy,Model 4 (published sample),ConcernExcitement,More concerned than excited,Positive,16.481389236824555,13.737171903389845,19.468416218008333,1000
+Economy,Model 4 (published sample),ConcernExcitement,More concerned than excited,Negative,38.52937264027525,35.20521294820234,42.008606476143115,1000
+Economy,Model 4 (published sample),ConcernExcitement,More concerned than excited,Not sure,21.889344929985217,19.309632204871367,25.017421657196692,1000
+Economy,Model 4 (published sample),TrustAI,"Yes, it will",Mixed,27.731690831988683,22.027505625494584,33.95636141669802,1000
+Economy,Model 4 (published sample),TrustAI,"Yes, it will",Positive,25.751361992268855,21.14758269998295,30.585823306457083,1000
+Economy,Model 4 (published sample),TrustAI,"Yes, it will",Negative,28.183189361488914,21.98673136509466,33.870278499663506,1000
+Economy,Model 4 (published sample),TrustAI,"Yes, it will",Not sure,18.333757814253577,12.938755500138566,24.361289535511453,1000
+Economy,Model 4 (published sample),TrustAI,Not sure,Mixed,25.589511860617804,21.476740985033118,29.9506533732937,1000
+Economy,Model 4 (published sample),TrustAI,Not sure,Positive,22.73775816293752,19.516428276268197,26.387267449805783,1000
+Economy,Model 4 (published sample),TrustAI,Not sure,Negative,23.75760606832347,19.965916631921207,27.788613833081893,1000
+Economy,Model 4 (published sample),TrustAI,Not sure,Not sure,27.915123908121164,23.846903054864672,32.07329320809291,1000
+Economy,Model 4 (published sample),TrustAI,"No, it will not",Mixed,27.70020222518785,24.763871080243508,30.453156782152686,1000
+Economy,Model 4 (published sample),TrustAI,"No, it will not",Positive,20.796782749547873,18.395783402481626,23.225242332291664,1000
+Economy,Model 4 (published sample),TrustAI,"No, it will not",Negative,34.04344741937003,31.231928152861354,36.72095825326638,1000
+Economy,Model 4 (published sample),TrustAI,"No, it will not",Not sure,17.459567605894424,15.423657280817718,19.70003153965154,1000
+Economy,Model 4 (published sample),AIFamiliarity,Nothing at all,Mixed,21.90046262650488,9.08297377402275,34.166361768712704,1000
+Economy,Model 4 (published sample),AIFamiliarity,Nothing at all,Positive,19.4211550894519,9.304876386790543,28.265895179791027,1000
+Economy,Model 4 (published sample),AIFamiliarity,Nothing at all,Negative,23.763674489998547,13.727486822288382,34.60671527594814,1000
+Economy,Model 4 (published sample),AIFamiliarity,Nothing at all,Not sure,34.914707794044716,25.04706482286705,47.61590488908428,1000
+Economy,Model 4 (published sample),AIFamiliarity,A little,Mixed,26.513189789344942,23.56020951490984,29.189369978227013,1000
+Economy,Model 4 (published sample),AIFamiliarity,A little,Positive,21.79583520442966,19.54545385496883,24.312082398305108,1000
+Economy,Model 4 (published sample),AIFamiliarity,A little,Negative,31.24682545324004,28.285271544982532,33.97584413149015,1000
+Economy,Model 4 (published sample),AIFamiliarity,A little,Not sure,20.444149552985415,18.20908972741221,22.869043384405263,1000
+Economy,Model 4 (published sample),AIFamiliarity,A lot,Mixed,27.82359525308141,24.854101298791694,31.080085947209714,1000
+Economy,Model 4 (published sample),AIFamiliarity,A lot,Positive,22.764733736181157,19.812318854378237,25.480385097752105,1000
+Economy,Model 4 (published sample),AIFamiliarity,A lot,Negative,32.57369006522758,29.37375192675057,36.0222129355324,1000
+Economy,Model 4 (published sample),AIFamiliarity,A lot,Not sure,16.837980945509766,14.03126493393275,19.56993364126821,1000
+Economy,Model 4 (published sample),AIUse,Less often,Mixed,22.660498807977227,19.802685627220875,25.927332311592576,1000
+Economy,Model 4 (published sample),AIUse,Less often,Positive,22.01708484210456,18.838300831160836,25.443427538318435,1000
+Economy,Model 4 (published sample),AIUse,Less often,Negative,32.96171223391616,29.648783566790883,36.00796562426066,1000
+Economy,Model 4 (published sample),AIUse,Less often,Not sure,22.360704116002022,19.47875986144514,25.331081045142632,1000
+Economy,Model 4 (published sample),AIUse,Several times a week,Mixed,28.855804351134744,24.466120766611468,33.92503996280865,1000
+Economy,Model 4 (published sample),AIUse,Several times a week,Positive,19.93162859506372,16.411802020208274,23.539177028472412,1000
+Economy,Model 4 (published sample),AIUse,Several times a week,Negative,33.05315870908493,27.922576852029344,37.5850163371713,1000
+Economy,Model 4 (published sample),AIUse,Several times a week,Not sure,18.159408344716564,14.088593977421851,22.2730720760066,1000
+Economy,Model 4 (published sample),AIUse,About once a day,Mixed,31.834077705929907,26.139952593988642,37.28242554218035,1000
+Economy,Model 4 (published sample),AIUse,About once a day,Positive,23.96216400347979,19.592749409394184,28.465840804500047,1000
+Economy,Model 4 (published sample),AIUse,About once a day,Negative,28.03490871473766,22.8729534670022,33.64228590471887,1000
+Economy,Model 4 (published sample),AIUse,About once a day,Not sure,16.168849575852654,11.953810367241017,20.565582294853687,1000
+Economy,Model 4 (published sample),AIUse,Several times a day,Mixed,29.148225979433363,24.741810276767577,33.13895970987553,1000
+Economy,Model 4 (published sample),AIUse,Several times a day,Positive,22.039644931848734,18.836574733622935,25.359502663550387,1000
+Economy,Model 4 (published sample),AIUse,Several times a day,Negative,29.841801575715333,25.884621658150497,33.921012046037546,1000
+Economy,Model 4 (published sample),AIUse,Several times a day,Not sure,18.970327513002548,15.038456016023005,22.839688182973887,1000
+Economy,Model 4 (published sample),AIUse,Almost constantly,Mixed,30.56707352794705,19.70974760795391,42.082223552871625,1000
+Economy,Model 4 (published sample),AIUse,Almost constantly,Positive,26.55148395302541,19.17787682251761,35.17826577580534,1000
+Economy,Model 4 (published sample),AIUse,Almost constantly,Negative,28.000408057916783,19.504083454278934,37.37760161959323,1000
+Economy,Model 4 (published sample),AIUse,Almost constantly,Not sure,14.881034461110817,6.72868839311508,24.434180575710773,1000
+Economy,Model 4 (published sample),Party,Republican or lean Republican,Mixed,27.77585816120345,24.218140211644346,31.393974383921304,1000
+Economy,Model 4 (published sample),Party,Republican or lean Republican,Positive,20.278394430662537,17.648290851826683,23.178373616063052,1000
+Economy,Model 4 (published sample),Party,Republican or lean Republican,Negative,34.28568399062063,30.434602460240463,37.92614636409879,1000
+Economy,Model 4 (published sample),Party,Republican or lean Republican,Not sure,17.660063417513335,14.938787548701745,20.589234929003847,1000
+Economy,Model 4 (published sample),Party,Democrat or lean Democratic,Mixed,25.830205713189624,22.584817028350077,29.023410697504776,1000
+Economy,Model 4 (published sample),Party,Democrat or lean Democratic,Positive,23.822329114211982,21.016930535217366,26.966746609617402,1000
+Economy,Model 4 (published sample),Party,Democrat or lean Democratic,Negative,28.03612040812233,24.84097589462398,31.57815228181695,1000
+Economy,Model 4 (published sample),Party,Democrat or lean Democratic,Not sure,22.311344764476083,19.500398865693736,25.561307141155353,1000
+Economy,Model 4 (published sample),Ideology,Moderate,Mixed,26.695476601121598,23.489503574573916,30.080168347380265,1000
+Economy,Model 4 (published sample),Ideology,Moderate,Positive,21.981755744627783,19.252771111743,24.907136417594185,1000
+Economy,Model 4 (published sample),Ideology,Moderate,Negative,31.59524688925331,27.9508316907908,34.78463735007698,1000
+Economy,Model 4 (published sample),Ideology,Moderate,Not sure,19.72752076499738,16.83711112276205,22.505340137374947,1000
+Economy,Model 4 (published sample),Ideology,Very conservative,Mixed,27.890007547491507,20.34460173074463,36.30558521118022,1000
+Economy,Model 4 (published sample),Ideology,Very conservative,Positive,20.128086037107654,14.516251744876296,26.664429718388426,1000
+Economy,Model 4 (published sample),Ideology,Very conservative,Negative,33.66876836454533,27.622487674703468,40.07972118904429,1000
+Economy,Model 4 (published sample),Ideology,Very conservative,Not sure,18.313138050855464,12.604937694228276,24.926177140910163,1000
+Economy,Model 4 (published sample),Ideology,Conservative,Mixed,23.218444838936815,19.475575358310497,27.70317448679262,1000
+Economy,Model 4 (published sample),Ideology,Conservative,Positive,23.466833690097964,19.267735346091936,27.135685389329332,1000
+Economy,Model 4 (published sample),Ideology,Conservative,Negative,31.74414872963773,27.795553047674325,36.01744376964845,1000
+Economy,Model 4 (published sample),Ideology,Conservative,Not sure,21.570572741327442,17.534478219936105,25.81623742038297,1000
+Economy,Model 4 (published sample),Ideology,Liberal,Mixed,31.651967197714427,25.54613626373979,37.33533338487802,1000
+Economy,Model 4 (published sample),Ideology,Liberal,Positive,20.29948319007238,16.884468212740362,24.53526893399308,1000
+Economy,Model 4 (published sample),Ideology,Liberal,Negative,28.90333536154771,24.093842745444352,33.93052703787618,1000
+Economy,Model 4 (published sample),Ideology,Liberal,Not sure,19.145214250665507,15.160250509596848,23.083706889610035,1000
+Economy,Model 4 (published sample),Ideology,Very liberal,Mixed,24.43227337152795,17.56992027733843,31.86654395723012,1000
+Economy,Model 4 (published sample),Ideology,Very liberal,Positive,24.50973921673031,18.233949712026813,30.899483734394874,1000
+Economy,Model 4 (published sample),Ideology,Very liberal,Negative,30.926830217789615,23.891404468561447,38.30447305090143,1000
+Economy,Model 4 (published sample),Ideology,Very liberal,Not sure,20.131157193952095,14.021723288355723,26.215371655188562,1000
+Economy,Model 5 (+ general AI impact),PersonalBenefitHarm,Benefit more likely,Mixed,27.854583226103625,23.094233313317282,32.5693055531034,1000
+Economy,Model 5 (+ general AI impact),PersonalBenefitHarm,Benefit more likely,Positive,32.32387653917101,28.309471270962096,36.75985747491756,1000
+Economy,Model 5 (+ general AI impact),PersonalBenefitHarm,Benefit more likely,Negative,23.120919408317906,18.339126603910604,27.995679995193036,1000
+Economy,Model 5 (+ general AI impact),PersonalBenefitHarm,Benefit more likely,Not sure,16.700620826407533,12.911245330074037,20.888810058648332,1000
+Economy,Model 5 (+ general AI impact),PersonalBenefitHarm,Not sure,Mixed,31.31047078508263,27.42973251312122,35.428010482429215,1000
+Economy,Model 5 (+ general AI impact),PersonalBenefitHarm,Not sure,Positive,17.290988728770532,14.317581093016116,20.26165741505655,1000
+Economy,Model 5 (+ general AI impact),PersonalBenefitHarm,Not sure,Negative,24.11548449784899,20.03463284443352,27.8849729381861,1000
+Economy,Model 5 (+ general AI impact),PersonalBenefitHarm,Not sure,Not sure,27.283055988297782,23.5424352882221,31.12064353271458,1000
+Economy,Model 5 (+ general AI impact),PersonalBenefitHarm,Harm more likely,Mixed,26.25762234060404,22.560360914513762,30.109011309733734,1000
+Economy,Model 5 (+ general AI impact),PersonalBenefitHarm,Harm more likely,Positive,17.443082135517436,14.016547012071278,20.958479258239816,1000
+Economy,Model 5 (+ general AI impact),PersonalBenefitHarm,Harm more likely,Negative,39.37003304253664,35.73917377269649,43.39588735929617,1000
+Economy,Model 5 (+ general AI impact),PersonalBenefitHarm,Harm more likely,Not sure,16.929262481341993,14.112320310773137,19.924454087875006,1000
+Economy,Model 5 (+ general AI impact),ConcernExcitement,Equally concerned and excited,Mixed,30.899636528134355,27.34203074455247,34.73632910707015,1000
+Economy,Model 5 (+ general AI impact),ConcernExcitement,Equally concerned and excited,Positive,22.951134046895103,20.4156974366581,25.534217268805502,1000
+Economy,Model 5 (+ general AI impact),ConcernExcitement,Equally concerned and excited,Negative,27.011673478188786,23.19683500059792,30.782827531248348,1000
+Economy,Model 5 (+ general AI impact),ConcernExcitement,Equally concerned and excited,Not sure,19.137555946781717,16.132197703282124,22.115645612185528,1000
+Economy,Model 5 (+ general AI impact),ConcernExcitement,More excited than concerned,Mixed,29.462555358034997,22.552343990372034,36.766962945921435,1000
+Economy,Model 5 (+ general AI impact),ConcernExcitement,More excited than concerned,Positive,25.506820378279176,20.60935517388087,31.29784325049515,1000
+Economy,Model 5 (+ general AI impact),ConcernExcitement,More excited than concerned,Negative,27.135529044837842,17.958369552030103,34.3712972414513,1000
+Economy,Model 5 (+ general AI impact),ConcernExcitement,More excited than concerned,Not sure,17.895095218847988,11.545640010524759,25.21575644105914,1000
+Economy,Model 5 (+ general AI impact),ConcernExcitement,More concerned than excited,Mixed,23.681509981371267,20.806135945864714,26.875606421978794,1000
+Economy,Model 5 (+ general AI impact),ConcernExcitement,More concerned than excited,Positive,20.120716098149146,17.18370577149468,23.342741045397375,1000
+Economy,Model 5 (+ general AI impact),ConcernExcitement,More concerned than excited,Negative,34.53316737908597,31.626200571199263,37.4486263085369,1000
+Economy,Model 5 (+ general AI impact),ConcernExcitement,More concerned than excited,Not sure,21.664606541393635,18.85300002464098,24.375395386871414,1000
+Economy,Model 5 (+ general AI impact),TrustAI,"Yes, it will",Mixed,27.22083563512238,21.94570457664912,32.75397712400999,1000
+Economy,Model 5 (+ general AI impact),TrustAI,"Yes, it will",Positive,23.440387097499524,19.42417364031461,27.934229077732407,1000
+Economy,Model 5 (+ general AI impact),TrustAI,"Yes, it will",Negative,31.12007167487213,24.486489826875236,36.76088593289796,1000
+Economy,Model 5 (+ general AI impact),TrustAI,"Yes, it will",Not sure,18.21870559250588,12.945258027308757,23.722817215745785,1000
+Economy,Model 5 (+ general AI impact),TrustAI,Not sure,Mixed,25.62248714291826,21.418051104607507,30.07976698572262,1000
+Economy,Model 5 (+ general AI impact),TrustAI,Not sure,Positive,22.893781541887208,19.604921060244855,26.285842843338553,1000
+Economy,Model 5 (+ general AI impact),TrustAI,Not sure,Negative,25.369597945897464,20.77503818325004,29.477225957303375,1000
+Economy,Model 5 (+ general AI impact),TrustAI,Not sure,Not sure,26.11413336929705,22.438960800550014,30.11169963849737,1000
+Economy,Model 5 (+ general AI impact),TrustAI,"No, it will not",Mixed,27.509941556441376,24.782663145572577,30.09261670300306,1000
+Economy,Model 5 (+ general AI impact),TrustAI,"No, it will not",Positive,21.45395946488207,19.051334551428226,23.850533529215806,1000
+Economy,Model 5 (+ general AI impact),TrustAI,"No, it will not",Negative,33.15894269288781,30.603871039878666,35.8008249250933,1000
+Economy,Model 5 (+ general AI impact),TrustAI,"No, it will not",Not sure,17.877156285788598,15.752993415763186,20.097164971755245,1000
+Economy,Model 5 (+ general AI impact),AIFamiliarity,Nothing at all,Mixed,26.622244919812655,13.620568239935535,39.19122272468949,1000
+Economy,Model 5 (+ general AI impact),AIFamiliarity,Nothing at all,Positive,22.03909737416002,11.77206036328907,32.14205865585181,1000
+Economy,Model 5 (+ general AI impact),AIFamiliarity,Nothing at all,Negative,23.217495800023336,13.52519116485257,34.936681234039064,1000
+Economy,Model 5 (+ general AI impact),AIFamiliarity,Nothing at all,Not sure,28.121161906004033,18.069164366363392,39.47368149516372,1000
+Economy,Model 5 (+ general AI impact),AIFamiliarity,A little,Mixed,26.46719915874697,23.35345919891205,29.097031230543834,1000
+Economy,Model 5 (+ general AI impact),AIFamiliarity,A little,Positive,21.463858727857122,19.190678928391776,24.104654076519026,1000
+Economy,Model 5 (+ general AI impact),AIFamiliarity,A little,Negative,31.49270390531369,28.586926070428127,34.20193055350983,1000
+Economy,Model 5 (+ general AI impact),AIFamiliarity,A little,Not sure,20.576238208082234,18.360243662166287,22.94455264501167,1000
+Economy,Model 5 (+ general AI impact),AIFamiliarity,A lot,Mixed,27.256488881273576,24.159233080567464,30.511160230326844,1000
+Economy,Model 5 (+ general AI impact),AIFamiliarity,A lot,Positive,22.93185319064646,19.92741849027887,25.47291089238858,1000
+Economy,Model 5 (+ general AI impact),AIFamiliarity,A lot,Negative,32.404742402853735,29.240183046168145,35.77254029525675,1000
+Economy,Model 5 (+ general AI impact),AIFamiliarity,A lot,Not sure,17.406915525226218,14.626411325294189,20.27619955731592,1000
+Economy,Model 5 (+ general AI impact),AIUse,Less often,Mixed,23.153380768090813,20.246200378693914,26.27973226852054,1000
+Economy,Model 5 (+ general AI impact),AIUse,Less often,Positive,22.999757816133606,19.706802166746694,26.140330514736654,1000
+Economy,Model 5 (+ general AI impact),AIUse,Less often,Negative,32.24012243306098,28.950298446544416,35.186128640187015,1000
+Economy,Model 5 (+ general AI impact),AIUse,Less often,Not sure,21.606738982714653,18.97607879435583,24.356763273846727,1000
+Economy,Model 5 (+ general AI impact),AIUse,Several times a week,Mixed,28.006211266818287,23.328315852731414,32.56112785579446,1000
+Economy,Model 5 (+ general AI impact),AIUse,Several times a week,Positive,19.68355247654079,16.11850822598652,23.430888252326707,1000
+Economy,Model 5 (+ general AI impact),AIUse,Several times a week,Negative,33.376961146644334,29.063906304447784,37.57329128045264,1000
+Economy,Model 5 (+ general AI impact),AIUse,Several times a week,Not sure,18.933275109996604,14.795294708153717,23.200775397898774,1000
+Economy,Model 5 (+ general AI impact),AIUse,About once a day,Mixed,32.07440467626434,26.592527003315634,37.71888714378692,1000
+Economy,Model 5 (+ general AI impact),AIUse,About once a day,Positive,22.905513797451746,19.06781386143036,27.42527002239468,1000
+Economy,Model 5 (+ general AI impact),AIUse,About once a day,Negative,28.958095022310502,24.023647621151603,34.095237304098816,1000
+Economy,Model 5 (+ general AI impact),AIUse,About once a day,Not sure,16.06198650397345,11.973840413202343,19.965018892771937,1000
+Economy,Model 5 (+ general AI impact),AIUse,Several times a day,Mixed,28.2203333646097,23.621591554352392,32.44580783206554,1000
+Economy,Model 5 (+ general AI impact),AIUse,Several times a day,Positive,22.12778454609869,18.7373272397702,25.378157614455933,1000
+Economy,Model 5 (+ general AI impact),AIUse,Several times a day,Negative,30.145067098747507,26.434629236256413,34.282450363280816,1000
+Economy,Model 5 (+ general AI impact),AIUse,Several times a day,Not sure,19.50681499054409,15.709734402360983,23.165789817621697,1000
+Economy,Model 5 (+ general AI impact),AIUse,Almost constantly,Mixed,30.19383784655943,20.60662567593427,38.69771791872195,1000
+Economy,Model 5 (+ general AI impact),AIUse,Almost constantly,Positive,23.65071210224392,17.536857704660797,31.212139710348396,1000
+Economy,Model 5 (+ general AI impact),AIUse,Almost constantly,Negative,29.850933257972805,22.434408343112487,37.5963208652697,1000
+Economy,Model 5 (+ general AI impact),AIUse,Almost constantly,Not sure,16.30451679322381,8.161498812886595,25.389220484809854,1000
+Economy,Model 5 (+ general AI impact),Party,Republican or lean Republican,Mixed,28.587210938455136,25.09581135894441,32.34150379030328,1000
+Economy,Model 5 (+ general AI impact),Party,Republican or lean Republican,Positive,20.88717061393202,18.11790584981193,23.77388628739742,1000
+Economy,Model 5 (+ general AI impact),Party,Republican or lean Republican,Negative,33.12209254129491,29.507432472598317,36.36152369743889,1000
+Economy,Model 5 (+ general AI impact),Party,Republican or lean Republican,Not sure,17.403525906318013,14.663084769629304,19.94573989003289,1000
+Economy,Model 5 (+ general AI impact),Party,Democrat or lean Democratic,Mixed,25.111182384372082,21.944300088973815,28.222557566021038,1000
+Economy,Model 5 (+ general AI impact),Party,Democrat or lean Democratic,Positive,23.153686243339884,20.298794651544906,26.20775208507562,1000
+Economy,Model 5 (+ general AI impact),Party,Democrat or lean Democratic,Negative,29.31889782891382,25.91675347599732,32.46932492461049,1000
+Economy,Model 5 (+ general AI impact),Party,Democrat or lean Democratic,Not sure,22.41623354337417,19.240267747137437,25.750119469857296,1000
+Economy,Model 5 (+ general AI impact),Ideology,Moderate,Mixed,26.902298155543015,23.9054748732377,30.120757854162566,1000
+Economy,Model 5 (+ general AI impact),Ideology,Moderate,Positive,21.802275226908332,19.133808304465827,24.4223058874792,1000
+Economy,Model 5 (+ general AI impact),Ideology,Moderate,Negative,31.583605530787384,28.402790709932297,34.91719439294808,1000
+Economy,Model 5 (+ general AI impact),Ideology,Moderate,Not sure,19.71182108676122,16.81001019103014,22.42707222541782,1000
+Economy,Model 5 (+ general AI impact),Ideology,Very conservative,Mixed,27.02447728219498,19.580337878654237,34.23129826021679,1000
+Economy,Model 5 (+ general AI impact),Ideology,Very conservative,Positive,20.76500314682743,15.216344026409864,26.99539583929119,1000
+Economy,Model 5 (+ general AI impact),Ideology,Very conservative,Negative,34.181063513475415,28.293581416171993,40.119186432198504,1000
+Economy,Model 5 (+ general AI impact),Ideology,Very conservative,Not sure,18.029456057502276,12.5862360467789,24.359909874047116,1000
+Economy,Model 5 (+ general AI impact),Ideology,Conservative,Mixed,22.63901874578372,18.591037465019074,26.934292568704393,1000
+Economy,Model 5 (+ general AI impact),Ideology,Conservative,Positive,23.372108823238452,19.19040717491306,27.520318220034763,1000
+Economy,Model 5 (+ general AI impact),Ideology,Conservative,Negative,32.425193003075265,28.393248022907287,36.499640231161926,1000
+Economy,Model 5 (+ general AI impact),Ideology,Conservative,Not sure,21.563679427902578,17.34352893438694,25.91926153476868,1000
+Economy,Model 5 (+ general AI impact),Ideology,Liberal,Mixed,32.051612112354036,26.38939285404583,37.45173873235137,1000
+Economy,Model 5 (+ general AI impact),Ideology,Liberal,Positive,20.157884772182328,16.750315298981683,23.911123268700912,1000
+Economy,Model 5 (+ general AI impact),Ideology,Liberal,Negative,29.018279581715127,24.387023804359494,33.99297488489363,1000
+Economy,Model 5 (+ general AI impact),Ideology,Liberal,Not sure,18.77222353374849,14.923481280323381,22.760571434491844,1000
+Economy,Model 5 (+ general AI impact),Ideology,Very liberal,Mixed,25.506065912767216,18.738582016192247,32.69865330389254,1000
+Economy,Model 5 (+ general AI impact),Ideology,Very liberal,Positive,25.748437376654966,19.670047673825515,32.48674200292248,1000
+Economy,Model 5 (+ general AI impact),Ideology,Very liberal,Negative,28.11182302288874,21.810006780206944,34.066912314440884,1000
+Economy,Model 5 (+ general AI impact),Ideology,Very liberal,Not sure,20.63367368768904,14.02462091331636,27.180832062816425,1000
+Criminal justice,Model 4 (published sample),PersonalBenefitHarm,Benefit more likely,Mixed,22.456264287518124,18.308991793285173,26.741189922517307,1000
+Criminal justice,Model 4 (published sample),PersonalBenefitHarm,Benefit more likely,Positive,32.23688544300669,27.19069844862856,37.627508827920806,1000
+Criminal justice,Model 4 (published sample),PersonalBenefitHarm,Benefit more likely,Negative,21.402012342565648,17.15148245495708,25.84688557876201,1000
+Criminal justice,Model 4 (published sample),PersonalBenefitHarm,Benefit more likely,Not sure,23.90483792690955,19.87484639474854,28.500038238552143,1000
+Criminal justice,Model 4 (published sample),PersonalBenefitHarm,Not sure,Mixed,23.795417914438417,20.139417166963124,27.290123126733345,1000
+Criminal justice,Model 4 (published sample),PersonalBenefitHarm,Not sure,Positive,16.173793185344238,13.041992879944644,19.340475711828933,1000
+Criminal justice,Model 4 (published sample),PersonalBenefitHarm,Not sure,Negative,23.499918399838695,20.122558347579968,27.314082205088,1000
+Criminal justice,Model 4 (published sample),PersonalBenefitHarm,Not sure,Not sure,36.53087050037873,32.69092962905706,40.55283031197778,1000
+Criminal justice,Model 4 (published sample),PersonalBenefitHarm,Harm more likely,Mixed,19.42063271500702,16.427359855212163,22.748266747964593,1000
+Criminal justice,Model 4 (published sample),PersonalBenefitHarm,Harm more likely,Positive,13.171979011993864,9.905455329423447,16.550534432988744,1000
+Criminal justice,Model 4 (published sample),PersonalBenefitHarm,Harm more likely,Negative,45.15974070639477,41.20029151394006,49.10131157863049,1000
+Criminal justice,Model 4 (published sample),PersonalBenefitHarm,Harm more likely,Not sure,22.247647566604307,19.09573810497794,25.579157974478477,1000
+Criminal justice,Model 4 (published sample),ConcernExcitement,Equally concerned and excited,Mixed,25.817976993729687,22.382841407146824,29.175788686950693,1000
+Criminal justice,Model 4 (published sample),ConcernExcitement,Equally concerned and excited,Positive,20.90949938383132,17.978933017028545,24.26249720212812,1000
+Criminal justice,Model 4 (published sample),ConcernExcitement,Equally concerned and excited,Negative,26.906329578655434,23.058402713995704,30.58572131038289,1000
+Criminal justice,Model 4 (published sample),ConcernExcitement,Equally concerned and excited,Not sure,26.366194043783647,23.1222528504481,29.84387852701681,1000
+Criminal justice,Model 4 (published sample),ConcernExcitement,More excited than concerned,Mixed,22.23749376664065,16.076524057390433,29.485708453054233,1000
+Criminal justice,Model 4 (published sample),ConcernExcitement,More excited than concerned,Positive,27.37761754282859,21.534999059292552,34.38460489178573,1000
+Criminal justice,Model 4 (published sample),ConcernExcitement,More excited than concerned,Negative,20.16673767798376,12.951925651150267,27.935038832439385,1000
+Criminal justice,Model 4 (published sample),ConcernExcitement,More excited than concerned,Not sure,30.218151012547068,23.22587128034821,38.43378391013064,1000
+Criminal justice,Model 4 (published sample),ConcernExcitement,More concerned than excited,Mixed,17.4578405776312,14.908284512034323,20.164808658266832,1000
+Criminal justice,Model 4 (published sample),ConcernExcitement,More concerned than excited,Positive,15.916081579965487,12.855645022860122,19.185799499685828,1000
+Criminal justice,Model 4 (published sample),ConcernExcitement,More concerned than excited,Negative,39.21614957194494,36.08844300254685,42.597286911295065,1000
+Criminal justice,Model 4 (published sample),ConcernExcitement,More concerned than excited,Not sure,27.409928270458412,24.348998114912103,30.476452727847875,1000
+Criminal justice,Model 4 (published sample),TrustAI,"Yes, it will",Mixed,21.078915948479533,15.82389299376249,26.634804616802715,1000
+Criminal justice,Model 4 (published sample),TrustAI,"Yes, it will",Positive,22.555579084665837,18.237806773742886,27.75029414002323,1000
+Criminal justice,Model 4 (published sample),TrustAI,"Yes, it will",Negative,28.638027862660014,21.665767493891643,34.61031838083896,1000
+Criminal justice,Model 4 (published sample),TrustAI,"Yes, it will",Not sure,27.72747710419466,22.139476912502793,34.02880344717214,1000
+Criminal justice,Model 4 (published sample),TrustAI,Not sure,Mixed,20.800237500177644,16.94250680062122,24.618803612264873,1000
+Criminal justice,Model 4 (published sample),TrustAI,Not sure,Positive,20.327424737856724,16.992982741114325,23.955770970750475,1000
+Criminal justice,Model 4 (published sample),TrustAI,Not sure,Negative,24.77150301690719,20.619109958458175,28.951896299270597,1000
+Criminal justice,Model 4 (published sample),TrustAI,Not sure,Not sure,34.100834745058506,29.679153011417288,38.4894978878204,1000
+Criminal justice,Model 4 (published sample),TrustAI,"No, it will not",Mixed,21.414196947387882,18.907985402572027,23.718629398852038,1000
+Criminal justice,Model 4 (published sample),TrustAI,"No, it will not",Positive,18.402594374351203,15.93556107859058,20.902266472540504,1000
+Criminal justice,Model 4 (published sample),TrustAI,"No, it will not",Negative,36.14850022714068,33.37334663877523,38.79695671451368,1000
+Criminal justice,Model 4 (published sample),TrustAI,"No, it will not",Not sure,24.034708451120355,21.565308519509486,26.59087965243127,1000
+Criminal justice,Model 4 (published sample),AIFamiliarity,Nothing at all,Mixed,14.792788389992914,6.458155958397526,24.774790407311368,1000
+Criminal justice,Model 4 (published sample),AIFamiliarity,Nothing at all,Positive,19.189844516917443,7.301187633086919,29.486279985749082,1000
+Criminal justice,Model 4 (published sample),AIFamiliarity,Nothing at all,Negative,24.0367552203577,12.927091425830808,35.99399567019793,1000
+Criminal justice,Model 4 (published sample),AIFamiliarity,Nothing at all,Not sure,41.98061187273214,29.545530248694973,55.18544571430637,1000
+Criminal justice,Model 4 (published sample),AIFamiliarity,A little,Mixed,20.551761315658762,17.91166094191504,23.093750365385823,1000
+Criminal justice,Model 4 (published sample),AIFamiliarity,A little,Positive,19.702742031238405,17.161477450056832,22.28595615195229,1000
+Criminal justice,Model 4 (published sample),AIFamiliarity,A little,Negative,31.965634510300212,29.170974234381365,34.620305803084264,1000
+Criminal justice,Model 4 (published sample),AIFamiliarity,A little,Not sure,27.77986214280273,25.04518031599205,30.712835042726567,1000
+Criminal justice,Model 4 (published sample),AIFamiliarity,A lot,Mixed,22.214219578673568,19.556940964666424,25.306157041727452,1000
+Criminal justice,Model 4 (published sample),AIFamiliarity,A lot,Positive,19.38891633875969,16.555655780833675,22.401737083708642,1000
+Criminal justice,Model 4 (published sample),AIFamiliarity,A lot,Negative,35.393796150835634,32.09186139311224,38.790477791331945,1000
+Criminal justice,Model 4 (published sample),AIFamiliarity,A lot,Not sure,23.00306793173114,19.885424958605224,26.057593419964594,1000
+Criminal justice,Model 4 (published sample),AIUse,Less often,Mixed,18.541030684203932,15.719486168470814,21.495721226205784,1000
+Criminal justice,Model 4 (published sample),AIUse,Less often,Positive,17.09414123241703,14.173987325413407,20.3591755755526,1000
+Criminal justice,Model 4 (published sample),AIUse,Less often,Negative,34.38709793013307,30.863691804027738,37.77147000331944,1000
+Criminal justice,Model 4 (published sample),AIUse,Less often,Not sure,29.977730153245965,26.47603018282258,33.29971879770232,1000
+Criminal justice,Model 4 (published sample),AIUse,Several times a week,Mixed,19.45688011075562,15.93546618318661,23.650619966562086,1000
+Criminal justice,Model 4 (published sample),AIUse,Several times a week,Positive,19.240776415738285,14.962868288699905,23.329810601337577,1000
+Criminal justice,Model 4 (published sample),AIUse,Several times a week,Negative,34.435144304859314,29.765518378287688,39.00555403399778,1000
+Criminal justice,Model 4 (published sample),AIUse,Several times a week,Not sure,26.867199168646767,22.41848100704881,31.630937977625084,1000
+Criminal justice,Model 4 (published sample),AIUse,About once a day,Mixed,26.075579118006647,20.672927266047136,31.32568757382715,1000
+Criminal justice,Model 4 (published sample),AIUse,About once a day,Positive,18.723102538708154,13.865976719281276,23.772381577395965,1000
+Criminal justice,Model 4 (published sample),AIUse,About once a day,Negative,33.2866551730526,27.670625846973735,38.94040617116789,1000
+Criminal justice,Model 4 (published sample),AIUse,About once a day,Not sure,21.91466317023266,17.139990505328534,26.629817390025444,1000
+Criminal justice,Model 4 (published sample),AIUse,Several times a day,Mixed,23.822249361770055,19.38602509239458,28.026889923810582,1000
+Criminal justice,Model 4 (published sample),AIUse,Several times a day,Positive,21.126819422409966,17.531725062411862,25.024372500587244,1000
+Criminal justice,Model 4 (published sample),AIUse,Several times a day,Negative,30.3315104475417,26.35902028849129,34.271148283663294,1000
+Criminal justice,Model 4 (published sample),AIUse,Several times a day,Not sure,24.719420768278326,20.846183179558512,28.84619389289153,1000
+Criminal justice,Model 4 (published sample),AIUse,Almost constantly,Mixed,20.781176143594056,12.012389236662264,29.82950652686465,1000
+Criminal justice,Model 4 (published sample),AIUse,Almost constantly,Positive,33.1738037595588,24.504849393215725,42.429023801564675,1000
+Criminal justice,Model 4 (published sample),AIUse,Almost constantly,Negative,27.607026967630006,18.81611271147333,37.20585007058241,1000
+Criminal justice,Model 4 (published sample),AIUse,Almost constantly,Not sure,18.437993129217077,9.196147703957147,29.615778133022392,1000
+Criminal justice,Model 4 (published sample),Party,Republican or lean Republican,Mixed,20.050152103110175,16.82144809097823,23.026012074816776,1000
+Criminal justice,Model 4 (published sample),Party,Republican or lean Republican,Positive,18.438620643690452,15.78173059391803,21.44536693814852,1000
+Criminal justice,Model 4 (published sample),Party,Republican or lean Republican,Negative,36.131970866563194,32.5975193791765,40.02703895399039,1000
+Criminal justice,Model 4 (published sample),Party,Republican or lean Republican,Not sure,25.379256386636246,21.96347252839153,28.81352350566267,1000
+Criminal justice,Model 4 (published sample),Party,Democrat or lean Democratic,Mixed,21.8294144275056,18.63098448834089,25.07703739960178,1000
+Criminal justice,Model 4 (published sample),Party,Democrat or lean Democratic,Positive,20.66463393431271,17.556154550318,24.03470343101695,1000
+Criminal justice,Model 4 (published sample),Party,Democrat or lean Democratic,Negative,29.65722685626138,26.25523855214168,33.013386488658384,1000
+Criminal justice,Model 4 (published sample),Party,Democrat or lean Democratic,Not sure,27.848724781920335,24.575528577133383,31.418911118224113,1000
+Criminal justice,Model 4 (published sample),Ideology,Moderate,Mixed,20.79866499902064,17.78962945262045,23.612516523228397,1000
+Criminal justice,Model 4 (published sample),Ideology,Moderate,Positive,18.769485455003966,16.120332744433465,21.791469608918575,1000
+Criminal justice,Model 4 (published sample),Ideology,Moderate,Negative,32.4879868236384,29.085128443821667,36.00956031747545,1000
+Criminal justice,Model 4 (published sample),Ideology,Moderate,Not sure,27.943862722337194,24.85067306761743,31.115324214685458,1000
+Criminal justice,Model 4 (published sample),Ideology,Very conservative,Mixed,22.505122812863796,15.885532760810975,29.582408746609506,1000
+Criminal justice,Model 4 (published sample),Ideology,Very conservative,Positive,25.860071515422213,17.492591577573723,33.97439212763723,1000
+Criminal justice,Model 4 (published sample),Ideology,Very conservative,Negative,31.958684895990796,25.851443859539913,39.21328228276176,1000
+Criminal justice,Model 4 (published sample),Ideology,Very conservative,Not sure,19.676120775723188,13.957947602833887,27.15081534965109,1000
+Criminal justice,Model 4 (published sample),Ideology,Conservative,Mixed,23.767295840131606,19.4418864468851,28.354991444207307,1000
+Criminal justice,Model 4 (published sample),Ideology,Conservative,Positive,20.126208509256738,16.397749743755504,24.418587132472677,1000
+Criminal justice,Model 4 (published sample),Ideology,Conservative,Negative,29.06588175822833,24.883324708615714,33.57424724167563,1000
+Criminal justice,Model 4 (published sample),Ideology,Conservative,Not sure,27.040613892383337,22.424105011442297,31.770384536911223,1000
+Criminal justice,Model 4 (published sample),Ideology,Liberal,Mixed,20.53140590383516,16.16882610013728,25.274952197600275,1000
+Criminal justice,Model 4 (published sample),Ideology,Liberal,Positive,20.402157544127093,16.03582062952274,25.006071272996007,1000
+Criminal justice,Model 4 (published sample),Ideology,Liberal,Negative,32.510674725934024,27.215421516219067,37.82407258293497,1000
+Criminal justice,Model 4 (published sample),Ideology,Liberal,Not sure,26.55576182610378,21.242498415777508,31.463899719979782,1000
+Criminal justice,Model 4 (published sample),Ideology,Very liberal,Mixed,10.797745299468158,5.867820737712962,16.895008892732932,1000
+Criminal justice,Model 4 (published sample),Ideology,Very liberal,Positive,12.245964784456305,7.8205194670840665,18.354250154515142,1000
+Criminal justice,Model 4 (published sample),Ideology,Very liberal,Negative,52.11219639011239,43.8426988437728,59.86642516853744,1000
+Criminal justice,Model 4 (published sample),Ideology,Very liberal,Not sure,24.844093525963128,18.54896890381756,32.02324616159676,1000
+Criminal justice,Model 5 (+ general AI impact),PersonalBenefitHarm,Benefit more likely,Mixed,21.934178368923035,18.26168752203687,25.8718947357509,1000
+Criminal justice,Model 5 (+ general AI impact),PersonalBenefitHarm,Benefit more likely,Positive,26.964565103988043,22.830254745970542,31.212225970999146,1000
+Criminal justice,Model 5 (+ general AI impact),PersonalBenefitHarm,Benefit more likely,Negative,26.083256480877075,21.17039048370236,30.53531428701878,1000
+Criminal justice,Model 5 (+ general AI impact),PersonalBenefitHarm,Benefit more likely,Not sure,25.018000046211984,20.91982391707624,29.877229059255534,1000
+Criminal justice,Model 5 (+ general AI impact),PersonalBenefitHarm,Not sure,Mixed,22.795017031901104,19.37079353226588,26.33397656600806,1000
+Criminal justice,Model 5 (+ general AI impact),PersonalBenefitHarm,Not sure,Positive,16.462567961949656,13.502014650075417,19.42969032358714,1000
+Criminal justice,Model 5 (+ general AI impact),PersonalBenefitHarm,Not sure,Negative,26.89659497527055,23.117584995616046,30.687573381506304,1000
+Criminal justice,Model 5 (+ general AI impact),PersonalBenefitHarm,Not sure,Not sure,33.845820030878656,30.129359136057214,37.68973780319068,1000
+Criminal justice,Model 5 (+ general AI impact),PersonalBenefitHarm,Harm more likely,Mixed,20.640135110612857,17.12760325129449,24.183995297459962,1000
+Criminal justice,Model 5 (+ general AI impact),PersonalBenefitHarm,Harm more likely,Positive,15.847730456609044,12.114583530806842,19.863370777065537,1000
+Criminal justice,Model 5 (+ general AI impact),PersonalBenefitHarm,Harm more likely,Negative,40.04287343952075,36.247280579556126,43.76308395675145,1000
+Criminal justice,Model 5 (+ general AI impact),PersonalBenefitHarm,Harm more likely,Not sure,23.469260993257347,20.025424256360044,27.025811773688,1000
+Criminal justice,Model 5 (+ general AI impact),ConcernExcitement,Equally concerned and excited,Mixed,23.879977722029093,20.719662852562035,27.357196825998347,1000
+Criminal justice,Model 5 (+ general AI impact),ConcernExcitement,Equally concerned and excited,Positive,20.212864668209665,17.450823424521655,23.17743851911633,1000
+Criminal justice,Model 5 (+ general AI impact),ConcernExcitement,Equally concerned and excited,Negative,30.019506276002094,26.1124984049322,33.51588212913374,1000
+Criminal justice,Model 5 (+ general AI impact),ConcernExcitement,Equally concerned and excited,Not sure,25.887651333759315,22.77949519458092,29.37732254240441,1000
+Criminal justice,Model 5 (+ general AI impact),ConcernExcitement,More excited than concerned,Mixed,22.571816012081207,15.831262358784493,30.197744315600545,1000
+Criminal justice,Model 5 (+ general AI impact),ConcernExcitement,More excited than concerned,Positive,20.77522878629442,15.916241382516935,26.60280196925297,1000
+Criminal justice,Model 5 (+ general AI impact),ConcernExcitement,More excited than concerned,Negative,25.952817399675222,18.080266895194786,33.51913121996686,1000
+Criminal justice,Model 5 (+ general AI impact),ConcernExcitement,More excited than concerned,Not sure,30.700137801949197,23.50543027935933,38.835476943772015,1000
+Criminal justice,Model 5 (+ general AI impact),ConcernExcitement,More concerned than excited,Mixed,18.3151616141335,15.592487681558579,21.086796792376187,1000
+Criminal justice,Model 5 (+ general AI impact),ConcernExcitement,More concerned than excited,Positive,18.62086867224076,15.259200049905717,21.684456530163473,1000
+Criminal justice,Model 5 (+ general AI impact),ConcernExcitement,More concerned than excited,Negative,35.84786047827567,32.94323813605439,38.99087412039735,1000
+Criminal justice,Model 5 (+ general AI impact),ConcernExcitement,More concerned than excited,Not sure,27.216109235350068,24.230100483163604,30.15525773421402,1000
+Criminal justice,Model 5 (+ general AI impact),TrustAI,"Yes, it will",Mixed,20.56148056539001,15.72321798246631,25.81607364105341,1000
+Criminal justice,Model 5 (+ general AI impact),TrustAI,"Yes, it will",Positive,20.897797015872282,16.808777769606575,25.856635875937766,1000
+Criminal justice,Model 5 (+ general AI impact),TrustAI,"Yes, it will",Negative,31.000254191510408,24.490329035437405,37.061824892494,1000
+Criminal justice,Model 5 (+ general AI impact),TrustAI,"Yes, it will",Not sure,27.540468227227255,21.807200376259132,33.247704128183464,1000
+Criminal justice,Model 5 (+ general AI impact),TrustAI,Not sure,Mixed,20.91306127829127,17.211457886725643,24.873092259606448,1000
+Criminal justice,Model 5 (+ general AI impact),TrustAI,Not sure,Positive,20.478717647153065,16.72121966822077,24.28475195173482,1000
+Criminal justice,Model 5 (+ general AI impact),TrustAI,Not sure,Negative,26.14679014612829,21.937217030963378,30.310424136144036,1000
+Criminal justice,Model 5 (+ general AI impact),TrustAI,Not sure,Not sure,32.4614309284275,28.184407479440203,36.8922046399601,1000
+Criminal justice,Model 5 (+ general AI impact),TrustAI,"No, it will not",Mixed,21.419111819195148,18.946795464018866,24.039492234619537,1000
+Criminal justice,Model 5 (+ general AI impact),TrustAI,"No, it will not",Positive,18.839824912437432,16.40700523627311,21.329358552511792,1000
+Criminal justice,Model 5 (+ general AI impact),TrustAI,"No, it will not",Negative,35.24517340524076,32.68594524040421,37.78572496476435,1000
+Criminal justice,Model 5 (+ general AI impact),TrustAI,"No, it will not",Not sure,24.495889863126692,22.051405032315515,27.040055242058596,1000
+Criminal justice,Model 5 (+ general AI impact),AIFamiliarity,Nothing at all,Mixed,18.09141802975048,7.540932296604639,29.437809791978996,1000
+Criminal justice,Model 5 (+ general AI impact),AIFamiliarity,Nothing at all,Positive,22.723509685106276,9.763125040760512,35.673410195740516,1000
+Criminal justice,Model 5 (+ general AI impact),AIFamiliarity,Nothing at all,Negative,24.0472377369349,13.014741806461979,35.793183965273485,1000
+Criminal justice,Model 5 (+ general AI impact),AIFamiliarity,Nothing at all,Not sure,35.13783454820835,25.200608644614352,48.433983971909186,1000
+Criminal justice,Model 5 (+ general AI impact),AIFamiliarity,A little,Mixed,20.472661977342728,17.629256092897013,23.172304344936993,1000
+Criminal justice,Model 5 (+ general AI impact),AIFamiliarity,A little,Positive,19.42163123354832,16.83083111881269,21.93756925634512,1000
+Criminal justice,Model 5 (+ general AI impact),AIFamiliarity,A little,Negative,32.17747981527301,29.308911504967288,34.95440613615857,1000
+Criminal justice,Model 5 (+ general AI impact),AIFamiliarity,A little,Not sure,27.928226973836,25.161654232267143,30.941040881956155,1000
+Criminal justice,Model 5 (+ general AI impact),AIFamiliarity,A lot,Mixed,21.9274759072497,19.146106470572235,24.70868634261007,1000
+Criminal justice,Model 5 (+ general AI impact),AIFamiliarity,A lot,Positive,19.483331564098922,16.72523498654284,22.220597469109986,1000
+Criminal justice,Model 5 (+ general AI impact),AIFamiliarity,A lot,Negative,35.06241620069937,31.630995684259727,38.26344252672664,1000
+Criminal justice,Model 5 (+ general AI impact),AIFamiliarity,A lot,Not sure,23.52677632795205,20.627003061124846,26.677540724315712,1000
+Criminal justice,Model 5 (+ general AI impact),AIUse,Less often,Mixed,19.04283043165254,16.215996170851625,22.198591599671076,1000
+Criminal justice,Model 5 (+ general AI impact),AIUse,Less often,Positive,17.93549266998354,15.003717174240307,20.957826832962795,1000
+Criminal justice,Model 5 (+ general AI impact),AIUse,Less often,Negative,33.96614159415806,30.943629245184006,37.318814033796755,1000
+Criminal justice,Model 5 (+ general AI impact),AIUse,Less often,Not sure,29.055535304205932,25.70122406959834,32.50235284223631,1000
+Criminal justice,Model 5 (+ general AI impact),AIUse,Several times a week,Mixed,19.053967304858983,15.355631868913866,23.222090666274227,1000
+Criminal justice,Model 5 (+ general AI impact),AIUse,Several times a week,Positive,18.826720450283837,14.834621487312855,23.091722841022417,1000
+Criminal justice,Model 5 (+ general AI impact),AIUse,Several times a week,Negative,34.34011935154686,29.567666084647225,39.00045131780686,1000
+Criminal justice,Model 5 (+ general AI impact),AIUse,Several times a week,Not sure,27.7791928933104,22.97038657287481,33.032907799811554,1000
+Criminal justice,Model 5 (+ general AI impact),AIUse,About once a day,Mixed,25.805973254944337,20.501758123897872,31.133158532740534,1000
+Criminal justice,Model 5 (+ general AI impact),AIUse,About once a day,Positive,18.02656500051934,13.527093970419562,22.62903301123033,1000
+Criminal justice,Model 5 (+ general AI impact),AIUse,About once a day,Negative,34.21530071185316,29.074769533332894,39.489028551358544,1000
+Criminal justice,Model 5 (+ general AI impact),AIUse,About once a day,Not sure,21.952161032683136,17.496825313291446,26.67042748461314,1000
+Criminal justice,Model 5 (+ general AI impact),AIUse,Several times a day,Mixed,23.26860316478681,18.94145256457746,27.505130949609054,1000
+Criminal justice,Model 5 (+ general AI impact),AIUse,Several times a day,Positive,21.02090793233487,17.30923096412843,24.561725357685518,1000
+Criminal justice,Model 5 (+ general AI impact),AIUse,Several times a day,Negative,30.43647275462532,26.453418834171828,34.25024464346356,1000
+Criminal justice,Model 5 (+ general AI impact),AIUse,Several times a day,Not sure,25.274016148253086,21.539030051730727,29.331462766828377,1000
+Criminal justice,Model 5 (+ general AI impact),AIUse,Almost constantly,Mixed,20.73833499738733,12.44561457890868,29.489262791525718,1000
+Criminal justice,Model 5 (+ general AI impact),AIUse,Almost constantly,Positive,30.37563303677831,21.353906530412655,39.4168628675503,1000
+Criminal justice,Model 5 (+ general AI impact),AIUse,Almost constantly,Negative,29.01855176828006,20.99767807059091,38.00294267239697,1000
+Criminal justice,Model 5 (+ general AI impact),AIUse,Almost constantly,Not sure,19.867480197554237,10.388321173852177,30.452739510703847,1000
+Criminal justice,Model 5 (+ general AI impact),Party,Republican or lean Republican,Mixed,20.50176143431289,17.50996520176036,23.728244836145613,1000
+Criminal justice,Model 5 (+ general AI impact),Party,Republican or lean Republican,Positive,19.00967409946301,16.20471326006923,21.98192135302887,1000
+Criminal justice,Model 5 (+ general AI impact),Party,Republican or lean Republican,Negative,35.223667285244375,31.725457417336933,38.89694511634292,1000
+Criminal justice,Model 5 (+ general AI impact),Party,Republican or lean Republican,Not sure,25.264897180979755,22.023547188903926,28.615672007452382,1000
+Criminal justice,Model 5 (+ general AI impact),Party,Democrat or lean Democratic,Mixed,21.399045083762143,18.1727173768306,24.534267639632727,1000
+Criminal justice,Model 5 (+ general AI impact),Party,Democrat or lean Democratic,Positive,20.06930919012068,17.250135719268613,23.07708451783093,1000
+Criminal justice,Model 5 (+ general AI impact),Party,Democrat or lean Democratic,Negative,30.61920722672133,27.479110472546974,33.729978915493334,1000
+Criminal justice,Model 5 (+ general AI impact),Party,Democrat or lean Democratic,Not sure,27.91243849939584,24.671328389218043,31.405713251093893,1000
+Criminal justice,Model 5 (+ general AI impact),Ideology,Moderate,Mixed,20.832075024061815,18.063559885973664,23.72661677028618,1000
+Criminal justice,Model 5 (+ general AI impact),Ideology,Moderate,Positive,18.790121893699634,16.045650717539907,21.464800770668244,1000
+Criminal justice,Model 5 (+ general AI impact),Ideology,Moderate,Negative,32.497550972060075,29.177731058181283,35.74654540258745,1000
+Criminal justice,Model 5 (+ general AI impact),Ideology,Moderate,Not sure,27.88025211017846,24.902745672212582,31.32217195603567,1000
+Criminal justice,Model 5 (+ general AI impact),Ideology,Very conservative,Mixed,22.184824257627373,15.705704834639867,29.32167433270061,1000
+Criminal justice,Model 5 (+ general AI impact),Ideology,Very conservative,Positive,26.1824935435526,18.369497267524395,33.626332644076776,1000
+Criminal justice,Model 5 (+ general AI impact),Ideology,Very conservative,Negative,32.16394630149614,25.848171769964416,38.44309382431396,1000
+Criminal justice,Model 5 (+ general AI impact),Ideology,Very conservative,Not sure,19.468735897323892,13.558851018042631,26.580877200296026,1000
+Criminal justice,Model 5 (+ general AI impact),Ideology,Conservative,Mixed,23.583605723138124,19.337449012511133,28.275512631275085,1000
+Criminal justice,Model 5 (+ general AI impact),Ideology,Conservative,Positive,19.871289788574888,16.034089346572852,23.73546373438511,1000
+Criminal justice,Model 5 (+ general AI impact),Ideology,Conservative,Negative,29.35914330135388,25.066186953855645,33.61400903210991,1000
+Criminal justice,Model 5 (+ general AI impact),Ideology,Conservative,Not sure,27.18596118693321,22.969099671513934,32.02523177100826,1000
+Criminal justice,Model 5 (+ general AI impact),Ideology,Liberal,Mixed,20.62666511460692,16.339452542919013,25.325962302021633,1000
+Criminal justice,Model 5 (+ general AI impact),Ideology,Liberal,Positive,20.385360204922364,15.894323693407319,25.356060642381212,1000
+Criminal justice,Model 5 (+ general AI impact),Ideology,Liberal,Negative,32.84146041611692,27.599250181085537,38.551250459098306,1000
+Criminal justice,Model 5 (+ general AI impact),Ideology,Liberal,Not sure,26.146514264353726,21.709775939089067,30.930146761430212,1000
+Criminal justice,Model 5 (+ general AI impact),Ideology,Very liberal,Mixed,11.365950419119637,5.777619763447339,17.21893044308501,1000
+Criminal justice,Model 5 (+ general AI impact),Ideology,Very liberal,Positive,12.999960307682812,7.934614627059071,18.81533107785484,1000
+Criminal justice,Model 5 (+ general AI impact),Ideology,Very liberal,Negative,49.759648982224455,42.58944306337472,57.282747073664986,1000
+Criminal justice,Model 5 (+ general AI impact),Ideology,Very liberal,Not sure,25.874440290973006,18.894402357893927,33.02885308390211,1000

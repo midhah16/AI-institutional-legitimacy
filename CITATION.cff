@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use these materials, please cite them as below."
+title: "Artificial Intelligence and Institutional Legitimacy: replication materials"
+type: software
+authors:
+  - family-names: Fatima
+    given-names: Midhah
+    affiliation: "Department of International Relations, National Defence University, Islamabad, Pakistan"
+    email: midhahf2005@gmail.com
+  - family-names: Ali
+    given-names: Muhammad Aarij
+    affiliation: "Department of Media Sciences, Shaheed Zulfikar Ali Bhutto Institute of Science and Technology (SZABIST), Islamabad, Pakistan"
+    email: aarijali1998@yahoo.com
+date-released: 2026-12-02
+version: 1.0.0
+license: MIT
+keywords:
+  - artificial intelligence
+  - public opinion
+  - institutional legitimacy
+  - Pew Research Center
+  - American Trends Panel

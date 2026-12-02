@@ -1,0 +1,73 @@
+Outcome,Predictor,Predictor_Category,Predicted_Percent_Total
+Criminal justice,AIFamiliarity,"A little",100
+Criminal justice,AIFamiliarity,"A lot",100
+Criminal justice,AIFamiliarity,"Nothing at all",100
+Criminal justice,AIUse,"About once a day",100
+Criminal justice,AIUse,"Almost constantly",100
+Criminal justice,AIUse,"Less often",100
+Criminal justice,AIUse,"Several times a day",100
+Criminal justice,AIUse,"Several times a week",100
+Criminal justice,ConcernExcitement,"Equally concerned and excited",100
+Criminal justice,ConcernExcitement,"More concerned than excited",100
+Criminal justice,ConcernExcitement,"More excited than concerned",100
+Criminal justice,Ideology,"Conservative",100
+Criminal justice,Ideology,"Liberal",100
+Criminal justice,Ideology,"Moderate",100
+Criminal justice,Ideology,"Very conservative",100
+Criminal justice,Ideology,"Very liberal",100
+Criminal justice,Party,"Democrat or lean Democratic",100
+Criminal justice,Party,"Republican or lean Republican",100
+Criminal justice,PersonalBenefitHarm,"Benefit more likely",100
+Criminal justice,PersonalBenefitHarm,"Harm more likely",100
+Criminal justice,PersonalBenefitHarm,"Not sure",100
+Criminal justice,TrustAI,"No, AI will not be trusted",100
+Criminal justice,TrustAI,"Not sure",100
+Criminal justice,TrustAI,"Yes, AI may be trusted",100
+Economy,AIFamiliarity,"A little",100
+Economy,AIFamiliarity,"A lot",100
+Economy,AIFamiliarity,"Nothing at all",100
+Economy,AIUse,"About once a day",100
+Economy,AIUse,"Almost constantly",100
+Economy,AIUse,"Less often",100
+Economy,AIUse,"Several times a day",100
+Economy,AIUse,"Several times a week",100
+Economy,ConcernExcitement,"Equally concerned and excited",100
+Economy,ConcernExcitement,"More concerned than excited",100
+Economy,ConcernExcitement,"More excited than concerned",100
+Economy,Ideology,"Conservative",100
+Economy,Ideology,"Liberal",100
+Economy,Ideology,"Moderate",100
+Economy,Ideology,"Very conservative",100
+Economy,Ideology,"Very liberal",100
+Economy,Party,"Democrat or lean Democratic",100
+Economy,Party,"Republican or lean Republican",100
+Economy,PersonalBenefitHarm,"Benefit more likely",100
+Economy,PersonalBenefitHarm,"Harm more likely",100
+Economy,PersonalBenefitHarm,"Not sure",100
+Economy,TrustAI,"No, AI will not be trusted",100
+Economy,TrustAI,"Not sure",100
+Economy,TrustAI,"Yes, AI may be trusted",100
+Elections,AIFamiliarity,"A little",100
+Elections,AIFamiliarity,"A lot",100
+Elections,AIFamiliarity,"Nothing at all",100
+Elections,AIUse,"About once a day",100
+Elections,AIUse,"Almost constantly",100
+Elections,AIUse,"Less often",100
+Elections,AIUse,"Several times a day",100
+Elections,AIUse,"Several times a week",100
+Elections,ConcernExcitement,"Equally concerned and excited",100
+Elections,ConcernExcitement,"More concerned than excited",100
+Elections,ConcernExcitement,"More excited than concerned",100
+Elections,Ideology,"Conservative",100
+Elections,Ideology,"Liberal",100
+Elections,Ideology,"Moderate",100
+Elections,Ideology,"Very conservative",100
+Elections,Ideology,"Very liberal",100
+Elections,Party,"Democrat or lean Democratic",100
+Elections,Party,"Republican or lean Republican",100
+Elections,PersonalBenefitHarm,"Benefit more likely",100
+Elections,PersonalBenefitHarm,"Harm more likely",100
+Elections,PersonalBenefitHarm,"Not sure",100
+Elections,TrustAI,"No, AI will not be trusted",100
+Elections,TrustAI,"Not sure",100
+Elections,TrustAI,"Yes, AI may be trusted",100

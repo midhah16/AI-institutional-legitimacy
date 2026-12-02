@@ -1,0 +1,23 @@
+# Pew Research Center data: not redistributable
+W152_Aug24/*
+!W152_Aug24/README.md
+*.sav
+ATP_W152_AI_Elections_Economy_Justice_Master.csv
+ATP_W152_AI_Elections_Economy_Justice_Master.xlsx
+
+# Respondent-level derived files
+output/ATP_W152_Form1_Cleaned_Cohort.csv
+output/ATP_W152_Form1_Cleaned_Cohort.mat
+output/*Fitted*.mat
+
+# Office and system temporary files
+~$*
+~WRL*.tmp
+*.asv
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.pyc
+.venv/

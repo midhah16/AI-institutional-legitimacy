@@ -1,0 +1,4 @@
+Outcome,Compared_Coefficients,Same_Direction_N,Direction_Agreement_Percent,Coefficient_Correlation,Maximum_Absolute_Difference,Strong_Direction_Agreement
+Elections,99,83,83.8383838383838,0.994675445653653,0.791660525431766,0
+Economy,99,82,82.8282828282828,0.907892600229989,0.636866955256846,0
+Criminal justice,99,89,89.8989898989899,0.943195564879411,0.616076919748907,0

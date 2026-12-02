@@ -1,0 +1,66 @@
+Project root: D:\PROJECT PEW USA
+Form 1 cohort: 2701; AICHANGE missing: 3
+
+=== Elections ===
+Model 4 (published sample)                    N= 2363  pseudo-R2=0.162  iters=15
+Model 4 (Model 5 sample)                      N= 2360  pseudo-R2=0.162  iters=15
+Model 5 (+ general AI impact)                 N= 2360  pseudo-R2=0.212  iters=15
+Model 4 (excluding gender 'another way')      N= 2351  pseudo-R2=0.161  iters=5
+Adding general AI impact: approx. LR chi2(9) = 268.4
+Replication vs MATLAB: 101 coefficients compared, max |diff| = 1.1e-07; not identified (separation): Gender_Another way_Positive
+Model 4 (published sample): 1000 usable bootstrap replicates
+  PersonalBenefitHarm  Harm more likely             - Benefit more likely         :  20.9 pp [ 14.1,  27.4]
+  ConcernExcitement    More concerned than excited  - More excited than concerned :  33.9 pp [ 25.6,  41.6]
+  Party                Republican or lean Republica - Democrat or lean Democratic :   3.7 pp [ -2.2,   9.6]
+  TrustAI              No, it will not              - Yes, it will                :   5.6 pp [ -1.1,  12.7]
+  AIFamiliarity        A lot                        - Nothing at all              :  25.6 pp [ 12.8,  38.5]
+Model 5 (+ general AI impact): 999 usable bootstrap replicates
+  PersonalBenefitHarm  Harm more likely             - Benefit more likely         :   9.9 pp [  3.6,  16.7]
+  ConcernExcitement    More concerned than excited  - More excited than concerned :  22.6 pp [ 13.0,  31.2]
+  Party                Republican or lean Republica - Democrat or lean Democratic :   2.2 pp [ -2.8,   7.7]
+  TrustAI              No, it will not              - Yes, it will                :   2.3 pp [ -3.7,   9.1]
+  AIFamiliarity        A lot                        - Nothing at all              :  26.9 pp [ 13.1,  39.2]
+
+=== Economy ===
+Model 4 (published sample)                    N= 2362  pseudo-R2=0.179  iters=5
+Model 4 (Model 5 sample)                      N= 2359  pseudo-R2=0.179  iters=5
+Model 5 (+ general AI impact)                 N= 2359  pseudo-R2=0.251  iters=5
+Model 4 (excluding gender 'another way')      N= 2350  pseudo-R2=0.178  iters=5
+Adding general AI impact: approx. LR chi2(9) = 445.3
+Replication vs MATLAB: 102 coefficients compared, max |diff| = 7.0e-12
+Model 4 (published sample): 1000 usable bootstrap replicates
+  PersonalBenefitHarm  Harm more likely             - Benefit more likely         :  28.1 pp [ 21.6,  34.8]
+  ConcernExcitement    More concerned than excited  - More excited than concerned :  19.2 pp [ 11.1,  28.7]
+  Party                Republican or lean Republica - Democrat or lean Democratic :   6.2 pp [  0.7,  11.6]
+  TrustAI              No, it will not              - Yes, it will                :   5.9 pp [ -0.9,  12.6]
+  AIFamiliarity        A lot                        - Nothing at all              :   8.8 pp [ -2.2,  19.6]
+Model 5 (+ general AI impact): 1000 usable bootstrap replicates
+  PersonalBenefitHarm  Harm more likely             - Benefit more likely         :  16.2 pp [  9.3,  22.7]
+  ConcernExcitement    More concerned than excited  - More excited than concerned :   7.4 pp [ -0.5,  17.0]
+  Party                Republican or lean Republica - Democrat or lean Democratic :   3.8 pp [ -1.3,   8.9]
+  TrustAI              No, it will not              - Yes, it will                :   2.0 pp [ -4.5,   9.3]
+  AIFamiliarity        A lot                        - Nothing at all              :   9.2 pp [ -2.6,  19.7]
+
+=== Criminal justice ===
+Model 4 (published sample)                    N= 2361  pseudo-R2=0.126  iters=5
+Model 4 (Model 5 sample)                      N= 2358  pseudo-R2=0.126  iters=5
+Model 5 (+ general AI impact)                 N= 2358  pseudo-R2=0.172  iters=5
+Model 4 (excluding gender 'another way')      N= 2349  pseudo-R2=0.125  iters=4
+Adding general AI impact: approx. LR chi2(9) = 286.6
+Replication vs MATLAB: 102 coefficients compared, max |diff| = 1.0e-10
+Model 4 (published sample): 1000 usable bootstrap replicates
+  PersonalBenefitHarm  Harm more likely             - Benefit more likely         :  23.8 pp [ 17.4,  30.0]
+  ConcernExcitement    More concerned than excited  - More excited than concerned :  19.0 pp [ 10.4,  27.2]
+  Party                Republican or lean Republica - Democrat or lean Democratic :   6.5 pp [  1.0,  12.2]
+  TrustAI              No, it will not              - Yes, it will                :   7.5 pp [  0.9,  14.7]
+  AIFamiliarity        A lot                        - Nothing at all              :  11.4 pp [ -1.1,  23.7]
+Model 5 (+ general AI impact): 1000 usable bootstrap replicates
+  PersonalBenefitHarm  Harm more likely             - Benefit more likely         :  14.0 pp [  7.6,  20.7]
+  ConcernExcitement    More concerned than excited  - More excited than concerned :   9.9 pp [  1.3,  18.5]
+  Party                Republican or lean Republica - Democrat or lean Democratic :   4.6 pp [ -0.5,   9.9]
+  TrustAI              No, it will not              - Yes, it will                :   4.2 pp [ -2.3,  11.2]
+  AIFamiliarity        A lot                        - Nothing at all              :  11.0 pp [ -1.4,  23.3]
+
+Bootstrap replicates requested: 1000; seed: 20241
+Python 3.14.7, numpy 2.5.5, pandas 3.1.2
+Finished in 1426 s. Results in: D:\PROJECT PEW USA\output\python_revision

@@ -1,0 +1,10 @@
+Outcome,Model_Comparison,Deviance_Improvement,Degrees_Freedom,Approx_P_Value
+Elections,Model 1 - Demographics versus Model 2 - Add politics,58.619683571058,15,4.34873019039966e-07
+Elections,Model 2 - Add politics versus Model 3 - Add AI exposure,74.816318826448,18,6.80541388377074e-09
+Elections,Model 3 - Add AI exposure versus Model 4 - Full model,481.488246191351,18,8.08526424825204e-91
+Economy,Model 1 - Demographics versus Model 2 - Add politics,49.6907342820632,15,1.35253667376755e-05
+Economy,Model 2 - Add politics versus Model 3 - Add AI exposure,96.6842625834515,18,8.93135926055122e-13
+Economy,Model 3 - Add AI exposure versus Model 4 - Full model,706.38334340934,18,2.50778439341852e-138
+Criminal justice,Model 1 - Demographics versus Model 2 - Add politics,56.191457232675,15,1.12479391114157e-06
+Criminal justice,Model 2 - Add politics versus Model 3 - Add AI exposure,97.5545446328015,18,6.19934378777251e-13
+Criminal justice,Model 3 - Add AI exposure versus Model 4 - Full model,454.418034065086,18,3.85262881168724e-85

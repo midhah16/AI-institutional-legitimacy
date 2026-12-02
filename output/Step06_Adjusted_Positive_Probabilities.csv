@@ -1,0 +1,73 @@
+Outcome,Predictor_Variable,Predictor,Predictor_Category,Response_Category,Analysis_N,Sum_of_Weights,Adjusted_Probability,Adjusted_Percent
+Criminal justice,AIFamiliarity,AI familiarity,"A little",Positive,2361,2268.1002342127,0.197027420312356,19.7027420312356
+Criminal justice,AIFamiliarity,AI familiarity,"A lot",Positive,2361,2268.1002342127,0.193889163387571,19.3889163387571
+Criminal justice,AIFamiliarity,AI familiarity,"Nothing at all",Positive,2361,2268.1002342127,0.191898445169142,19.1898445169142
+Criminal justice,ConcernExcitement,Concern versus excitement,"More excited than concerned",Positive,2361,2268.1002342127,0.273776175428248,27.3776175428248
+Criminal justice,ConcernExcitement,Concern versus excitement,"Equally concerned and excited",Positive,2361,2268.1002342127,0.209094993838284,20.9094993838284
+Criminal justice,ConcernExcitement,Concern versus excitement,"More concerned than excited",Positive,2361,2268.1002342127,0.159160815799633,15.9160815799633
+Criminal justice,PersonalBenefitHarm,Expected personal benefit or harm,"Benefit more likely",Positive,2361,2268.1002342127,0.322368854430023,32.2368854430023
+Criminal justice,PersonalBenefitHarm,Expected personal benefit or harm,"Not sure",Positive,2361,2268.1002342127,0.161737931853423,16.1737931853423
+Criminal justice,PersonalBenefitHarm,Expected personal benefit or harm,"Harm more likely",Positive,2361,2268.1002342127,0.131719790119921,13.1719790119921
+Criminal justice,AIUse,Frequency of AI interaction,"Almost constantly",Positive,2361,2268.1002342127,0.331738037595531,33.1738037595531
+Criminal justice,AIUse,Frequency of AI interaction,"Several times a day",Positive,2361,2268.1002342127,0.211268194224065,21.1268194224065
+Criminal justice,AIUse,Frequency of AI interaction,"Several times a week",Positive,2361,2268.1002342127,0.192407764157362,19.2407764157362
+Criminal justice,AIUse,Frequency of AI interaction,"About once a day",Positive,2361,2268.1002342127,0.187231025387056,18.7231025387056
+Criminal justice,AIUse,Frequency of AI interaction,"Less often",Positive,2361,2268.1002342127,0.170941412324151,17.0941412324151
+Criminal justice,Party,Political affiliation,"Democrat or lean Democratic",Positive,2361,2268.1002342127,0.206646339343099,20.6646339343099
+Criminal justice,Party,Political affiliation,"Republican or lean Republican",Positive,2361,2268.1002342127,0.184386206436881,18.4386206436881
+Criminal justice,Ideology,Political ideology,"Very conservative",Positive,2361,2268.1002342127,0.258600715154175,25.8600715154175
+Criminal justice,Ideology,Political ideology,"Liberal",Positive,2361,2268.1002342127,0.204021575441241,20.4021575441241
+Criminal justice,Ideology,Political ideology,"Conservative",Positive,2361,2268.1002342127,0.201262085092533,20.1262085092533
+Criminal justice,Ideology,Political ideology,"Moderate",Positive,2361,2268.1002342127,0.187694854550007,18.7694854550007
+Criminal justice,Ideology,Political ideology,"Very liberal",Positive,2361,2268.1002342127,0.122459647844541,12.2459647844541
+Criminal justice,TrustAI,Trust in AI decisions,"Yes, AI may be trusted",Positive,2361,2268.1002342127,0.225555790846634,22.5555790846634
+Criminal justice,TrustAI,Trust in AI decisions,"Not sure",Positive,2361,2268.1002342127,0.203274247378539,20.3274247378539
+Criminal justice,TrustAI,Trust in AI decisions,"No, AI will not be trusted",Positive,2361,2268.1002342127,0.184025943743485,18.4025943743485
+Economy,AIFamiliarity,AI familiarity,"A lot",Positive,2362,2268.91110527507,0.227647337361816,22.7647337361816
+Economy,AIFamiliarity,AI familiarity,"A little",Positive,2362,2268.91110527507,0.2179583520443,21.79583520443
+Economy,AIFamiliarity,AI familiarity,"Nothing at all",Positive,2362,2268.91110527507,0.194211550894517,19.4211550894517
+Economy,ConcernExcitement,Concern versus excitement,"More excited than concerned",Positive,2362,2268.91110527507,0.366964740716295,36.6964740716295
+Economy,ConcernExcitement,Concern versus excitement,"Equally concerned and excited",Positive,2362,2268.91110527507,0.232726323151468,23.2726323151468
+Economy,ConcernExcitement,Concern versus excitement,"More concerned than excited",Positive,2362,2268.91110527507,0.164813892368246,16.4813892368246
+Economy,PersonalBenefitHarm,Expected personal benefit or harm,"Benefit more likely",Positive,2362,2268.91110527507,0.402836893245748,40.2836893245748
+Economy,PersonalBenefitHarm,Expected personal benefit or harm,"Not sure",Positive,2362,2268.91110527507,0.162535481017753,16.2535481017753
+Economy,PersonalBenefitHarm,Expected personal benefit or harm,"Harm more likely",Positive,2362,2268.91110527507,0.132539712164548,13.2539712164548
+Economy,AIUse,Frequency of AI interaction,"Almost constantly",Positive,2362,2268.91110527507,0.265514839530261,26.5514839530261
+Economy,AIUse,Frequency of AI interaction,"About once a day",Positive,2362,2268.91110527507,0.239621640034802,23.9621640034802
+Economy,AIUse,Frequency of AI interaction,"Several times a day",Positive,2362,2268.91110527507,0.220396449318491,22.0396449318491
+Economy,AIUse,Frequency of AI interaction,"Less often",Positive,2362,2268.91110527507,0.220170848421049,22.0170848421049
+Economy,AIUse,Frequency of AI interaction,"Several times a week",Positive,2362,2268.91110527507,0.19931628595064,19.931628595064
+Economy,Party,Political affiliation,"Democrat or lean Democratic",Positive,2362,2268.91110527507,0.238223291142124,23.8223291142124
+Economy,Party,Political affiliation,"Republican or lean Republican",Positive,2362,2268.91110527507,0.202783944306629,20.2783944306629
+Economy,Ideology,Political ideology,"Very liberal",Positive,2362,2268.91110527507,0.245097392167308,24.5097392167308
+Economy,Ideology,Political ideology,"Conservative",Positive,2362,2268.91110527507,0.234668336900983,23.4668336900983
+Economy,Ideology,Political ideology,"Moderate",Positive,2362,2268.91110527507,0.219817557446282,21.9817557446282
+Economy,Ideology,Political ideology,"Liberal",Positive,2362,2268.91110527507,0.202994831900726,20.2994831900726
+Economy,Ideology,Political ideology,"Very conservative",Positive,2362,2268.91110527507,0.20128086037108,20.128086037108
+Economy,TrustAI,Trust in AI decisions,"Yes, AI may be trusted",Positive,2362,2268.91110527507,0.257513619922693,25.7513619922693
+Economy,TrustAI,Trust in AI decisions,"Not sure",Positive,2362,2268.91110527507,0.227377581629379,22.7377581629379
+Economy,TrustAI,Trust in AI decisions,"No, AI will not be trusted",Positive,2362,2268.91110527507,0.207967827495482,20.7967827495482
+Elections,AIFamiliarity,AI familiarity,"Nothing at all",Positive,2363,2268.86913066401,0.117419567300054,11.7419567300054
+Elections,AIFamiliarity,AI familiarity,"A little",Positive,2363,2268.86913066401,0.0941619775355767,9.41619775355767
+Elections,AIFamiliarity,AI familiarity,"A lot",Positive,2363,2268.86913066401,0.0811108536657044,8.11108536657044
+Elections,ConcernExcitement,Concern versus excitement,"More excited than concerned",Positive,2363,2268.86913066401,0.20558556914344,20.558556914344
+Elections,ConcernExcitement,Concern versus excitement,"Equally concerned and excited",Positive,2363,2268.86913066401,0.0833683519795009,8.33683519795009
+Elections,ConcernExcitement,Concern versus excitement,"More concerned than excited",Positive,2363,2268.86913066401,0.055286522247394,5.5286522247394
+Elections,PersonalBenefitHarm,Expected personal benefit or harm,"Benefit more likely",Positive,2363,2268.86913066401,0.140258801647992,14.0258801647992
+Elections,PersonalBenefitHarm,Expected personal benefit or harm,"Not sure",Positive,2363,2268.86913066401,0.0665408342705082,6.65408342705082
+Elections,PersonalBenefitHarm,Expected personal benefit or harm,"Harm more likely",Positive,2363,2268.86913066401,0.0659262216448304,6.59262216448304
+Elections,AIUse,Frequency of AI interaction,"Almost constantly",Positive,2363,2268.86913066401,0.115143578971804,11.5143578971804
+Elections,AIUse,Frequency of AI interaction,"About once a day",Positive,2363,2268.86913066401,0.0969965592683086,9.69965592683086
+Elections,AIUse,Frequency of AI interaction,"Several times a week",Positive,2363,2268.86913066401,0.0934628756628727,9.34628756628727
+Elections,AIUse,Frequency of AI interaction,"Several times a day",Positive,2363,2268.86913066401,0.0889857346157399,8.89857346157399
+Elections,AIUse,Frequency of AI interaction,"Less often",Positive,2363,2268.86913066401,0.0808479732189338,8.08479732189338
+Elections,Party,Political affiliation,"Democrat or lean Democratic",Positive,2363,2268.86913066401,0.0950512657184131,9.50512657184131
+Elections,Party,Political affiliation,"Republican or lean Republican",Positive,2363,2268.86913066401,0.0823582894165851,8.23582894165851
+Elections,Ideology,Political ideology,"Very liberal",Positive,2363,2268.86913066401,0.121056796835485,12.1056796835485
+Elections,Ideology,Political ideology,"Very conservative",Positive,2363,2268.86913066401,0.111647864704284,11.1647864704284
+Elections,Ideology,Political ideology,"Moderate",Positive,2363,2268.86913066401,0.0981026474917005,9.81026474917005
+Elections,Ideology,Political ideology,"Liberal",Positive,2363,2268.86913066401,0.0833505551925134,8.33505551925134
+Elections,Ideology,Political ideology,"Conservative",Positive,2363,2268.86913066401,0.0583043669114053,5.83043669114053
+Elections,TrustAI,Trust in AI decisions,"Yes, AI may be trusted",Positive,2363,2268.86913066401,0.0984653535959834,9.84653535959835
+Elections,TrustAI,Trust in AI decisions,"Not sure",Positive,2363,2268.86913066401,0.0966431215503971,9.66431215503971
+Elections,TrustAI,Trust in AI decisions,"No, AI will not be trusted",Positive,2363,2268.86913066401,0.0833999241420447,8.33999241420447

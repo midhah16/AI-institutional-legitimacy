@@ -1,0 +1,541 @@
+Outcome,Outcome_Variable,Predictor_Name,Predictor_Variable,Predictor_Code,Predictor_Category,Outcome_Code,Outcome_Category,Unweighted_N,Weighted_Sum,Weighted_Row_Percent,Valid_Paired_N,Kish_Effective_N
+Elections,Elections_Impact4,AI familiarity,AI_HEARD_W152,1,"A lot",1,Positive,112,98.0896677102654,9.18000608634576,2688,1978.55876004058
+Elections,Elections_Impact4,AI familiarity,AI_HEARD_W152,2,"A little",1,Positive,113,124.207022231827,8.47329349280094,2688,1978.55876004058
+Elections,Elections_Impact4,AI familiarity,AI_HEARD_W152,3,"Nothing at all",1,Positive,14,19.1221907137641,12.2818914762137,2688,1978.55876004058
+Elections,Elections_Impact4,AI familiarity,AI_HEARD_W152,1,"A lot",2,Mixed,201,179.599047251501,16.8082978091089,2688,1978.55876004058
+Elections,Elections_Impact4,AI familiarity,AI_HEARD_W152,2,"A little",2,Mixed,247,265.042351554018,18.0809554273643,2688,1978.55876004058
+Elections,Elections_Impact4,AI familiarity,AI_HEARD_W152,3,"Nothing at all",2,Mixed,17,21.8931695337707,14.0616489140323,2688,1978.55876004058
+Elections,Elections_Impact4,AI familiarity,AI_HEARD_W152,1,"A lot",3,Negative,670,618.622035863315,57.8955376946242,2688,1978.55876004058
+Elections,Elections_Impact4,AI familiarity,AI_HEARD_W152,2,"A little",3,Negative,724,724.809100142998,49.4458374527462,2688,1978.55876004058
+Elections,Elections_Impact4,AI familiarity,AI_HEARD_W152,3,"Nothing at all",3,Negative,18,26.5189026711308,17.0326867643184,2688,1978.55876004058
+Elections,Elections_Impact4,AI familiarity,AI_HEARD_W152,1,"A lot",4,Not sure,189,172.203439553974,16.1161584099211,2688,1978.55876004058
+Elections,Elections_Impact4,AI familiarity,AI_HEARD_W152,2,"A little",4,Not sure,326,351.806273201135,23.9999136270886,2688,1978.55876004058
+Elections,Elections_Impact4,AI familiarity,AI_HEARD_W152,3,"Nothing at all",4,Not sure,57,88.1599210822111,56.6237728454357,2688,1978.55876004058
+Elections,Elections_Impact4,Frequency of AI interaction,USEAI_W152,1,"Almost constantly",1,Positive,29,21.3092571979991,17.9707085893178,2678,1970.4287429386
+Elections,Elections_Impact4,Frequency of AI interaction,USEAI_W152,2,"Several times a day",1,Positive,52,58.2645364399468,9.80808081491045,2678,1970.4287429386
+Elections,Elections_Impact4,Frequency of AI interaction,USEAI_W152,3,"About once a day",1,Positive,34,30.616459412922,8.77034931953191,2678,1970.4287429386
+Elections,Elections_Impact4,Frequency of AI interaction,USEAI_W152,4,"Several times a week",1,Positive,43,42.6858946572373,9.24206257775993,2678,1970.4287429386
+Elections,Elections_Impact4,Frequency of AI interaction,USEAI_W152,5,"Less often",1,Positive,79,84.8102028036171,7.37706221582726,2678,1970.4287429386
+Elections,Elections_Impact4,Frequency of AI interaction,USEAI_W152,1,"Almost constantly",2,Mixed,30,28.1079574001,23.7042477259877,2678,1970.4287429386
+Elections,Elections_Impact4,Frequency of AI interaction,USEAI_W152,2,"Several times a day",2,Mixed,116,98.0141188916388,16.4994086940394,2678,1970.4287429386
+Elections,Elections_Impact4,Frequency of AI interaction,USEAI_W152,3,"About once a day",2,Mixed,77,80.9696005263088,23.1944416335406,2678,1970.4287429386
+Elections,Elections_Impact4,Frequency of AI interaction,USEAI_W152,4,"Several times a week",2,Mixed,88,80.9369899797486,17.5239322557232,2678,1970.4287429386
+Elections,Elections_Impact4,Frequency of AI interaction,USEAI_W152,5,"Less often",2,Mixed,156,180.031800085122,15.6597407640991,2678,1970.4287429386
+Elections,Elections_Impact4,Frequency of AI interaction,USEAI_W152,1,"Almost constantly",3,Negative,61,54.0194615146514,45.5561633149193,2678,1970.4287429386
+Elections,Elections_Impact4,Frequency of AI interaction,USEAI_W152,2,"Several times a day",3,Negative,339,305.616376174013,51.4465625065827,2678,1970.4287429386
+Elections,Elections_Impact4,Frequency of AI interaction,USEAI_W152,3,"About once a day",3,Negative,191,183.092727374285,52.4484936445841,2678,1970.4287429386
+Elections,Elections_Impact4,Frequency of AI interaction,USEAI_W152,4,"Several times a week",3,Negative,275,258.407143579732,55.9485753006037,2678,1970.4287429386
+Elections,Elections_Impact4,Frequency of AI interaction,USEAI_W152,5,"Less often",3,Negative,540,561.656986833018,48.8547179331179,2678,1970.4287429386
+Elections,Elections_Impact4,Frequency of AI interaction,USEAI_W152,1,"Almost constantly",4,Not sure,19,15.1410476986845,12.7688803697751,2678,1970.4287429386
+Elections,Elections_Impact4,Frequency of AI interaction,USEAI_W152,2,"Several times a day",4,Not sure,132,132.15122014612,22.2459479844674,2678,1970.4287429386
+Elections,Elections_Impact4,Frequency of AI interaction,USEAI_W152,3,"About once a day",4,Not sure,61,54.4117482793811,15.5867154023434,2678,1970.4287429386
+Elections,Elections_Impact4,Frequency of AI interaction,USEAI_W152,4,"Several times a week",4,Not sure,78,79.8354298246126,17.2854298659131,2678,1970.4287429386
+Elections,Elections_Impact4,Frequency of AI interaction,USEAI_W152,5,"Less often",4,Not sure,278,323.148394594177,28.1084790869557,2678,1970.4287429386
+Elections,Elections_Impact4,Concern versus excitement,CNCEXC_W152,1,"More excited than concerned",1,Positive,86,79.8097634219176,27.3122266829099,2677,1973.13230072721
+Elections,Elections_Impact4,Concern versus excitement,CNCEXC_W152,2,"More concerned than excited",1,Positive,55,55.0573159439401,4.09620808888513,2677,1973.13230072721
+Elections,Elections_Impact4,Concern versus excitement,CNCEXC_W152,3,"Equally concerned and excited",1,Positive,97,105.73113446058,10.1991369371392,2677,1973.13230072721
+Elections,Elections_Impact4,Concern versus excitement,CNCEXC_W152,1,"More excited than concerned",2,Mixed,86,78.1857351887636,26.7564572464205,2677,1973.13230072721
+Elections,Elections_Impact4,Concern versus excitement,CNCEXC_W152,2,"More concerned than excited",2,Mixed,149,154.756215319752,11.5137044029439,2677,1973.13230072721
+Elections,Elections_Impact4,Concern versus excitement,CNCEXC_W152,3,"Equally concerned and excited",2,Mixed,231,234.044309135283,22.5766040476834,2677,1973.13230072721
+Elections,Elections_Impact4,Concern versus excitement,CNCEXC_W152,1,"More excited than concerned",3,Negative,72,59.6860054876231,20.4255424622357,2677,1973.13230072721
+Elections,Elections_Impact4,Concern versus excitement,CNCEXC_W152,2,"More concerned than excited",3,Negative,872,875.30629531941,65.1218946232355,2677,1973.13230072721
+Elections,Elections_Impact4,Concern versus excitement,CNCEXC_W152,3,"Equally concerned and excited",3,Negative,465,432.695387707697,41.7390727321166,2677,1973.13230072721
+Elections,Elections_Impact4,Concern versus excitement,CNCEXC_W152,1,"More excited than concerned",4,Not sure,68,74.5310802086981,25.5057736084339,2677,1973.13230072721
+Elections,Elections_Impact4,Concern versus excitement,CNCEXC_W152,2,"More concerned than excited",4,Not sure,239,258.984641481776,19.2681928849355,2677,1973.13230072721
+Elections,Elections_Impact4,Concern versus excitement,CNCEXC_W152,3,"Equally concerned and excited",4,Not sure,257,264.196634897133,25.4851862830608,2677,1973.13230072721
+Elections,Elections_Impact4,Personal benefit or harm,PERSBENHRM_W152,1,"Harm more likely",1,Positive,45,44.3666597774305,3.9437879316317,2693,1981.20582372571
+Elections,Elections_Impact4,Personal benefit or harm,PERSBENHRM_W152,2,"Benefit more likely",1,Positive,138,131.893089701886,19.6298764381218,2693,1981.20582372571
+Elections,Elections_Impact4,Personal benefit or harm,PERSBENHRM_W152,3,"Not sure",1,Positive,56,65.1591311765409,7.27705738713856,2693,1981.20582372571
+Elections,Elections_Impact4,Personal benefit or harm,PERSBENHRM_W152,1,"Harm more likely",2,Mixed,115,130.527763544843,11.6027174728375,2693,1981.20582372571
+Elections,Elections_Impact4,Personal benefit or harm,PERSBENHRM_W152,2,"Benefit more likely",2,Mixed,196,184.112501708045,27.4017817568098,2693,1981.20582372571
+Elections,Elections_Impact4,Personal benefit or harm,PERSBENHRM_W152,3,"Not sure",2,Mixed,157,154.155199173871,17.2162551995155,2693,1981.20582372571
+Elections,Elections_Impact4,Personal benefit or harm,PERSBENHRM_W152,1,"Harm more likely",3,Negative,793,796.648019389148,70.8146806720725,2693,1981.20582372571
+Elections,Elections_Impact4,Personal benefit or harm,PERSBENHRM_W152,2,"Benefit more likely",3,Negative,271,234.319162497826,34.8741258341357,2693,1981.20582372571
+Elections,Elections_Impact4,Personal benefit or harm,PERSBENHRM_W152,3,"Not sure",3,Negative,349,339.077361551279,37.8686052765625,2693,1981.20582372571
+Elections,Elections_Impact4,Personal benefit or harm,PERSBENHRM_W152,1,"Harm more likely",4,Not sure,133,153.433355849688,13.6388139234583,2693,1981.20582372571
+Elections,Elections_Impact4,Personal benefit or harm,PERSBENHRM_W152,2,"Benefit more likely",4,Not sure,130,121.574990941097,18.0942159709326,2693,1981.20582372571
+Elections,Elections_Impact4,Personal benefit or harm,PERSBENHRM_W152,3,"Not sure",4,Not sure,310,337.01324597475,37.6380821367835,2693,1981.20582372571
+Elections,Elections_Impact4,Trust in AI decisions,TRSTAIPRS_W152,1,"Yes, AI may be trusted",1,Positive,68,59.1625452911826,16.9159651886626,2674,1965.81809630359
+Elections,Elections_Impact4,Trust in AI decisions,TRSTAIPRS_W152,2,"No, AI will not be trusted",1,Positive,104,101.383744497873,6.03107417670417,2674,1965.81809630359
+Elections,Elections_Impact4,Trust in AI decisions,TRSTAIPRS_W152,3,"Not sure",1,Positive,65,78.5085008163293,12.2028523512672,2674,1965.81809630359
+Elections,Elections_Impact4,Trust in AI decisions,TRSTAIPRS_W152,1,"Yes, AI may be trusted",2,Mixed,94,78.7794914346241,22.5249121404393,2674,1965.81809630359
+Elections,Elections_Impact4,Trust in AI decisions,TRSTAIPRS_W152,2,"No, AI will not be trusted",2,Mixed,240,249.278604216524,14.8289823002807,2674,1965.81809630359
+Elections,Elections_Impact4,Trust in AI decisions,TRSTAIPRS_W152,3,"Not sure",2,Mixed,129,137.700534368985,21.4032782708013,2674,1965.81809630359
+Elections,Elections_Impact4,Trust in AI decisions,TRSTAIPRS_W152,1,"Yes, AI may be trusted",3,Negative,154,135.507632521061,38.7448238280241,2674,1965.81809630359
+Elections,Elections_Impact4,Trust in AI decisions,TRSTAIPRS_W152,2,"No, AI will not be trusted",3,Negative,1033,1021.99162539339,60.7958142722509,2674,1965.81809630359
+Elections,Elections_Impact4,Trust in AI decisions,TRSTAIPRS_W152,3,"Not sure",3,Negative,220,206.870693380353,32.1546393177293,2674,1965.81809630359
+Elections,Elections_Impact4,Trust in AI decisions,TRSTAIPRS_W152,1,"Yes, AI may be trusted",4,Not sure,67,76.2941652393504,21.814298842874,2674,1965.81809630359
+Elections,Elections_Impact4,Trust in AI decisions,TRSTAIPRS_W152,2,"No, AI will not be trusted",4,Not sure,280,308.369033194642,18.3441292507642,2674,1965.81809630359
+Elections,Elections_Impact4,Trust in AI decisions,TRSTAIPRS_W152,3,"Not sure",4,Not sure,220,220.28215565951,34.2392300602022,2674,1965.81809630359
+Elections,Elections_Impact4,Age,F_AGECAT,1,"18-29",1,Positive,42,62.8632938882732,11.9171729891474,2683,1976.51327290396
+Elections,Elections_Impact4,Age,F_AGECAT,2,"30-49",1,Positive,98,85.5280052572885,9.4796948744382,2683,1976.51327290396
+Elections,Elections_Impact4,Age,F_AGECAT,3,"50-64",1,Positive,46,53.9113593573681,8.20733444576982,2683,1976.51327290396
+Elections,Elections_Impact4,Age,F_AGECAT,4,"65+",1,Positive,53,39.1162221529272,6.52898080913813,2683,1976.51327290396
+Elections,Elections_Impact4,Age,F_AGECAT,1,"18-29",2,Mixed,80,120.832916356531,22.9066388020208,2683,1976.51327290396
+Elections,Elections_Impact4,Age,F_AGECAT,2,"30-49",2,Mixed,160,151.708901363199,16.8150080237819,2683,1976.51327290396
+Elections,Elections_Impact4,Age,F_AGECAT,3,"50-64",2,Mixed,114,105.09623538843,15.9995956901486,2683,1976.51327290396
+Elections,Elections_Impact4,Age,F_AGECAT,4,"65+",2,Mixed,113,90.608666510504,15.123706028559,2683,1976.51327290396
+Elections,Elections_Impact4,Age,F_AGECAT,1,"18-29",3,Negative,188,253.63278642377,48.0818869737177,2683,1976.51327290396
+Elections,Elections_Impact4,Age,F_AGECAT,2,"30-49",3,Negative,498,455.735547478834,50.5125066408143,2683,1976.51327290396
+Elections,Elections_Impact4,Age,F_AGECAT,3,"50-64",3,Negative,369,348.231048953113,53.0138493487798,2683,1976.51327290396
+Elections,Elections_Impact4,Age,F_AGECAT,4,"65+",3,Negative,350,305.339822139005,50.964989185747,2683,1976.51327290396
+Elections,Elections_Impact4,Age,F_AGECAT,1,"18-29",4,Not sure,66,90.1727350384403,17.0943012351141,2683,1976.51327290396
+Elections,Elections_Impact4,Age,F_AGECAT,2,"30-49",4,Not sure,201,209.250733356986,23.1927904609656,2683,1976.51327290396
+Elections,Elections_Impact4,Age,F_AGECAT,3,"50-64",4,Not sure,133,149.62942611826,22.7792205153018,2683,1976.51327290396
+Elections,Elections_Impact4,Age,F_AGECAT,4,"65+",4,Not sure,172,164.052108444132,27.3823239765559,2683,1976.51327290396
+Elections,Elections_Impact4,Gender,F_GENDER,1,"Man",1,Positive,140,137.276618313086,10.5690065818778,2686,1978.51231436406
+Elections,Elections_Impact4,Gender,F_GENDER,2,"Woman",1,Positive,99,104.142262342771,7.65712580432399,2686,1978.51231436406
+Elections,Elections_Impact4,Gender,F_GENDER,3,"Another way",1,Positive,0,0,0,2686,1978.51231436406
+Elections,Elections_Impact4,Gender,F_GENDER,1,"Man",2,Mixed,251,243.849216967756,18.7740928556387,2686,1978.51231436406
+Elections,Elections_Impact4,Gender,F_GENDER,2,"Woman",2,Mixed,212,218.18521064916,16.0422058153946,2686,1978.51231436406
+Elections,Elections_Impact4,Gender,F_GENDER,3,"Another way",2,Mixed,2,4.31740738758842,18.875063793358,2686,1978.51231436406
+Elections,Elections_Impact4,Gender,F_GENDER,1,"Man",3,Negative,758,696.173245778793,53.5987825689457,2686,1978.51231436406
+Elections,Elections_Impact4,Gender,F_GENDER,2,"Woman",3,Negative,645,657.544193537476,48.3463533300968,2686,1978.51231436406
+Elections,Elections_Impact4,Gender,F_GENDER,3,"Another way",3,Negative,7,12.3122075836296,53.8271427074859,2686,1978.51231436406
+Elections,Elections_Impact4,Gender,F_GENDER,1,"Man",4,Not sure,213,221.561102720258,17.0581179935379,2686,1978.51231436406
+Elections,Elections_Impact4,Gender,F_GENDER,2,"Woman",4,Not sure,353,380.198221364577,27.9543150501846,2686,1978.51231436406
+Elections,Elections_Impact4,Gender,F_GENDER,3,"Another way",4,Not sure,6,6.24398924466638,27.297793499156,2686,1978.51231436406
+Elections,Elections_Impact4,Education,F_EDUCCAT2,1,"Less than high school",1,Positive,19,36.0289746591077,18.1723473710073,2688,1981.86734548836
+Elections,Elections_Impact4,Education,F_EDUCCAT2,2,"High school graduate",1,Positive,65,87.0988401321265,11.2808456972134,2688,1981.86734548836
+Elections,Elections_Impact4,Education,F_EDUCCAT2,3,"Some college, no degree",1,Positive,39,37.603701113484,6.8938114623074,2688,1981.86734548836
+Elections,Elections_Impact4,Education,F_EDUCCAT2,4,"Associate degree",1,Positive,19,17.8907466482265,7.11691271707027,2688,1981.86734548836
+Elections,Elections_Impact4,Education,F_EDUCCAT2,5,"College graduate",1,Positive,54,38.0628851865888,7.00336438640039,2688,1981.86734548836
+Elections,Elections_Impact4,Education,F_EDUCCAT2,6,"Postgraduate",1,Positive,42,20.9969223903689,5.68308316261522,2688,1981.86734548836
+Elections,Elections_Impact4,Education,F_EDUCCAT2,1,"Less than high school",2,Mixed,24,44.1039918124506,22.2452364311542,2688,1981.86734548836
+Elections,Elections_Impact4,Education,F_EDUCCAT2,2,"High school graduate",2,Mixed,89,124.799464326685,16.163745671338,2688,1981.86734548836
+Elections,Elections_Impact4,Education,F_EDUCCAT2,3,"Some college, no degree",2,Mixed,98,94.4778897240128,17.3204429305621,2688,1981.86734548836
+Elections,Elections_Impact4,Education,F_EDUCCAT2,4,"Associate degree",2,Mixed,49,44.5711546880247,17.7303398148089,2688,1981.86734548836
+Elections,Elections_Impact4,Education,F_EDUCCAT2,5,"College graduate",2,Mixed,118,93.8534883228249,17.2685327041658,2688,1981.86734548836
+Elections,Elections_Impact4,Education,F_EDUCCAT2,6,"Postgraduate",2,Mixed,86,59.5012798278557,16.1047755121889,2688,1981.86734548836
+Elections,Elections_Impact4,Education,F_EDUCCAT2,1,"Less than high school",3,Negative,44,70.6273666223965,35.6231353321966,2688,1981.86734548836
+Elections,Elections_Impact4,Education,F_EDUCCAT2,2,"High school graduate",3,Negative,259,336.936349122818,43.6392374280878,2688,1981.86734548836
+Elections,Elections_Impact4,Education,F_EDUCCAT2,3,"Some college, no degree",3,Negative,314,298.914958445201,54.7994826510773,2688,1981.86734548836
+Elections,Elections_Impact4,Education,F_EDUCCAT2,4,"Associate degree",3,Negative,141,141.334116681551,56.222503853216,2688,1981.86734548836
+Elections,Elections_Impact4,Education,F_EDUCCAT2,5,"College graduate",3,Negative,366,311.464080503228,57.3077011463078,2688,1981.86734548836
+Elections,Elections_Impact4,Education,F_EDUCCAT2,6,"Postgraduate",3,Negative,287,208.089556717073,56.322075878954,2688,1981.86734548836
+Elections,Elections_Impact4,Education,F_EDUCCAT2,1,"Less than high school",4,Not sure,31,47.5023014657905,23.9592808656419,2688,1981.86734548836
+Elections,Elections_Impact4,Education,F_EDUCCAT2,2,"High school graduate",4,Not sure,162,223.260298072942,28.9161712033609,2688,1981.86734548836
+Elections,Elections_Impact4,Education,F_EDUCCAT2,3,"Some college, no degree",4,Not sure,109,114.47385296265,20.9862629560533,2688,1981.86734548836
+Elections,Elections_Impact4,Education,F_EDUCCAT2,4,"Associate degree",4,Not sure,50,47.5875152565997,18.9302436149049,2688,1981.86734548836
+Elections,Elections_Impact4,Education,F_EDUCCAT2,5,"College graduate",4,Not sure,122,100.113830827111,18.420401763126,2688,1981.86734548836
+Elections,Elections_Impact4,Education,F_EDUCCAT2,6,"Postgraduate",4,Not sure,101,80.8758190128839,21.8900654462419,2688,1981.86734548836
+Elections,Elections_Impact4,Race and ethnicity,F_RACETHNMOD,1,"White non-Hispanic",1,Positive,80,93.7461038457266,5.7005314291737,2674,1968.81930492238
+Elections,Elections_Impact4,Race and ethnicity,F_RACETHNMOD,2,"Black non-Hispanic",1,Positive,40,30.8267960262641,10.2416711742822,2674,1968.81930492238
+Elections,Elections_Impact4,Race and ethnicity,F_RACETHNMOD,3,"Hispanic",1,Positive,64,75.5669052760089,17.0889121091747,2674,1968.81930492238
+Elections,Elections_Impact4,Race and ethnicity,F_RACETHNMOD,4,"Other",1,Positive,9,8.38432836446352,7.13932153623653,2674,1968.81930492238
+Elections,Elections_Impact4,Race and ethnicity,F_RACETHNMOD,5,"Asian non-Hispanic",1,Positive,44,31.0527864074109,18.6371825394907,2674,1968.81930492238
+Elections,Elections_Impact4,Race and ethnicity,F_RACETHNMOD,1,"White non-Hispanic",2,Mixed,215,231.284259644196,14.063978523786,2674,1968.81930492238
+Elections,Elections_Impact4,Race and ethnicity,F_RACETHNMOD,2,"Black non-Hispanic",2,Mixed,68,74.7550178094606,24.8360650383453,2674,1968.81930492238
+Elections,Elections_Impact4,Race and ethnicity,F_RACETHNMOD,3,"Hispanic",2,Mixed,92,96.3088048063643,21.7795435007464,2674,1968.81930492238
+Elections,Elections_Impact4,Race and ethnicity,F_RACETHNMOD,4,"Other",2,Mixed,14,18.5541768747254,15.7990275178523,2674,1968.81930492238
+Elections,Elections_Impact4,Race and ethnicity,F_RACETHNMOD,5,"Asian non-Hispanic",2,Mixed,77,44.9726500087924,26.9915709496027,2674,1968.81930492238
+Elections,Elections_Impact4,Race and ethnicity,F_RACETHNMOD,1,"White non-Hispanic",3,Negative,917,949.406581503228,57.7317012110709,2674,1968.81930492238
+Elections,Elections_Impact4,Race and ethnicity,F_RACETHNMOD,2,"Black non-Hispanic",3,Negative,131,117.674970371945,39.0954788478843,2674,1968.81930492238
+Elections,Elections_Impact4,Race and ethnicity,F_RACETHNMOD,3,"Hispanic",3,Negative,185,156.265826189198,35.3383926424015,2674,1968.81930492238
+Elections,Elections_Impact4,Race and ethnicity,F_RACETHNMOD,4,"Other",3,Negative,58,70.2128041902687,59.7867549176336,2674,1968.81930492238
+Elections,Elections_Impact4,Race and ethnicity,F_RACETHNMOD,5,"Asian non-Hispanic",3,Negative,107,60.6842453218028,36.4213163513003,2674,1968.81930492238
+Elections,Elections_Impact4,Race and ethnicity,F_RACETHNMOD,1,"White non-Hispanic",4,Not sure,321,370.078220136205,22.5037888359695,2674,1968.81930492238
+Elections,Elections_Impact4,Race and ethnicity,F_RACETHNMOD,2,"Black non-Hispanic",4,Not sure,75,77.7370233622637,25.8267849394883,2674,1968.81930492238
+Elections,Elections_Impact4,Race and ethnicity,F_RACETHNMOD,3,"Hispanic",4,Not sure,108,114.056918452991,25.7931517476774,2674,1968.81930492238
+Elections,Elections_Impact4,Race and ethnicity,F_RACETHNMOD,4,"Other",4,Not sure,19,20.287418072978,17.2748960282776,2674,1968.81930492238
+Elections,Elections_Impact4,Race and ethnicity,F_RACETHNMOD,5,"Asian non-Hispanic",4,Not sure,50,29.9077044554948,17.9499301596062,2674,1968.81930492238
+Elections,Elections_Impact4,Income,F_INC_TIER2,1,"Lower income",1,Positive,82,104.05791468344,12.7620065132442,2533,1874.33354233481
+Elections,Elections_Impact4,Income,F_INC_TIER2,2,"Middle income",1,Positive,104,99.9915931477995,8.05418150221115,2533,1874.33354233481
+Elections,Elections_Impact4,Income,F_INC_TIER2,3,"Upper income",1,Positive,48,28.9844044166578,6.3962372928309,2533,1874.33354233481
+Elections,Elections_Impact4,Income,F_INC_TIER2,1,"Lower income",2,Mixed,132,151.164922787513,18.5393656509177,2533,1874.33354233481
+Elections,Elections_Impact4,Income,F_INC_TIER2,2,"Middle income",2,Mixed,236,229.623188143747,18.4958232607859,2533,1874.33354233481
+Elections,Elections_Impact4,Income,F_INC_TIER2,3,"Upper income",2,Mixed,77,56.4630344683086,12.4601824326269,2533,1874.33354233481
+Elections,Elections_Impact4,Income,F_INC_TIER2,1,"Lower income",3,Negative,284,335.786542746372,41.1819711996488,2533,1874.33354233481
+Elections,Elections_Impact4,Income,F_INC_TIER2,2,"Middle income",3,Negative,696,665.365621073425,53.5942603648249,2533,1874.33354233481
+Elections,Elections_Impact4,Income,F_INC_TIER2,3,"Upper income",3,Negative,343,279.321190604723,61.6402045162282,2533,1874.33354233481
+Elections,Elections_Impact4,Income,F_INC_TIER2,1,"Lower income",4,Not sure,183,224.363300994291,27.5166566361893,2533,1874.33354233481
+Elections,Elections_Impact4,Income,F_INC_TIER2,2,"Middle income",4,Not sure,246,246.506310100453,19.855734872178,2533,1874.33354233481
+Elections,Elections_Impact4,Income,F_INC_TIER2,3,"Upper income",4,Not sure,102,88.3791054941964,19.5033757583141,2533,1874.33354233481
+Elections,Elections_Impact4,Political affiliation,F_PARTYSUM_FINAL,1,"Republican or Republican leaning",1,Positive,85,89.988444969313,7.12083721694844,2593,1944.36742956739
+Elections,Elections_Impact4,Political affiliation,F_PARTYSUM_FINAL,2,"Democrat or Democratic leaning",1,Positive,145,135.249780033236,10.8220188108524,2593,1944.36742956739
+Elections,Elections_Impact4,Political affiliation,F_PARTYSUM_FINAL,1,"Republican or Republican leaning",2,Mixed,193,195.663450529007,15.4829609623617,2593,1944.36742956739
+Elections,Elections_Impact4,Political affiliation,F_PARTYSUM_FINAL,2,"Democrat or Democratic leaning",2,Mixed,258,247.272417046877,19.7855164572442,2593,1944.36742956739
+Elections,Elections_Impact4,Political affiliation,F_PARTYSUM_FINAL,1,"Republican or Republican leaning",3,Negative,726,734.110608747581,58.0905931412535,2593,1944.36742956739
+Elections,Elections_Impact4,Political affiliation,F_PARTYSUM_FINAL,2,"Democrat or Democratic leaning",3,Negative,654,573.575533426707,45.894678798466,2593,1944.36742956739
+Elections,Elections_Impact4,Political affiliation,F_PARTYSUM_FINAL,1,"Republican or Republican leaning",4,Not sure,219,243.971551563293,19.3056086794364,2593,1944.36742956739
+Elections,Elections_Impact4,Political affiliation,F_PARTYSUM_FINAL,2,"Democrat or Democratic leaning",4,Not sure,313,293.66705365347,23.4977859334373,2593,1944.36742956739
+Elections,Elections_Impact4,Political ideology,F_IDEO,1,"Very conservative",1,Positive,17,18.8089388363587,8.68791853651735,2640,1959.83580172567
+Elections,Elections_Impact4,Political ideology,F_IDEO,2,"Conservative",1,Positive,36,35.4244307125429,5.44938000946375,2640,1959.83580172567
+Elections,Elections_Impact4,Political ideology,F_IDEO,3,"Moderate",1,Positive,115,121.759462766062,11.2056612961382,2640,1959.83580172567
+Elections,Elections_Impact4,Political ideology,F_IDEO,4,"Liberal",1,Positive,47,41.2911144544791,8.88781468734584,2640,1959.83580172567
+Elections,Elections_Impact4,Political ideology,F_IDEO,5,"Very liberal",1,Positive,22,20.5001217033407,11.0287756871176,2640,1959.83580172567
+Elections,Elections_Impact4,Political ideology,F_IDEO,1,"Very conservative",2,Mixed,24,27.1411253396215,12.5365863535174,2640,1959.83580172567
+Elections,Elections_Impact4,Political ideology,F_IDEO,2,"Conservative",2,Mixed,105,104.856434561215,16.130183234228,2640,1959.83580172567
+Elections,Elections_Impact4,Political ideology,F_IDEO,3,"Moderate",2,Mixed,214,211.047765608382,19.4229649588554,2640,1959.83580172567
+Elections,Elections_Impact4,Political ideology,F_IDEO,4,"Liberal",2,Mixed,102,100.756209516344,21.6875356989431,2640,1959.83580172567
+Elections,Elections_Impact4,Political ideology,F_IDEO,5,"Very liberal",2,Mixed,20,20.2698724338624,10.904904834937,2640,1959.83580172567
+Elections,Elections_Impact4,Political ideology,F_IDEO,1,"Very conservative",3,Negative,132,130.353086881865,60.2105737950528,2640,1959.83580172567
+Elections,Elections_Impact4,Political ideology,F_IDEO,2,"Conservative",3,Negative,387,389.092664185044,59.854562046306,2640,1959.83580172567
+Elections,Elections_Impact4,Political ideology,F_IDEO,3,"Moderate",3,Negative,495,485.944937847196,44.7220631430575,2640,1959.83580172567
+Elections,Elections_Impact4,Political ideology,F_IDEO,4,"Liberal",3,Negative,245,215.819114521375,46.4545537507277,2640,1959.83580172567
+Elections,Elections_Impact4,Political ideology,F_IDEO,5,"Very liberal",3,Negative,130,109.413073433753,58.8626868465054,2640,1959.83580172567
+Elections,Elections_Impact4,Political ideology,F_IDEO,1,"Very conservative",4,Not sure,36,40.1921896535158,18.5649213149125,2640,1959.83580172567
+Elections,Elections_Impact4,Political ideology,F_IDEO,2,"Conservative",4,Not sure,117,120.689975949567,18.5658747100023,2640,1959.83580172567
+Elections,Elections_Impact4,Political ideology,F_IDEO,3,"Moderate",4,Not sure,245,267.836653021222,24.6493106019489,2640,1959.83580172567
+Elections,Elections_Impact4,Political ideology,F_IDEO,4,"Liberal",4,Not sure,110,106.714742675631,22.9700958629833,2640,1959.83580172567
+Elections,Elections_Impact4,Political ideology,F_IDEO,5,"Very liberal",4,Not sure,41,35.6954223441689,19.20363263144,2640,1959.83580172567
+Economy,Economy_Impact4,AI familiarity,AI_HEARD_W152,1,"A lot",1,Positive,346,283.883418037993,26.573392289768,2686,1977.63106349573
+Economy,Economy_Impact4,AI familiarity,AI_HEARD_W152,2,"A little",1,Positive,287,278.102821970125,18.9560147405551,2686,1977.63106349573
+Economy,Economy_Impact4,AI familiarity,AI_HEARD_W152,3,"Nothing at all",1,Positive,13,16.5321698799124,10.700052890294,2686,1977.63106349573
+Economy,Economy_Impact4,AI familiarity,AI_HEARD_W152,1,"A lot",2,Mixed,326,294.7282783572,27.588543965698,2686,1977.63106349573
+Economy,Economy_Impact4,AI familiarity,AI_HEARD_W152,2,"A little",2,Mixed,358,370.91635521047,25.2823608443569,2686,1977.63106349573
+Economy,Economy_Impact4,AI familiarity,AI_HEARD_W152,3,"Nothing at all",2,Mixed,16,23.3103169839978,15.087047037991,2686,1977.63106349573
+Economy,Economy_Impact4,AI familiarity,AI_HEARD_W152,1,"A lot",3,Negative,343,342.595933478426,32.069277593322,2686,1977.63106349573
+Economy,Economy_Impact4,AI familiarity,AI_HEARD_W152,2,"A little",3,Negative,443,472.243715422633,32.1890255095922,2686,1977.63106349573
+Economy,Economy_Impact4,AI familiarity,AI_HEARD_W152,3,"Nothing at all",3,Negative,20,26.1769409566604,16.9424010748101,2686,1977.63106349573
+Economy,Economy_Impact4,AI familiarity,AI_HEARD_W152,1,"A lot",4,Not sure,156,147.09187416562,13.7687861512119,2686,1977.63106349573
+Economy,Economy_Impact4,AI familiarity,AI_HEARD_W152,2,"A little",4,Not sure,322,345.832516302225,23.5725989054958,2686,1977.63106349573
+Economy,Economy_Impact4,AI familiarity,AI_HEARD_W152,3,"Nothing at all",4,Not sure,56,88.4860690158856,57.270498996905,2686,1977.63106349573
+Economy,Economy_Impact4,Frequency of AI interaction,USEAI_W152,1,"Almost constantly",1,Positive,61,43.6315402594532,36.7957309830277,2676,1969.49757615043
+Economy,Economy_Impact4,Frequency of AI interaction,USEAI_W152,2,"Several times a day",1,Positive,188,164.864804774876,27.7528566700786,2676,1969.49757615043
+Economy,Economy_Impact4,Frequency of AI interaction,USEAI_W152,3,"About once a day",1,Positive,107,93.5856207700042,26.808409632492,2676,1969.49757615043
+Economy,Economy_Impact4,Frequency of AI interaction,USEAI_W152,4,"Several times a week",1,Positive,114,92.089561152372,19.9478841577489,2676,1969.49757615043
+Economy,Economy_Impact4,Frequency of AI interaction,USEAI_W152,5,"Less often",1,Positive,175,181.143004080217,15.7558215768196,2676,1969.49757615043
+Economy,Economy_Impact4,Frequency of AI interaction,USEAI_W152,1,"Almost constantly",2,Mixed,32,32.6559492466915,27.5396998669174,2676,1969.49757615043
+Economy,Economy_Impact4,Frequency of AI interaction,USEAI_W152,2,"Several times a day",2,Mixed,169,166.548012693923,28.0362029439364,2676,1969.49757615043
+Economy,Economy_Impact4,Frequency of AI interaction,USEAI_W152,3,"About once a day",2,Mixed,108,107.258159921393,30.7250266006853,2676,1969.49757615043
+Economy,Economy_Impact4,Frequency of AI interaction,USEAI_W152,4,"Several times a week",2,Mixed,154,136.105257340371,29.4822982400149,2676,1969.49757615043
+Economy,Economy_Impact4,Frequency of AI interaction,USEAI_W152,5,"Less often",2,Mixed,237,246.317538193929,21.4247036628937,2676,1969.49757615043
+Economy,Economy_Impact4,Frequency of AI interaction,USEAI_W152,1,"Almost constantly",3,Negative,33,31.3559028034697,26.4433333644796,2676,1969.49757615043
+Economy,Economy_Impact4,Frequency of AI interaction,USEAI_W152,2,"Several times a day",3,Negative,180,163.211200745214,27.4744938279491,2676,1969.49757615043
+Economy,Economy_Impact4,Frequency of AI interaction,USEAI_W152,3,"About once a day",3,Negative,95,93.2153728139068,26.7023489065922,2676,1969.49757615043
+Economy,Economy_Impact4,Frequency of AI interaction,USEAI_W152,4,"Several times a week",3,Negative,147,159.985659824131,34.6551266955471,2676,1969.49757615043
+Economy,Economy_Impact4,Frequency of AI interaction,USEAI_W152,5,"Less often",3,Negative,351,392.109991431296,34.1057337259566,2676,1969.49757615043
+Economy,Economy_Impact4,Frequency of AI interaction,USEAI_W152,1,"Almost constantly",4,Not sure,13,10.9343315018207,9.22123578557528,2676,1969.49757615043
+Economy,Economy_Impact4,Frequency of AI interaction,USEAI_W152,2,"Several times a day",4,Not sure,102,99.4222334377053,16.7364465580359,2676,1969.49757615043
+Economy,Economy_Impact4,Frequency of AI interaction,USEAI_W152,3,"About once a day",4,Not sure,53,55.0313820875938,15.7642148602305,2676,1969.49757615043
+Economy,Economy_Impact4,Frequency of AI interaction,USEAI_W152,4,"Several times a week",4,Not sure,68,73.4702933846412,15.9146909066891,2676,1969.49757615043
+Economy,Economy_Impact4,Frequency of AI interaction,USEAI_W152,5,"Less often",4,Not sure,289,330.118825221545,28.7137410343301,2676,1969.49757615043
+Economy,Economy_Impact4,Concern versus excitement,CNCEXC_W152,1,"More excited than concerned",1,Positive,188,161.304776054205,55.2011736375924,2675,1972.19878068964
+Economy,Economy_Impact4,Concern versus excitement,CNCEXC_W152,2,"More concerned than excited",1,Positive,162,144.902144137676,10.7802349161602,2675,1972.19878068964
+Economy,Economy_Impact4,Concern versus excitement,CNCEXC_W152,3,"Equally concerned and excited",1,Positive,295,271.659569799655,26.2105109927073,2675,1972.19878068964
+Economy,Economy_Impact4,Concern versus excitement,CNCEXC_W152,1,"More excited than concerned",2,Mixed,71,72.4555613940814,24.7954965957108,2675,1972.19878068964
+Economy,Economy_Impact4,Concern versus excitement,CNCEXC_W152,2,"More concerned than excited",2,Mixed,268,262.084893910663,19.498239595747,2675,1972.19878068964
+Economy,Economy_Impact4,Concern versus excitement,CNCEXC_W152,3,"Equally concerned and excited",2,Mixed,361,355.023732723668,34.2537296075681,2675,1972.19878068964
+Economy,Economy_Impact4,Concern versus excitement,CNCEXC_W152,1,"More excited than concerned",3,Negative,25,27.9921195501603,9.57936825908615,2675,1972.19878068964
+Economy,Economy_Impact4,Concern versus excitement,CNCEXC_W152,2,"More concerned than excited",3,Negative,604,627.657611341492,46.6956271588941,2675,1972.19878068964
+Economy,Economy_Impact4,Concern versus excitement,CNCEXC_W152,3,"Equally concerned and excited",3,Negative,176,183.751067639939,17.7288412178897,2675,1972.19878068964
+Economy,Economy_Impact4,Concern versus excitement,CNCEXC_W152,1,"More excited than concerned",4,Not sure,28,30.4601273085561,10.4239615076106,2675,1972.19878068964
+Economy,Economy_Impact4,Concern versus excitement,CNCEXC_W152,2,"More concerned than excited",4,Not sure,280,309.501793286102,23.0258983291987,2675,1972.19878068964
+Economy,Economy_Impact4,Concern versus excitement,CNCEXC_W152,3,"Equally concerned and excited",4,Not sure,217,226.018409697614,21.8069181818349,2675,1972.19878068964
+Economy,Economy_Impact4,Personal benefit or harm,PERSBENHRM_W152,1,"Harm more likely",1,Positive,115,109.624316571584,9.74422975225369,2691,1980.27729913153
+Economy,Economy_Impact4,Personal benefit or harm,PERSBENHRM_W152,2,"Benefit more likely",1,Positive,389,340.213001476538,50.6344888630773,2691,1980.27729913153
+Economy,Economy_Impact4,Personal benefit or harm,PERSBENHRM_W152,3,"Not sure",1,Positive,145,130.177788615398,14.5419131175684,2691,1980.27729913153
+Economy,Economy_Impact4,Personal benefit or harm,PERSBENHRM_W152,1,"Harm more likely",2,Mixed,230,230.344287953866,20.4747243507428,2691,1980.27729913153
+Economy,Economy_Impact4,Personal benefit or harm,PERSBENHRM_W152,2,"Benefit more likely",2,Mixed,195,184.313911532926,27.4317579290626,2691,1980.27729913153
+Economy,Economy_Impact4,Personal benefit or harm,PERSBENHRM_W152,3,"Not sure",2,Mixed,275,274.319686471283,30.6437303132383,2691,1980.27729913153
+Economy,Economy_Impact4,Personal benefit or harm,PERSBENHRM_W152,1,"Harm more likely",3,Negative,580,608.950455394433,54.1280742327653,2691,1980.27729913153
+Economy,Economy_Impact4,Personal benefit or harm,PERSBENHRM_W152,2,"Benefit more likely",3,Negative,78,73.4442798680326,10.9308390769748,2691,1980.27729913153
+Economy,Economy_Impact4,Personal benefit or harm,PERSBENHRM_W152,3,"Not sure",3,Negative,149,158.716359356065,17.7299025635749,2691,1980.27729913153
+Economy,Economy_Impact4,Personal benefit or harm,PERSBENHRM_W152,1,"Harm more likely",4,Not sure,160,176.098713252282,15.6529716642382,2691,1980.27729913153
+Economy,Economy_Impact4,Personal benefit or harm,PERSBENHRM_W152,2,"Benefit more likely",4,Not sure,73,73.9285519713567,11.0029141308853,2691,1980.27729913153
+Economy,Economy_Impact4,Personal benefit or harm,PERSBENHRM_W152,3,"Not sure",4,Not sure,302,331.976417093878,37.0844540056183,2691,1980.27729913153
+Economy,Economy_Impact4,Trust in AI decisions,TRSTAIPRS_W152,1,"Yes, AI may be trusted",1,Positive,184,155.803951070926,44.5480193524513,2672,1964.89122655687
+Economy,Economy_Impact4,Trust in AI decisions,TRSTAIPRS_W152,2,"No, AI will not be trusted",1,Positive,297,263.756982981562,15.7078987888706,2672,1964.89122655687
+Economy,Economy_Impact4,Trust in AI decisions,TRSTAIPRS_W152,3,"Not sure",1,Positive,164,157.018671446267,24.3411050823808,2672,1964.89122655687
+Economy,Economy_Impact4,Trust in AI decisions,TRSTAIPRS_W152,1,"Yes, AI may be trusted",2,Mixed,104,90.7687407645374,25.9529209136392,2672,1964.89122655687
+Economy,Economy_Impact4,Trust in AI decisions,TRSTAIPRS_W152,2,"No, AI will not be trusted",2,Mixed,434,426.054747482956,25.3734508801533,2672,1964.89122655687
+Economy,Economy_Impact4,Trust in AI decisions,TRSTAIPRS_W152,3,"Not sure",2,Mixed,157,168.07151565491,26.0545219637218,2672,1964.89122655687
+Economy,Economy_Impact4,Trust in AI decisions,TRSTAIPRS_W152,1,"Yes, AI may be trusted",3,Negative,51,53.0085145845665,15.1563828601688,2672,1964.89122655687
+Economy,Economy_Impact4,Trust in AI decisions,TRSTAIPRS_W152,2,"No, AI will not be trusted",3,Negative,637,671.348837649472,39.9818024706516,2672,1964.89122655687
+Economy,Economy_Impact4,Trust in AI decisions,TRSTAIPRS_W152,3,"Not sure",3,Negative,113,110.111979028565,17.0696085228336,2672,1964.89122655687
+Economy,Economy_Impact4,Trust in AI decisions,TRSTAIPRS_W152,1,"Yes, AI may be trusted",4,Not sure,44,50.1626280661888,14.3426768737407,2672,1964.89122655687
+Economy,Economy_Impact4,Trust in AI decisions,TRSTAIPRS_W152,2,"No, AI will not be trusted",4,Not sure,286,317.975429174458,18.9368478603246,2672,1964.89122655687
+Economy,Economy_Impact4,Trust in AI decisions,TRSTAIPRS_W152,3,"Not sure",4,Not sure,201,209.874016380658,32.5347644310638,2672,1964.89122655687
+Economy,Economy_Impact4,Age,F_AGECAT,1,"18-29",1,Positive,107,133.630671186029,25.3327454970803,2681,1975.58463338313
+Economy,Economy_Impact4,Age,F_AGECAT,2,"30-49",1,Positive,238,193.948414809582,21.5250819748582,2681,1975.58463338313
+Economy,Economy_Impact4,Age,F_AGECAT,3,"50-64",1,Positive,137,130.458287126934,19.8671461092735,2681,1975.58463338313
+Economy,Economy_Impact4,Age,F_AGECAT,4,"65+",1,Positive,163,120.025600820199,19.992688337072,2681,1975.58463338313
+Economy,Economy_Impact4,Age,F_AGECAT,1,"18-29",2,Mixed,98,139.633065522617,26.4706364225118,2681,1975.58463338313
+Economy,Economy_Impact4,Age,F_AGECAT,2,"30-49",2,Mixed,253,235.686448943638,26.1573168249705,2681,1975.58463338313
+Economy,Economy_Impact4,Age,F_AGECAT,3,"50-64",2,Mixed,180,172.0283213653,26.1977362325176,2681,1975.58463338313
+Economy,Economy_Impact4,Age,F_AGECAT,4,"65+",2,Mixed,165,139.416579477074,23.2226475306815,2681,1975.58463338313
+Economy,Economy_Impact4,Age,F_AGECAT,1,"18-29",3,Negative,114,173.144668026565,32.823525994173,2681,1975.58463338313
+Economy,Economy_Impact4,Age,F_AGECAT,2,"30-49",3,Negative,310,303.340390143154,33.665790826532,2681,1975.58463338313
+Economy,Economy_Impact4,Age,F_AGECAT,3,"50-64",3,Negative,214,209.57362198584,31.9154103609469,2681,1975.58463338313
+Economy,Economy_Impact4,Age,F_AGECAT,4,"65+",3,Negative,168,153.210299890874,25.5202702991351,2681,1975.58463338313
+Economy,Economy_Impact4,Age,F_AGECAT,1,"18-29",4,Not sure,57,81.0933269718029,15.3730920862349,2681,1975.58463338313
+Economy,Economy_Impact4,Age,F_AGECAT,2,"30-49",4,Not sure,155,168.059246395511,18.6518103736393,2681,1975.58463338313
+Economy,Economy_Impact4,Age,F_AGECAT,3,"50-64",4,Not sure,130,144.593152999281,22.019707297262,2681,1975.58463338313
+Economy,Economy_Impact4,Age,F_AGECAT,4,"65+",4,Not sure,192,187.695000833896,31.2643938331115,2681,1975.58463338313
+Economy,Economy_Impact4,Gender,F_GENDER,1,"Man",1,Positive,436,380.414705321087,29.3041042700532,2684,1977.57971313465
+Economy,Economy_Impact4,Gender,F_GENDER,2,"Woman",1,Positive,209,196.832487388132,14.4666425495792,2684,1977.57971313465
+Economy,Economy_Impact4,Gender,F_GENDER,3,"Another way",1,Positive,3,2.59400169004946,11.3405900773962,2684,1977.57971313465
+Economy,Economy_Impact4,Gender,F_GENDER,1,"Man",2,Mixed,359,343.566847487814,26.4656402123535,2684,1977.57971313465
+Economy,Economy_Impact4,Gender,F_GENDER,2,"Woman",2,Mixed,338,342.021175069339,25.1376088864764,2684,1977.57971313465
+Economy,Economy_Impact4,Gender,F_GENDER,3,"Another way",2,Mixed,1,0.627974792899069,2.74541251554478,2684,1977.57971313465
+Economy,Economy_Impact4,Gender,F_GENDER,1,"Man",3,Negative,375,373.823897270214,28.7964011669788,2684,1977.57971313465
+Economy,Economy_Impact4,Gender,F_GENDER,2,"Woman",3,Negative,422,451.353152155298,33.1732063263567,2684,1977.57971313465
+Economy,Economy_Impact4,Gender,F_GENDER,3,"Another way",3,Negative,7,12.9516834766811,56.6228363245302,2684,1977.57971313465
+Economy,Economy_Impact4,Gender,F_GENDER,1,"Man",4,Not sure,190,200.356410851214,15.4338543506145,2684,1977.57971313465
+Economy,Economy_Impact4,Gender,F_GENDER,2,"Woman",4,Not sure,340,370.388684402017,27.2225422375877,2684,1977.57971313465
+Economy,Economy_Impact4,Gender,F_GENDER,3,"Another way",4,Not sure,4,6.69994425625481,29.2911610825288,2684,1977.57971313465
+Economy,Economy_Impact4,Education,F_EDUCCAT2,1,"Less than high school",1,Positive,24,39.4060446030093,19.875678889526,2686,1980.9310270026
+Economy,Economy_Impact4,Education,F_EDUCCAT2,2,"High school graduate",1,Positive,106,141.50360501516,18.3147604183425,2686,1980.9310270026
+Economy,Economy_Impact4,Education,F_EDUCCAT2,3,"Some college, no degree",1,Positive,104,99.7829769002904,18.2930139728111,2686,1980.9310270026
+Economy,Economy_Impact4,Education,F_EDUCCAT2,4,"Associate degree",1,Positive,62,51.8722954532783,20.674498523981,2686,1980.9310270026
+Economy,Economy_Impact4,Education,F_EDUCCAT2,5,"College graduate",1,Positive,172,123.807146013845,22.7798432232548,2686,1980.9310270026
+Economy,Economy_Impact4,Education,F_EDUCCAT2,6,"Postgraduate",1,Positive,179,118.286419708832,32.0343330466349,2686,1980.9310270026
+Economy,Economy_Impact4,Education,F_EDUCCAT2,1,"Less than high school",2,Mixed,29,53.9911013140506,27.2321113022337,2686,1980.9310270026
+Economy,Economy_Impact4,Education,F_EDUCCAT2,2,"High school graduate",2,Mixed,141,191.205013295129,24.7475957161029,2686,1980.9310270026
+Economy,Economy_Impact4,Education,F_EDUCCAT2,3,"Some college, no degree",2,Mixed,146,137.980096655017,25.2956156900618,2686,1980.9310270026
+Economy,Economy_Impact4,Education,F_EDUCCAT2,4,"Associate degree",2,Mixed,68,63.1947910770366,25.1872527218749,2686,1980.9310270026
+Economy,Economy_Impact4,Education,F_EDUCCAT2,5,"College graduate",2,Mixed,181,147.883476317979,27.2097573871603,2686,1980.9310270026
+Economy,Economy_Impact4,Education,F_EDUCCAT2,6,"Postgraduate",2,Mixed,134,89.9464055495599,24.359289247362,2686,1980.9310270026
+Economy,Economy_Impact4,Education,F_EDUCCAT2,1,"Less than high school",3,Negative,33,55.7342790720935,28.1113378705246,2686,1980.9310270026
+Economy,Economy_Impact4,Education,F_EDUCCAT2,2,"High school graduate",3,Negative,168,219.20064782727,28.3710605681872,2686,1980.9310270026
+Economy,Economy_Impact4,Education,F_EDUCCAT2,3,"Some college, no degree",3,Negative,211,207.423961260442,38.0266207674353,2686,1980.9310270026
+Economy,Economy_Impact4,Education,F_EDUCCAT2,4,"Associate degree",3,Negative,85,89.8308902723621,35.8034783715452,2686,1980.9310270026
+Economy,Economy_Impact4,Education,F_EDUCCAT2,5,"College graduate",3,Negative,191,174.195852629556,32.0510918860751,2686,1980.9310270026
+Economy,Economy_Impact4,Education,F_EDUCCAT2,6,"Postgraduate",3,Negative,116,91.8957422936658,24.8872087045105,2686,1980.9310270026
+Economy,Economy_Impact4,Education,F_EDUCCAT2,1,"Less than high school",4,Not sure,32,49.1312095705919,24.7808719377158,2686,1980.9310270026
+Economy,Economy_Impact4,Education,F_EDUCCAT2,2,"High school graduate",4,Not sure,160,220.711296637816,28.5665832973673,2686,1980.9310270026
+Economy,Economy_Impact4,Education,F_EDUCCAT2,3,"Some college, no degree",4,Not sure,99,100.283367429597,18.3847495696918,2686,1980.9310270026
+Economy,Economy_Impact4,Education,F_EDUCCAT2,4,"Associate degree",4,Not sure,43,46.001919961977,18.3347703825989,2686,1980.9310270026
+Economy,Economy_Impact4,Education,F_EDUCCAT2,5,"College graduate",4,Not sure,116,97.6078098783725,17.9593075035098,2686,1980.9310270026
+Economy,Economy_Impact4,Education,F_EDUCCAT2,6,"Postgraduate",4,Not sure,86,69.1203240563086,18.7191690014927,2686,1980.9310270026
+Economy,Economy_Impact4,Race and ethnicity,F_RACETHNMOD,1,"White non-Hispanic",1,Positive,309,321.030992337103,19.5208171597964,2673,1968.17984786234
+Economy,Economy_Impact4,Race and ethnicity,F_RACETHNMOD,2,"Black non-Hispanic",1,Positive,80,62.2939887653286,20.6961031086512,2673,1968.17984786234
+Economy,Economy_Impact4,Race and ethnicity,F_RACETHNMOD,3,"Hispanic",1,Positive,127,112.549734063975,25.4523128386055,2673,1968.17984786234
+Economy,Economy_Impact4,Race and ethnicity,F_RACETHNMOD,4,"Other",1,Positive,19,19.2826656143003,16.4193414083956,2673,1968.17984786234
+Economy,Economy_Impact4,Race and ethnicity,F_RACETHNMOD,5,"Asian non-Hispanic",1,Positive,108,59.3508801743638,35.6210606409566,2673,1968.17984786234
+Economy,Economy_Impact4,Race and ethnicity,F_RACETHNMOD,1,"White non-Hispanic",2,Mixed,388,396.413105811527,24.1045504733329,2673,1968.17984786234
+Economy,Economy_Impact4,Race and ethnicity,F_RACETHNMOD,2,"Black non-Hispanic",2,Mixed,101,111.438557199338,37.0235381581552,2673,1968.17984786234
+Economy,Economy_Impact4,Race and ethnicity,F_RACETHNMOD,3,"Hispanic",2,Mixed,112,112.259568465292,25.3866939754948,2673,1968.17984786234
+Economy,Economy_Impact4,Race and ethnicity,F_RACETHNMOD,4,"Other",2,Mixed,21,24.5662331881452,20.9183407472086,2673,1968.17984786234
+Economy,Economy_Impact4,Race and ethnicity,F_RACETHNMOD,5,"Asian non-Hispanic",2,Mixed,78,44.2435267873882,26.5539676249668,2673,1968.17984786234
+Economy,Economy_Impact4,Race and ethnicity,F_RACETHNMOD,1,"White non-Hispanic",3,Negative,503,547.437151249829,33.2878157907144,2673,1968.17984786234
+Economy,Economy_Impact4,Race and ethnicity,F_RACETHNMOD,2,"Black non-Hispanic",3,Negative,75,70.6792235631048,23.4819527131578,2673,1968.17984786234
+Economy,Economy_Impact4,Race and ethnicity,F_RACETHNMOD,3,"Hispanic",3,Negative,130,131.282202367915,29.6885258112646,2673,1968.17984786234
+Economy,Economy_Impact4,Race and ethnicity,F_RACETHNMOD,4,"Other",3,Negative,35,39.7174721389162,33.8197398622975,2673,1968.17984786234
+Economy,Economy_Impact4,Race and ethnicity,F_RACETHNMOD,5,"Asian non-Hispanic",3,Negative,55,40.2255425790259,24.142464059729,2673,1968.17984786234
+Economy,Economy_Impact4,Race and ethnicity,F_RACETHNMOD,1,"White non-Hispanic",4,Not sure,332,379.675890341953,23.0868165761564,2673,1968.17984786234
+Economy,Economy_Impact4,Race and ethnicity,F_RACETHNMOD,2,"Black non-Hispanic",4,Not sure,58,56.5820380421614,18.7984060200358,2673,1968.17984786234
+Economy,Economy_Impact4,Race and ethnicity,F_RACETHNMOD,3,"Hispanic",4,Not sure,80,86.1069498273809,19.4724673746351,2673,1968.17984786234
+Economy,Economy_Impact4,Race and ethnicity,F_RACETHNMOD,4,"Other",4,Not sure,25,33.8723565610739,28.8425779820983,2673,1968.17984786234
+Economy,Economy_Impact4,Race and ethnicity,F_RACETHNMOD,5,"Asian non-Hispanic",4,Not sure,37,22.7974366527231,13.6825076743476,2673,1968.17984786234
+Economy,Economy_Impact4,Income,F_INC_TIER2,1,"Lower income",1,Positive,135,152.550175926948,18.6810618933946,2532,1873.67606504294
+Economy,Economy_Impact4,Income,F_INC_TIER2,2,"Middle income",1,Positive,302,266.984577861665,21.5258407588669,2532,1873.67606504294
+Economy,Economy_Impact4,Income,F_INC_TIER2,3,"Upper income",1,Positive,180,127.567662166693,28.151450910646,2532,1873.67606504294
+Economy,Economy_Impact4,Income,F_INC_TIER2,1,"Lower income",2,Mixed,162,185.214771099609,22.6811184022469,2532,1873.67606504294
+Economy,Economy_Impact4,Income,F_INC_TIER2,2,"Middle income",2,Mixed,343,338.448718274821,27.2876930681788,2532,1873.67606504294
+Economy,Economy_Impact4,Income,F_INC_TIER2,3,"Upper income",2,Mixed,153,121.534315476422,26.8200205129005,2532,1873.67606504294
+Economy,Economy_Impact4,Income,F_INC_TIER2,1,"Lower income",3,Negative,226,269.476790050779,32.9997167370204,2532,1873.67606504294
+Economy,Economy_Impact4,Income,F_INC_TIER2,2,"Middle income",3,Negative,388,385.879767163157,31.1118585446034,2532,1873.67606504294
+Economy,Economy_Impact4,Income,F_INC_TIER2,3,"Upper income",3,Negative,149,130.87326128357,28.8809258393897,2532,1873.67606504294
+Economy,Economy_Impact4,Income,F_INC_TIER2,1,"Lower income",4,Not sure,158,209.361605909756,25.6381029673381,2532,1873.67606504294
+Economy,Economy_Impact4,Income,F_INC_TIER2,2,"Middle income",4,Not sure,248,248.984962001361,20.0746076283509,2532,1873.67606504294
+Economy,Economy_Impact4,Income,F_INC_TIER2,3,"Upper income",4,Not sure,88,73.1724960572004,16.1476027370638,2532,1873.67606504294
+Economy,Economy_Impact4,Political affiliation,F_PARTYSUM_FINAL,1,"Republican or Republican leaning",1,Positive,264,248.542007281656,19.6624337818748,2591,1943.35508962072
+Economy,Economy_Impact4,Political affiliation,F_PARTYSUM_FINAL,2,"Democrat or Democratic leaning",1,Positive,369,306.14915709484,24.5060255388148,2591,1943.35508962072
+Economy,Economy_Impact4,Political affiliation,F_PARTYSUM_FINAL,1,"Republican or Republican leaning",2,Mixed,302,308.146031324004,24.3777742133932,2591,1943.35508962072
+Economy,Economy_Impact4,Political affiliation,F_PARTYSUM_FINAL,2,"Democrat or Democratic leaning",2,Mixed,375,348.229132506286,27.8743606402116,2591,1943.35508962072
+Economy,Economy_Impact4,Political affiliation,F_PARTYSUM_FINAL,1,"Republican or Republican leaning",3,Negative,436,460.787159231793,36.4533830921628,2591,1943.35508962072
+Economy,Economy_Impact4,Political affiliation,F_PARTYSUM_FINAL,2,"Democrat or Democratic leaning",3,Negative,340,319.314792911015,25.5598824581268,2591,1943.35508962072
+Economy,Economy_Impact4,Political affiliation,F_PARTYSUM_FINAL,1,"Republican or Republican leaning",4,Not sure,220,246.569782752728,19.5064089125693,2591,1943.35508962072
+Economy,Economy_Impact4,Political affiliation,F_PARTYSUM_FINAL,2,"Democrat or Democratic leaning",4,Not sure,285,275.588065138399,22.0597313628468,2591,1943.35508962072
+Economy,Economy_Impact4,Political ideology,F_IDEO,1,"Very conservative",1,Positive,34,32.6906663767451,15.1984598965824,2638,1958.87022845877
+Economy,Economy_Impact4,Political ideology,F_IDEO,2,"Conservative",1,Positive,143,138.865343012605,21.3618118625764,2638,1958.87022845877
+Economy,Economy_Impact4,Political ideology,F_IDEO,3,"Moderate",1,Positive,272,251.827356707971,23.1759569257711,2638,1958.87022845877
+Economy,Economy_Impact4,Political ideology,F_IDEO,4,"Liberal",1,Positive,144,102.206294087254,21.9415404815488,2638,1958.87022845877
+Economy,Economy_Impact4,Political ideology,F_IDEO,5,"Very liberal",1,Positive,53,49.3375865009842,26.5429241024674,2638,1958.87022845877
+Economy,Economy_Impact4,Political ideology,F_IDEO,1,"Very conservative",2,Mixed,48,51.7017318903342,24.0370352094774,2638,1958.87022845877
+Economy,Economy_Impact4,Political ideology,F_IDEO,2,"Conservative",2,Mixed,157,150.047286757588,23.0819428423888,2638,1958.87022845877
+Economy,Economy_Impact4,Political ideology,F_IDEO,3,"Moderate",2,Mixed,288,290.718722602905,26.7551733879866,2638,1958.87022845877
+Economy,Economy_Impact4,Political ideology,F_IDEO,4,"Liberal",2,Mixed,148,146.184847451808,31.3828103914483,2638,1958.87022845877
+Economy,Economy_Impact4,Political ideology,F_IDEO,5,"Very liberal",2,Mixed,51,42.5228154133282,22.8766735907661,2638,1958.87022845877
+Economy,Economy_Impact4,Political ideology,F_IDEO,1,"Very conservative",3,Negative,87,89.9637149584548,41.8256972245846,2638,1958.87022845877
+Economy,Economy_Impact4,Political ideology,F_IDEO,2,"Conservative",3,Negative,217,228.097479023484,35.0884916820847,2638,1958.87022845877
+Economy,Economy_Impact4,Political ideology,F_IDEO,3,"Moderate",3,Negative,294,306.720802081791,28.2278628907221,2638,1958.87022845877
+Economy,Economy_Impact4,Political ideology,F_IDEO,4,"Liberal",3,Negative,120,119.120306374197,25.5726229761607,2638,1958.87022845877
+Economy,Economy_Impact4,Political ideology,F_IDEO,5,"Very liberal",3,Negative,70,61.194246881571,32.9216397817269,2638,1958.87022845877
+Economy,Economy_Impact4,Political ideology,F_IDEO,1,"Very conservative",4,Not sure,38,40.7358539815906,18.9388076693555,2638,1958.87022845877
+Economy,Economy_Impact4,Political ideology,F_IDEO,2,"Conservative",4,Not sure,128,133.053396614691,20.4677536129501,2638,1958.87022845877
+Economy,Economy_Impact4,Political ideology,F_IDEO,3,"Moderate",4,Not sure,215,237.321937850196,21.8410067955202,2638,1958.87022845877
+Economy,Economy_Impact4,Political ideology,F_IDEO,4,"Liberal",4,Not sure,92,98.3003950300457,21.1030261508422,2638,1958.87022845877
+Economy,Economy_Impact4,Political ideology,F_IDEO,5,"Very liberal",4,Not sure,39,32.8238411192417,17.6587625250397,2638,1958.87022845877
+Criminal justice,Justice_Impact4,AI familiarity,AI_HEARD_W152,1,"A lot",1,Positive,276,230.211056109912,21.5492991655883,2685,1976.72070992545
+Criminal justice,Justice_Impact4,AI familiarity,AI_HEARD_W152,2,"A little",1,Positive,249,254.273472876144,17.3486131673301,2685,1976.72070992545
+Criminal justice,Justice_Impact4,AI familiarity,AI_HEARD_W152,3,"Nothing at all",1,Positive,12,19.3373438502681,12.4660769217589,2685,1976.72070992545
+Criminal justice,Justice_Impact4,AI familiarity,AI_HEARD_W152,1,"A lot",2,Mixed,261,230.803606890097,21.6047658935934,2685,1976.72070992545
+Criminal justice,Justice_Impact4,AI familiarity,AI_HEARD_W152,2,"A little",2,Mixed,295,296.904911303136,20.2572781006831,2685,1976.72070992545
+Criminal justice,Justice_Impact4,AI familiarity,AI_HEARD_W152,3,"Nothing at all",2,Mixed,16,21.7552813718527,14.0248326314094,2685,1976.72070992545
+Criminal justice,Justice_Impact4,AI familiarity,AI_HEARD_W152,1,"A lot",3,Negative,394,385.428288636804,36.0786733663641,2685,1976.72070992545
+Criminal justice,Justice_Impact4,AI familiarity,AI_HEARD_W152,2,"A little",3,Negative,438,459.967832561206,31.3827624496502,2685,1976.72070992545
+Criminal justice,Justice_Impact4,AI familiarity,AI_HEARD_W152,3,"Nothing at all",3,Negative,19,26.8344354530016,17.2991771310129,2685,1976.72070992545
+Criminal justice,Justice_Impact4,AI familiarity,AI_HEARD_W152,1,"A lot",4,Not sure,240,221.856552402426,20.7672615744543,2685,1976.72070992545
+Criminal justice,Justice_Impact4,AI familiarity,AI_HEARD_W152,2,"A little",4,Not sure,427,454.524096059948,31.0113462823365,2685,1976.72070992545
+Criminal justice,Justice_Impact4,AI familiarity,AI_HEARD_W152,3,"Nothing at all",4,Not sure,58,87.1926612039863,56.2099133158188,2685,1976.72070992545
+Criminal justice,Justice_Impact4,Frequency of AI interaction,USEAI_W152,1,"Almost constantly",1,Positive,58,46.8790321887851,39.53443419384,2675,1968.58586444408
+Criminal justice,Justice_Impact4,Frequency of AI interaction,USEAI_W152,2,"Several times a day",1,Positive,161,135.969308688718,22.8886737877163,2675,1968.58586444408
+Criminal justice,Justice_Impact4,Frequency of AI interaction,USEAI_W152,3,"About once a day",1,Positive,75,69.8280405831891,20.0629611519806,2675,1968.58586444408
+Criminal justice,Justice_Impact4,Frequency of AI interaction,USEAI_W152,4,"Several times a week",1,Positive,87,88.6101944567966,19.1942047730592,2675,1968.58586444408
+Criminal justice,Justice_Impact4,Frequency of AI interaction,USEAI_W152,5,"Less often",1,Positive,158,161.277864893822,14.0250831272968,2675,1968.58586444408
+Criminal justice,Justice_Impact4,Frequency of AI interaction,USEAI_W152,1,"Almost constantly",2,Mixed,22,23.5611031625953,19.8697549634725,2675,1968.58586444408
+Criminal justice,Justice_Impact4,Frequency of AI interaction,USEAI_W152,2,"Several times a day",2,Mixed,144,137.503671211515,23.1469638650513,2675,1968.58586444408
+Criminal justice,Justice_Impact4,Frequency of AI interaction,USEAI_W152,3,"About once a day",2,Mixed,95,86.6943428643009,24.9089795225,2675,1968.58586444408
+Criminal justice,Justice_Impact4,Frequency of AI interaction,USEAI_W152,4,"Several times a week",2,Mixed,111,92.7765164823827,20.0966882694541,2675,1968.58586444408
+Criminal justice,Justice_Impact4,Frequency of AI interaction,USEAI_W152,5,"Less often",2,Mixed,198,206.014244603982,17.9154585651313,2675,1968.58586444408
+Criminal justice,Justice_Impact4,Frequency of AI interaction,USEAI_W152,1,"Almost constantly",3,Negative,40,33.5021809934259,28.2533514024117,2675,1968.58586444408
+Criminal justice,Justice_Impact4,Frequency of AI interaction,USEAI_W152,2,"Several times a day",3,Negative,183,169.772787131128,28.5790519945346,2675,1968.58586444408
+Criminal justice,Justice_Impact4,Frequency of AI interaction,USEAI_W152,3,"About once a day",3,Negative,110,113.365513966957,32.5721283842087,2675,1968.58586444408
+Criminal justice,Justice_Impact4,Frequency of AI interaction,USEAI_W152,4,"Several times a week",3,Negative,169,165.161549585651,35.7762966531848,2675,1968.58586444408
+Criminal justice,Justice_Impact4,Frequency of AI interaction,USEAI_W152,5,"Less often",3,Negative,347,387.962640107425,33.7380971739329,2675,1968.58586444408
+Criminal justice,Justice_Impact4,Frequency of AI interaction,USEAI_W152,1,"Almost constantly",4,Not sure,19,14.6354074666286,12.3424594402758,2675,1968.58586444408
+Criminal justice,Justice_Impact4,Frequency of AI interaction,USEAI_W152,2,"Several times a day",4,Not sure,151,150.800484620357,25.3853103526978,2675,1968.58586444408
+Criminal justice,Justice_Impact4,Frequency of AI interaction,USEAI_W152,3,"About once a day",4,Not sure,82,78.1566412467653,22.4559309413107,2675,1968.58586444408
+Criminal justice,Justice_Impact4,Frequency of AI interaction,USEAI_W152,4,"Several times a week",4,Not sure,116,115.102511176685,24.9328103043019,2675,1968.58586444408
+Criminal justice,Justice_Impact4,Frequency of AI interaction,USEAI_W152,5,"Less often",4,Not sure,349,394.669735191078,34.321361133639,2675,1968.58586444408
+Criminal justice,Justice_Impact4,Concern versus excitement,CNCEXC_W152,1,"More excited than concerned",1,Positive,133,109.792343114336,37.6840227077165,2674,1971.28615016495
+Criminal justice,Justice_Impact4,Concern versus excitement,CNCEXC_W152,2,"More concerned than excited",1,Positive,150,151.215190690964,11.2407233552797,2674,1971.28615016495
+Criminal justice,Justice_Impact4,Concern versus excitement,CNCEXC_W152,3,"Equally concerned and excited",1,Positive,254,242.540216716299,23.4246308518616,2674,1971.28615016495
+Criminal justice,Justice_Impact4,Concern versus excitement,CNCEXC_W152,1,"More excited than concerned",2,Mixed,68,63.8642620717976,21.9201287982253,2674,1971.28615016495
+Criminal justice,Justice_Impact4,Concern versus excitement,CNCEXC_W152,2,"More concerned than excited",2,Mixed,222,214.989290503562,15.9814310179804,2674,1971.28615016495
+Criminal justice,Justice_Impact4,Concern versus excitement,CNCEXC_W152,3,"Equally concerned and excited",2,Mixed,278,267.795663135856,25.8638119385558,2674,1971.28615016495
+Criminal justice,Justice_Impact4,Concern versus excitement,CNCEXC_W152,1,"More excited than concerned",3,Negative,39,41.0623686317733,14.0938355814207,2674,1971.28615016495
+Criminal justice,Justice_Impact4,Concern versus excitement,CNCEXC_W152,2,"More concerned than excited",3,Negative,588,604.622266471341,44.9451645750076,2674,1971.28615016495
+Criminal justice,Justice_Impact4,Concern versus excitement,CNCEXC_W152,3,"Equally concerned and excited",3,Negative,222,223.796825882833,21.6143866905823,2674,1971.28615016495
+Criminal justice,Justice_Impact4,Concern versus excitement,CNCEXC_W152,1,"More excited than concerned",4,Not sure,71,76.6308748060134,26.3020129126376,2674,1971.28615016495
+Criminal justice,Justice_Impact4,Concern versus excitement,CNCEXC_W152,2,"More concerned than excited",4,Not sure,355,374.417556562467,27.8326810517322,2674,1971.28615016495
+Criminal justice,Justice_Impact4,Concern versus excitement,CNCEXC_W152,3,"Equally concerned and excited",4,Not sure,294,301.274077194202,29.0971705190003,2674,1971.28615016495
+Criminal justice,Justice_Impact4,Personal benefit or harm,PERSBENHRM_W152,1,"Harm more likely",1,Positive,110,118.567228967543,10.5234997005316,2690,1979.36662061377
+Criminal justice,Justice_Impact4,Personal benefit or harm,PERSBENHRM_W152,2,"Benefit more likely",1,Positive,294,253.128771485783,37.7646716600233,2690,1979.36662061377
+Criminal justice,Justice_Impact4,Personal benefit or harm,PERSBENHRM_W152,3,"Not sure",1,Positive,137,134.60097050212,15.05052322735,2690,1979.36662061377
+Criminal justice,Justice_Impact4,Personal benefit or harm,PERSBENHRM_W152,1,"Harm more likely",2,Mixed,190,183.505942900955,16.2871710166441,2690,1979.36662061377
+Criminal justice,Justice_Impact4,Personal benefit or harm,PERSBENHRM_W152,2,"Benefit more likely",2,Mixed,175,159.65990827661,23.8199078593255,2690,1979.36662061377
+Criminal justice,Justice_Impact4,Personal benefit or harm,PERSBENHRM_W152,3,"Not sure",2,Mixed,207,206.297948387522,23.0673824444093,2690,1979.36662061377
+Criminal justice,Justice_Impact4,Personal benefit or harm,PERSBENHRM_W152,1,"Harm more likely",3,Negative,567,583.935386733069,51.8275068155419,2690,1979.36662061377
+Criminal justice,Justice_Impact4,Personal benefit or harm,PERSBENHRM_W152,2,"Benefit more likely",3,Negative,114,114.335349227743,17.0578670191284,2690,1979.36662061377
+Criminal justice,Justice_Impact4,Personal benefit or harm,PERSBENHRM_W152,3,"Not sure",3,Negative,170,173.6947588418,19.4218287777969,2690,1979.36662061377
+Criminal justice,Justice_Impact4,Personal benefit or harm,PERSBENHRM_W152,1,"Harm more likely",4,Not sure,220,240.681538244766,21.3618224672825,2690,1979.36662061377
+Criminal justice,Justice_Impact4,Personal benefit or harm,PERSBENHRM_W152,2,"Benefit more likely",4,Not sure,150,143.155256805266,21.3575534615227,2690,1979.36662061377
+Criminal justice,Justice_Impact4,Personal benefit or harm,PERSBENHRM_W152,3,"Not sure",4,Not sure,356,379.733838122101,42.4602655504437,2690,1979.36662061377
+Criminal justice,Justice_Impact4,Trust in AI decisions,TRSTAIPRS_W152,1,"Yes, AI may be trusted",1,Positive,146,118.150787788089,33.7820931029865,2671,1963.98119864556
+Criminal justice,Justice_Impact4,Trust in AI decisions,TRSTAIPRS_W152,2,"No, AI will not be trusted",1,Positive,252,244.229725655908,14.5519912583975,2671,1963.98119864556
+Criminal justice,Justice_Impact4,Trust in AI decisions,TRSTAIPRS_W152,3,"Not sure",1,Positive,139,140.583924334638,21.7933831919723,2671,1963.98119864556
+Criminal justice,Justice_Impact4,Trust in AI decisions,TRSTAIPRS_W152,1,"Yes, AI may be trusted",2,Mixed,87,74.8880013309973,21.4122434612777,2671,1963.98119864556
+Criminal justice,Justice_Impact4,Trust in AI decisions,TRSTAIPRS_W152,2,"No, AI will not be trusted",2,Mixed,346,330.854081580534,19.7133485288694,2671,1963.98119864556
+Criminal justice,Justice_Impact4,Trust in AI decisions,TRSTAIPRS_W152,3,"Not sure",2,Mixed,134,139.330572689574,21.5990880561347,2671,1963.98119864556
+Criminal justice,Justice_Impact4,Trust in AI decisions,TRSTAIPRS_W152,1,"Yes, AI may be trusted",3,Negative,61,63.6089968947342,18.1873104319844,2671,1963.98119864556
+Criminal justice,Justice_Impact4,Trust in AI decisions,TRSTAIPRS_W152,2,"No, AI will not be trusted",3,Negative,658,680.862660570957,40.5679835171127,2671,1963.98119864556
+Criminal justice,Justice_Impact4,Trust in AI decisions,TRSTAIPRS_W152,3,"Not sure",3,Negative,128,123.393842191196,19.1285689251449,2671,1963.98119864556
+Criminal justice,Justice_Impact4,Trust in AI decisions,TRSTAIPRS_W152,1,"Yes, AI may be trusted",4,Not sure,89,93.0960484723978,26.6183530037514,2671,1963.98119864556
+Criminal justice,Justice_Impact4,Trust in AI decisions,TRSTAIPRS_W152,2,"No, AI will not be trusted",4,Not sure,397,422.37865841868,25.1666766956204,2671,1963.98119864556
+Criminal justice,Justice_Impact4,Trust in AI decisions,TRSTAIPRS_W152,3,"Not sure",4,Not sure,234,241.767843294993,37.4789598267481,2671,1963.98119864556
+Criminal justice,Justice_Impact4,Age,F_AGECAT,1,"18-29",1,Positive,68,94.4718822962739,17.944886161529,2680,1974.67391024167
+Criminal justice,Justice_Impact4,Age,F_AGECAT,2,"30-49",1,Positive,197,173.578968377865,19.239027636526,2680,1974.67391024167
+Criminal justice,Justice_Impact4,Age,F_AGECAT,3,"50-64",1,Positive,134,131.221428924118,19.9833629470125,2680,1974.67391024167
+Criminal justice,Justice_Impact4,Age,F_AGECAT,4,"65+",1,Positive,139,103.689628194633,17.2990790833964,2680,1974.67391024167
+Criminal justice,Justice_Impact4,Age,F_AGECAT,1,"18-29",2,Mixed,76,104.696739901428,19.8870926814214,2680,1974.67391024167
+Criminal justice,Justice_Impact4,Age,F_AGECAT,2,"30-49",2,Mixed,205,186.928902234027,20.7186985252559,2680,1974.67391024167
+Criminal justice,Justice_Impact4,Age,F_AGECAT,3,"50-64",2,Mixed,149,140.434207816692,21.3863525796535,2680,1974.67391024167
+Criminal justice,Justice_Impact4,Age,F_AGECAT,4,"65+",2,Mixed,138,115.005835960714,19.1870207847797,2680,1974.67391024167
+Criminal justice,Justice_Impact4,Age,F_AGECAT,1,"18-29",3,Negative,144,204.785954755187,38.898988315244,2680,1974.67391024167
+Criminal justice,Justice_Impact4,Age,F_AGECAT,2,"30-49",3,Negative,306,293.048779785858,32.4807413354193,2680,1974.67391024167
+Criminal justice,Justice_Impact4,Age,F_AGECAT,3,"50-64",3,Negative,214,204.489667049977,31.1411883644134,2680,1974.67391024167
+Criminal justice,Justice_Impact4,Age,F_AGECAT,4,"65+",3,Negative,185,169.211226101224,28.2303874851299,2680,1974.67391024167
+Criminal justice,Justice_Impact4,Age,F_AGECAT,1,"18-29",4,Not sure,87,122.50115782244,23.2690328418056,2680,1974.67391024167
+Criminal justice,Justice_Impact4,Age,F_AGECAT,2,"30-49",4,Not sure,249,248.666537058557,27.5615325027988,2680,1974.67391024167
+Criminal justice,Justice_Impact4,Age,F_AGECAT,3,"50-64",4,Not sure,164,180.508079686569,27.4890961089206,2680,1974.67391024167
+Criminal justice,Justice_Impact4,Age,F_AGECAT,4,"65+",4,Not sure,225,211.48722947037,35.283512646694,2680,1974.67391024167
+Criminal justice,Justice_Impact4,Gender,F_GENDER,1,"Man",1,Positive,339,306.157447469025,23.6098378463318,2683,1976.66744049604
+Criminal justice,Justice_Impact4,Gender,F_GENDER,2,"Woman",1,Positive,200,199.112132450223,14.6275866922783,2683,1976.66744049604
+Criminal justice,Justice_Impact4,Gender,F_GENDER,3,"Another way",1,Positive,1,0.627974792899069,2.74541251554478,2683,1976.66744049604
+Criminal justice,Justice_Impact4,Gender,F_GENDER,1,"Man",2,Mixed,307,277.650560975365,21.4114821532625,2683,1976.66744049604
+Criminal justice,Justice_Impact4,Gender,F_GENDER,2,"Woman",2,Mixed,261,268.790147851983,19.7464169629045,2683,1976.66744049604
+Criminal justice,Justice_Impact4,Gender,F_GENDER,3,"Another way",2,Mixed,1,0.579461315483386,2.53331879844709,2683,1976.66744049604
+Criminal justice,Justice_Impact4,Gender,F_GENDER,1,"Man",3,Negative,416,408.584190480807,31.5086455141764,2683,1976.66744049604
+Criminal justice,Justice_Impact4,Gender,F_GENDER,2,"Woman",3,Negative,426,447.86143191301,32.9017214612634,2683,1976.66744049604
+Criminal justice,Justice_Impact4,Gender,F_GENDER,3,"Another way",3,Negative,6,11.5049758704398,50.2980455631484,2683,1976.66744049604
+Criminal justice,Justice_Impact4,Gender,F_GENDER,1,"Man",4,Not sure,297,304.344565900113,23.4700344862292,2683,1976.66744049604
+Criminal justice,Justice_Impact4,Gender,F_GENDER,2,"Woman",4,Not sure,422,445.446011842221,32.7242748835539,2683,1976.66744049604
+Criminal justice,Justice_Impact4,Gender,F_GENDER,3,"Another way",4,Not sure,7,10.1611922370622,44.4232231228598,2683,1976.66744049604
+Criminal justice,Justice_Impact4,Education,F_EDUCCAT2,1,"Less than high school",1,Positive,23,36.7556175292974,18.5388525734642,2685,1980.01730637699
+Criminal justice,Justice_Impact4,Education,F_EDUCCAT2,2,"High school graduate",1,Positive,96,133.306922480853,17.2465908082974,2685,1980.01730637699
+Criminal justice,Justice_Impact4,Education,F_EDUCCAT2,3,"Some college, no degree",1,Positive,98,91.9777744823392,16.8798788373206,2685,1980.01730637699
+Criminal justice,Justice_Impact4,Education,F_EDUCCAT2,4,"Associate degree",1,Positive,59,56.3215542457389,22.4046314856511,2685,1980.01730637699
+Criminal justice,Justice_Impact4,Education,F_EDUCCAT2,5,"College graduate",1,Positive,134,102.041312677313,18.8112516809357,2685,1980.01730637699
+Criminal justice,Justice_Impact4,Education,F_EDUCCAT2,6,"Postgraduate",1,Positive,129,80.537170570798,21.8110798437325,2685,1980.01730637699
+Criminal justice,Justice_Impact4,Education,F_EDUCCAT2,1,"Less than high school",2,Mixed,28,46.3518936684016,23.3790364842719,2685,1980.01730637699
+Criminal justice,Justice_Impact4,Education,F_EDUCCAT2,2,"High school graduate",2,Mixed,119,155.844153854395,20.1623464211181,2685,1980.01730637699
+Criminal justice,Justice_Impact4,Education,F_EDUCCAT2,3,"Some college, no degree",2,Mixed,116,103.394035833009,18.9750057248655,2685,1980.01730637699
+Criminal justice,Justice_Impact4,Education,F_EDUCCAT2,4,"Associate degree",2,Mixed,54,50.0574233323037,19.9127694166279,2685,1980.01730637699
+Criminal justice,Justice_Impact4,Education,F_EDUCCAT2,5,"College graduate",2,Mixed,152,122.185922952948,22.5248978891892,2685,1980.01730637699
+Criminal justice,Justice_Impact4,Education,F_EDUCCAT2,6,"Postgraduate",2,Mixed,102,68.9185502183889,18.6645246024152,2685,1980.01730637699
+Criminal justice,Justice_Impact4,Education,F_EDUCCAT2,1,"Less than high school",3,Negative,29,52.4258889850959,26.4426471995144,2685,1980.01730637699
+Criminal justice,Justice_Impact4,Education,F_EDUCCAT2,2,"High school graduate",3,Negative,174,227.74208856209,29.4641458835083,2685,1980.01730637699
+Criminal justice,Justice_Impact4,Education,F_EDUCCAT2,3,"Some college, no degree",3,Negative,202,205.577898683967,37.7279189559281,2685,1980.01730637699
+Criminal justice,Justice_Impact4,Education,F_EDUCCAT2,4,"Associate degree",3,Negative,87,91.9068742624836,36.5604194775006,2685,1980.01730637699
+Criminal justice,Justice_Impact4,Education,F_EDUCCAT2,5,"College graduate",3,Negative,210,181.872101752089,33.5280073338367,2685,1980.01730637699
+Criminal justice,Justice_Impact4,Education,F_EDUCCAT2,6,"Postgraduate",3,Negative,146,107.516303549722,29.1175697458169,2685,1980.01730637699
+Criminal justice,Justice_Impact4,Education,F_EDUCCAT2,1,"Less than high school",4,Not sure,38,62.7292343769505,31.6394637427495,2685,1980.01730637699
+Criminal justice,Justice_Impact4,Education,F_EDUCCAT2,2,"High school graduate",4,Not sure,186,256.053349359375,33.1269168870763,2685,1980.01730637699
+Criminal justice,Justice_Impact4,Education,F_EDUCCAT2,3,"Some college, no degree",4,Not sure,143,143.946231124265,26.4171964818858,2685,1980.01730637699
+Criminal justice,Justice_Impact4,Education,F_EDUCCAT2,4,"Associate degree",4,Not sure,59,53.0976814338754,21.1221796202203,2685,1980.01730637699
+Criminal justice,Justice_Impact4,Education,F_EDUCCAT2,5,"College graduate",4,Not sure,163,136.348950525718,25.1358430960383,2685,1980.01730637699
+Criminal justice,Justice_Impact4,Education,F_EDUCCAT2,6,"Postgraduate",4,Not sure,138,112.276867269457,30.4068258080354,2685,1980.01730637699
+Criminal justice,Justice_Impact4,Race and ethnicity,F_RACETHNMOD,1,"White non-Hispanic",1,Positive,271,277.843704431822,16.8923280003888,2672,1967.26826309413
+Criminal justice,Justice_Impact4,Race and ethnicity,F_RACETHNMOD,2,"Black non-Hispanic",1,Positive,50,41.880254301685,13.9625137494985,2672,1967.26826309413
+Criminal justice,Justice_Impact4,Race and ethnicity,F_RACETHNMOD,3,"Hispanic",1,Positive,106,107.528178562833,24.3167241798279,2672,1967.26826309413
+Criminal justice,Justice_Impact4,Race and ethnicity,F_RACETHNMOD,4,"Other",1,Positive,14,16.7202423591871,14.2374178559116,2672,1967.26826309413
+Criminal justice,Justice_Impact4,Race and ethnicity,F_RACETHNMOD,5,"Asian non-Hispanic",1,Positive,98,60.6415069227981,36.3956657274483,2672,1967.26826309413
+Criminal justice,Justice_Impact4,Race and ethnicity,F_RACETHNMOD,1,"White non-Hispanic",2,Mixed,290,305.126749682233,18.5510812557914,2672,1967.26826309413
+Criminal justice,Justice_Impact4,Race and ethnicity,F_RACETHNMOD,2,"Black non-Hispanic",2,Mixed,91,87.6031602789442,29.206134258002,2672,1967.26826309413
+Criminal justice,Justice_Impact4,Race and ethnicity,F_RACETHNMOD,3,"Hispanic",2,Mixed,101,92.502514708804,20.9187783721275,2672,1967.26826309413
+Criminal justice,Justice_Impact4,Race and ethnicity,F_RACETHNMOD,4,"Other",2,Mixed,15,15.1850251411791,12.9301683219142,2672,1967.26826309413
+Criminal justice,Justice_Impact4,Race and ethnicity,F_RACETHNMOD,5,"Asian non-Hispanic",2,Mixed,69,43.4322475969433,26.0670561393295,2672,1967.26826309413
+Criminal justice,Justice_Impact4,Race and ethnicity,F_RACETHNMOD,1,"White non-Hispanic",3,Negative,518,552.366101032056,33.582727289108,2672,1967.26826309413
+Criminal justice,Justice_Impact4,Race and ethnicity,F_RACETHNMOD,2,"Black non-Hispanic",3,Negative,96,94.4200204393384,31.4788163442252,2672,1967.26826309413
+Criminal justice,Justice_Impact4,Race and ethnicity,F_RACETHNMOD,3,"Hispanic",3,Negative,128,125.435534246291,28.3663438680316,2672,1967.26826309413
+Criminal justice,Justice_Impact4,Race and ethnicity,F_RACETHNMOD,4,"Other",3,Negative,46,55.7037708260635,47.4321989097747,2672,1967.26826309413
+Criminal justice,Justice_Impact4,Race and ethnicity,F_RACETHNMOD,5,"Asian non-Hispanic",3,Negative,54,31.7887996579573,19.0789211043315,2672,1967.26826309413
+Criminal justice,Justice_Impact4,Race and ethnicity,F_RACETHNMOD,1,"White non-Hispanic",4,Not sure,453,509.455710463617,30.9738634547117,2672,1967.26826309413
+Criminal justice,Justice_Impact4,Race and ethnicity,F_RACETHNMOD,2,"Black non-Hispanic",4,Not sure,76,76.0443756182805,25.3525356482744,2672,1967.26826309413
+Criminal justice,Justice_Impact4,Race and ethnicity,F_RACETHNMOD,3,"Hispanic",4,Not sure,114,116.732227206634,26.398153580013,2672,1967.26826309413
+Criminal justice,Justice_Impact4,Race and ethnicity,F_RACETHNMOD,4,"Other",4,Not sure,25,29.8296891760058,25.4002149123995,2672,1967.26826309413
+Criminal justice,Justice_Impact4,Race and ethnicity,F_RACETHNMOD,5,"Asian non-Hispanic",4,Not sure,57,30.7548320158021,18.4583570288908,2672,1967.26826309413
+Criminal justice,Justice_Impact4,Income,F_INC_TIER2,1,"Lower income",1,Positive,122,137.011365745896,16.8015929913837,2531,1872.75615164947
+Criminal justice,Justice_Impact4,Income,F_INC_TIER2,2,"Middle income",1,Positive,250,231.393070644539,18.6513460141788,2531,1872.75615164947
+Criminal justice,Justice_Impact4,Income,F_INC_TIER2,3,"Upper income",1,Positive,149,114.076596942199,25.1742617551107,2531,1872.75615164947
+Criminal justice,Justice_Impact4,Income,F_INC_TIER2,1,"Lower income",2,Mixed,153,167.585836178131,20.5509155773815,2531,1872.75615164947
+Criminal justice,Justice_Impact4,Income,F_INC_TIER2,2,"Middle income",2,Mixed,260,252.785058510038,20.375638649646,2531,1872.75615164947
+Criminal justice,Justice_Impact4,Income,F_INC_TIER2,3,"Upper income",2,Mixed,120,88.2905519640014,19.4838338907599,2531,1872.75615164947
+Criminal justice,Justice_Impact4,Income,F_INC_TIER2,1,"Lower income",3,Negative,204,263.649000615403,32.3310637537948,2531,1872.75615164947
+Criminal justice,Justice_Impact4,Income,F_INC_TIER2,2,"Middle income",3,Negative,428,411.503211317142,33.1690519462963,2531,1872.75615164947
+Criminal justice,Justice_Impact4,Income,F_INC_TIER2,3,"Upper income",3,Negative,173,141.979000435965,31.3317246175828,2531,1872.75615164947
+Criminal justice,Justice_Impact4,Income,F_INC_TIER2,1,"Lower income",4,Not sure,201,247.220317903956,30.31642767744,2531,1872.75615164947
+Criminal justice,Justice_Impact4,Income,F_INC_TIER2,2,"Middle income",4,Not sure,343,344.942636310622,27.8039633898789,2531,1872.75615164947
+Criminal justice,Justice_Impact4,Income,F_INC_TIER2,3,"Upper income",4,Not sure,128,108.801585641721,24.0101797365466,2531,1872.75615164947
+Criminal justice,Justice_Impact4,Political affiliation,F_PARTYSUM_FINAL,1,"Republican or Republican leaning",1,Positive,245,235.46623543477,18.618947648979,2590,1942.41299425327
+Criminal justice,Justice_Impact4,Political affiliation,F_PARTYSUM_FINAL,2,"Democrat or Democratic leaning",1,Positive,281,247.386097534767,19.8248906376957,2590,1942.41299425327
+Criminal justice,Justice_Impact4,Political affiliation,F_PARTYSUM_FINAL,1,"Republican or Republican leaning",2,Mixed,251,253.586711863291,20.0517823879989,2590,1942.41299425327
+Criminal justice,Justice_Impact4,Political affiliation,F_PARTYSUM_FINAL,2,"Democrat or Democratic leaning",2,Mixed,302,269.957607494382,21.6337138534552,2590,1942.41299425327
+Criminal justice,Justice_Impact4,Political affiliation,F_PARTYSUM_FINAL,1,"Republican or Republican leaning",3,Negative,422,446.211845452659,35.283169051806,2590,1942.41299425327
+Criminal justice,Justice_Impact4,Political affiliation,F_PARTYSUM_FINAL,2,"Democrat or Democratic leaning",3,Negative,402,370.827818740279,29.7171952070107,2590,1942.41299425327
+Criminal justice,Justice_Impact4,Political affiliation,F_PARTYSUM_FINAL,1,"Republican or Republican leaning",4,Not sure,304,329.394412882112,26.0461009112162,2590,1942.41299425327
+Criminal justice,Justice_Impact4,Political affiliation,F_PARTYSUM_FINAL,2,"Democrat or Democratic leaning",4,Not sure,383,359.684527776093,28.8242003018384,2590,1942.41299425327
+Criminal justice,Justice_Impact4,Political ideology,F_IDEO,1,"Very conservative",1,Positive,41,45.031132524349,20.8761427081357,2637,1957.9453166735
+Criminal justice,Justice_Impact4,Political ideology,F_IDEO,2,"Conservative",1,Positive,131,127.836227418707,19.6651906090929,2637,1957.9453166735
+Criminal justice,Justice_Impact4,Political ideology,F_IDEO,3,"Moderate",1,Positive,221,202.179636698246,18.6395637931138,2637,1957.9453166735
+Criminal justice,Justice_Impact4,Political ideology,F_IDEO,4,"Liberal",1,Positive,115,100.005299608136,21.4467658415729,2637,1957.9453166735
+Criminal justice,Justice_Impact4,Political ideology,F_IDEO,5,"Very liberal",1,Positive,28,24.5866840649941,13.2272884701295,2637,1957.9453166735
+Criminal justice,Justice_Impact4,Political ideology,F_IDEO,1,"Very conservative",2,Mixed,38,36.5865406877119,16.9612843776624,2637,1957.9453166735
+Criminal justice,Justice_Impact4,Political ideology,F_IDEO,2,"Conservative",2,Mixed,148,141.525261374087,21.7709900950648,2637,1957.9453166735
+Criminal justice,Justice_Impact4,Political ideology,F_IDEO,3,"Moderate",2,Mixed,238,235.236677324145,21.6871942450254,2637,1957.9453166735
+Criminal justice,Justice_Impact4,Political ideology,F_IDEO,4,"Liberal",2,Mixed,118,106.932364455204,22.9323184905485,2637,1957.9453166735
+Criminal justice,Justice_Impact4,Political ideology,F_IDEO,5,"Very liberal",2,Mixed,24,22.916854971953,12.3289440227415,2637,1957.9453166735
+Criminal justice,Justice_Impact4,Political ideology,F_IDEO,1,"Very conservative",3,Negative,87,92.7791030016204,43.0117939749206,2637,1957.9453166735
+Criminal justice,Justice_Impact4,Political ideology,F_IDEO,2,"Conservative",3,Negative,199,205.015498760208,31.5377647036835,2637,1957.9453166735
+Criminal justice,Justice_Impact4,Political ideology,F_IDEO,3,"Moderate",3,Negative,301,320.130297126771,29.5137986834393,2637,1957.9453166735
+Criminal justice,Justice_Impact4,Political ideology,F_IDEO,4,"Liberal",3,Negative,136,127.527013028202,27.348970480646,2637,1957.9453166735
+Criminal justice,Justice_Impact4,Political ideology,F_IDEO,5,"Very liberal",3,Negative,112,95.087446886195,51.1557022706679,2637,1957.9453166735
+Criminal justice,Justice_Impact4,Political ideology,F_IDEO,1,"Very conservative",4,Not sure,41,41.309416036096,19.1507789392813,2637,1957.9453166735
+Criminal justice,Justice_Impact4,Political ideology,F_IDEO,2,"Conservative",4,Not sure,167,175.686517855367,27.0260545921588,2637,1957.9453166735
+Criminal justice,Justice_Impact4,Political ideology,F_IDEO,3,"Moderate",4,Not sure,307,327.133475478934,30.1594432784215,2637,1957.9453166735
+Criminal justice,Justice_Impact4,Political ideology,F_IDEO,4,"Liberal",4,Not sure,136,131.83080236151,28.2719451872326,2637,1957.9453166735
+Criminal justice,Justice_Impact4,Political ideology,F_IDEO,5,"Very liberal",4,Not sure,49,43.2875039919831,23.2880652364611,2637,1957.9453166735
